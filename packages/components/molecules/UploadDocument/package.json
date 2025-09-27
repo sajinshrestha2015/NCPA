@@ -1,0 +1,28 @@
+{
+  "name": "@metlife-one/uploaddocument",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-responsive-screen": "*"
+  },
+  "devDependencies": {
+    "react-hook-form": "^7.40.0"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1",
+    "react-native-document-picker": "8.1.3",
+    "react-native-image-picker": "^5.3.1",
+    "@metlife-one/modal": "0.0.1",
+    "react-native-blob-util": "^0.17.3",
+    "react-native-pdf": "^6.6.2"
+  }
+}

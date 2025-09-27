@@ -1,0 +1,25 @@
+export const step1img = require("./images/step1.png");
+export const face = require("./images/face.png");
+export const finger = require("./images/finger.png");
+export const info = require("./images/info.png");
+export const bg1 = require("./images/bg1.png");
+export const facescan = require("./images/facescan.png");
+export const fingerscan = require("./images/fingerscan.png");
+export const o2icon = require("./images/o2icon.png");
+export const hearticon = require("./images/hearticon.png");
+export const lockicon = require("./images/lockicon.png");
+export const error = require("./images/error.png");
+
+export const appbgv2 = require("./images/app-bg-v2.png");
+export const bigalert = require("./images/bigAlert.png");
+export const blood = require("./images/blood.png");
+export const breath = require("./images/breath.png");
+export const family = require("./images/family.png");
+export const health360 = require("./images/health360.png");
+export const heart = require("./images/heart.png");
+export const oxygen = require("./images/oxygen.png");
+export const pulse = require("./images/pulse.png");
+export const specific = require("./images/specific.png");
+export const stress = require("./images/stress.png");
+export const success = require("./images/success.png");
+export const whiteinfo = require("./images/whiteInfo.png");

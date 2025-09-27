@@ -1,0 +1,59 @@
+{
+  "name": "@metlife-one/healthypushreminder",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-gesture-handler": "*",
+    "react-native-gifted-charts": "^1.2.42",
+    "react-native-keyboard-aware-scroll-view": "*",
+    "react-native-reanimated": "*",
+    "react-native-responsive-screen": "*",
+    "react-native-safe-area-context": "*",
+    "react-native-svg": "^13.9.0",
+    "react-native-toast-message": "*",
+    "react-redux": "*",
+    "redux": "*"
+  },
+  "devDependencies": {
+    "react-hook-form": "^7.40.0"
+  },
+  "dependencies": {
+    "@metlife-one-nepal/geolocation": "0.0.1",
+    "@metlife-one-nepal/validators": "0.0.1",
+    "@metlife-one/accordianlist": "0.0.1",
+    "@metlife-one/accordiansublist": "0.0.1",
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/button": "0.0.1",
+    "@metlife-one/checkbox": "0.0.1",
+    "@metlife-one/customheader": "0.0.1",
+    "@metlife-one/dateselector": "0.0.1",
+    "@metlife-one/dropdowninputmodal": "0.0.1",
+    "@metlife-one/fontedtext": "0.0.1",
+    "@metlife-one/hospitalresultcard": "0.0.1",
+    "@metlife-one/infocard": "0.0.1",
+    "@metlife-one/informationcard": "0.0.1",
+    "@metlife-one/login": "0.0.1",
+    "@metlife-one/onboardingcard": "0.0.1",
+    "@metlife-one/onboardingswipeview": "0.0.1",
+    "@metlife-one/radiobutton": "0.0.1",
+    "@metlife-one/textinputcontroller": "0.0.1",
+    "@metlife-one/textwithvalue": "0.0.1",
+    "@metlife-one/toastpopup": "0.0.1",
+    "@metlife-one/validationmodal": "0.0.1",
+    "react-native-gifted-charts": "^1.2.42",
+    "react-native-svg": "^13.9.0",
+    "react-native-webview": "^11.26.0",
+    "react-native-permissions": "^3.8.0"
+  }
+}

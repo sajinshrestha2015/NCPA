@@ -1,0 +1,31 @@
+import { StyleSheet } from "react-native";
+import { COLORS } from "@metlife-one/colors/src";
+import { fontFamily } from "@metlife-one/assets";
+
+export const styles = StyleSheet.create({
+  modalExitContainer: {
+    paddingHorizontal: 16,
+    marginTop: 20,
+    marginBottom: 12,
+  },
+  modalExitTitle: {
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    fontSize: 19,
+    lineHeight: 24,
+    color: COLORS.darkestgray,
+  },
+  modalExitSubtitle: {
+    fontFamily: fontFamily.NotoSans.Regular,
+    fontSize: 16,
+    lineHeight: 23,
+    letterSpacing: -0.16,
+    color: COLORS.darkestgray,
+    marginTop: 10,
+    marginBottom: 30,
+  },
+  modalExitButtonContainer: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    marginBottom: 20,
+  },
+});

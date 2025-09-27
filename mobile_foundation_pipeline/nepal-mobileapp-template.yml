@@ -1,0 +1,394 @@
+steps:
+  - checkout: self
+
+  ## Android ##
+
+  - task: qetza.replacetokens.replacetokens-task.replacetokens@3
+    displayName: "Replace $(buildType) tokens"
+    inputs:
+      targetFiles: $(buildGradlePath)
+
+  - task: NodeTool@0
+    condition: eq(variables.isBuildToolInstalled, 'false')
+    displayName: Install nodejs 18.x
+    inputs:
+      versionSource: "spec"
+      versionSpec: "18.x"
+
+  - task: CmdLine@2
+    condition: eq(variables.isBuildToolInstalled, 'false')
+    displayName: Enable yarn
+    inputs:
+      script: |
+        corepack enable
+      workingDirectory: "$(Build.SourcesDirectory)"
+      failOnStderr: true
+
+  - task: JavaToolInstaller@0
+    inputs:
+      versionSpec: "11"
+      jdkArchitectureOption: "x64"
+      jdkSourceOption: "PreInstalled"
+
+  # - task: DeleteFiles@1
+  #   displayName: Delete yarn.lock file
+  #   inputs:
+  #     Contents: 'yarn.lock'
+
+  - task: PowerShell@2
+    displayName: "Increment CustomBuildId"
+    inputs:
+      targetType: "inline"
+      script: |
+        $currentBuildId = $(Build.BuildId)
+        $incrementedBuildId = $currentBuildId + $(BuildIdIncrement)
+        Write-Host "##vso[task.setvariable variable=CustomBuildId]$incrementedBuildId"
+
+  - task: CmdLine@2
+    displayName: Set version number for app build
+    inputs:
+      script: |
+        sed -i "" 's/##buildnumber##/$(CustomBuildId)/g' $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+        cat $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+
+  - task: CmdLine@2
+    displayName: Replaces android package name
+    inputs:
+      script: |
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/_BUCK
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/build.gradle
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/debug/java/com/ncpamobile/ReactNativeFlipper.java
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/AndroidManifest.xml
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/CustomNotificationListener.java
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/MainActivity.java
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/MainApplication.java
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/newarchitecture/MainApplicationReactNativeHost.java
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/newarchitecture/components/MainComponentsRegistry.java
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/newarchitecture/modules/MainApplicationTurboModuleManagerDelegate.java
+
+  - task: CmdLine@2
+    displayName: Removes debuggable flag
+    inputs:
+      script: |
+        sed -i "" 's/android:debuggable="false"//g' $(Build.SourcesDirectory)/packages/NCPAMobile/android/app/src/main/AndroidManifest.xml
+
+  - task: CmdLine@2
+    displayName: Replaces Binah license key with production key
+    inputs:
+      script: |
+        sed -i "" 's/433DD4-48CC33-4737B0-648516-2906DA-45DC91/F2E20C-58B295-4F78A0-9F4B36-AC5A3F-FE20A5/g' $(Build.SourcesDirectory)/packages/features/Binahai/src/BinahCamera/BinahCamera.js
+
+  - task: CmdLine@2
+    displayName: Uncomment Binah import
+    inputs:
+      script: |
+        sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/BinahCamera/BinahCamera.js && sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/shared/components/HealthMonitorView.js
+
+  - task: CmdLine@2
+    displayName: Install RN dependencies
+    inputs:
+      script: |
+        yarn config set httpTimeout 600000 && yarn install && yarn add @react-spring/native -W
+      workingDirectory: "$(Build.SourcesDirectory)"
+      failOnStderr: false
+
+  - task: CmdLine@2
+    displayName: Add Binah dependency
+    inputs:
+      script: |
+        cp -R ./binahsdk ../../binahsdk
+        yarn add 'file:./binahsdk'
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  - task: CmdLine@2
+    displayName: Install React Native
+    inputs:
+      script: |
+        yarn global add react-native-cli
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  - task: CmdLine@2
+    displayName: Bundle React Native
+    inputs:
+      script: |
+        react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  # - task: DeleteFiles@1
+  #   displayName: Delete dir_dir files
+  #   inputs:
+  #       Contents: '**/dir_*'
+  #       SourceFolder: "$(Pipeline.Workspace)/packages/NCPAMobile/android/app/src/main/res"
+
+  - task: CmdLine@2
+    displayName: Delete dir files
+    inputs:
+      script: |
+        rm -rf ./android/app/src/main/res/drawable-*
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  - task: Bash@3
+    displayName: "Comment out Flipper initialization in MainApplication.java"
+    inputs:
+      targetType: "inline"
+      script: |
+        FILE_PATH="/Users/runner/work/1/s/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/MainApplication.java"
+        if [ -f "$FILE_PATH" ]; then
+          sed -i '' 's/^[[:space:]]*ReactNativeFlipper\.initializeFlipper(this, getReactNativeHost()\.getReactInstanceManager());/\/\/ &/' "$FILE_PATH"
+          echo "Line commented out. Here's the relevant section now:"
+          grep -n -C 3 "ReactNativeFlipper" "$FILE_PATH"
+        else
+          echo "Error: File not found at $FILE_PATH"
+          exit 1
+        fi
+
+  - script: cat /Users/runner/work/1/s/packages/NCPAMobile/android/app/src/main/java/com/ncpamobile/MainApplication.java
+    displayName: "MainApplication.java after remark"
+
+  - task: PowerShell@2
+    displayName: Log custom build id Android
+    inputs:
+      targetType: "inline"
+      script: |
+        Write-Host "CustomBuildId Value is : $(CustomBuildId)"
+
+  # - task: Gradle@2
+  #   displayName: Build android
+  #   inputs:
+  #     workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/android"
+  #     gradleWrapperFile: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/gradlew"
+  #     tasks: "clean assembleQADebug :app:bundleQARelease"
+  #     #options: "-PappVersionCode=$(Build.BuildId) -PappVersionName=$(Build.BuildId)"
+  #     options: "-PversionName=$(Build.BuildNumber) -PversionCode=$(CustomBuildId)"
+  #   continueOnError: false
+
+  - task: Gradle@2
+    displayName: "Build Android - release build"
+    inputs:
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/android"
+      gradleWrapperFile: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/gradlew"
+      # tasks: 'clean :app:bundleProductionRelease'
+      tasks: "clean assembleProductionRelease :app:bundleProductionRelease"
+      gradleOptions: "-Xmx2048m"
+      publishJUnitResults: false
+      options: "-PversionName=$(Build.BuildNumber) -PversionCode=$(CustomBuildId)"
+    continueOnError: false
+
+  - task: CmdLine@2
+    displayName: List android artifacts
+    inputs:
+      script: |
+        ls -l
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/app/build/outputs"
+
+  # - task: AndroidSigning@3
+  #   displayName: "Sign Android app"
+  #   inputs:
+  #     apkFiles: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/**/app-qa-release.aab"
+  #     apksign: true
+  #     apksignerKeystoreFile: "/Users/runner/work/_temp/metlife-android.keystore"
+  #     apksignerKeystorePassword: $(keystorePassword)
+  #     apksignerKeystoreAlias: $(keystoreAlias)
+  #     apksignerKeyPassword: $(keyPassword)
+  #     apksignerArguments: "--min-sdk-version 22"
+  #   continueOnError: false
+
+  - task: CopyFiles@2
+    displayName: "Collect android artifacts"
+    inputs:
+      SourceFolder: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/app/build/outputs"
+      Contents: |
+        **/*.aab
+        **/*.apk
+      TargetFolder: "$(Build.ArtifactStagingDirectory)"
+      CleanTargetFolder: true
+      flattenFolders: true
+
+  - task: PublishPipelineArtifact@1
+    displayName: "Publish APK/AAB"
+    inputs:
+      targetPath: "$(Build.ArtifactStagingDirectory)"
+      artifact: "$(buildType)_Android"
+      publishLocation: "pipeline"
+
+  ## iOS ##
+
+  - task: CmdLine@2
+    condition: eq(variables.isBuildToolInstalled, 'false')
+    displayName: Enable yarn
+    inputs:
+      script: |
+        corepack enable
+      workingDirectory: "$(Build.SourcesDirectory)"
+      failOnStderr: true
+
+      # - task: DeleteFiles@1
+      #   displayName: Delete yarn.lock file
+      #   inputs:
+      #     Contents: 'yarn.lock'
+
+      # - task: PowerShell@2
+      #   displayName: 'Increment CustomBuildId'
+      #   inputs:
+      #     targetType: 'inline'
+      #     script: |
+      #       $currentBuildId = $(Build.BuildId)
+      #       $incrementedBuildId = $currentBuildId + $(BuildIdIncrement)
+      #       Write-Host "##vso[task.setvariable variable=CustomBuildId]$incrementedBuildId"
+
+      # - task: CmdLine@2
+      #   displayName: Set version number for app build
+      #   inputs:
+      #     script: |
+      #       sed -i "" 's/##buildnumber##/$(CustomBuildId)/g' $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+      #       cat $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+
+  - task: CmdLine@2
+    displayName: Replaces iOS bundle id
+    inputs:
+      script: |
+        sed -i "" 's/com.metlife.apac.ncpamobile/com.metlife.nepal.business.consumer/g' $(Build.SourcesDirectory)/packages/NCPAMobile/iOS/NCPAMobile.xcodeproj/project.pbxproj
+
+  - task: CmdLine@2
+    displayName: Replaces Binah license key with production key
+    inputs:
+      script: |
+        sed -i "" 's/433DD4-48CC33-4737B0-648516-2906DA-45DC91/F2E20C-58B295-4F78A0-9F4B36-AC5A3F-FE20A5/g' $(Build.SourcesDirectory)/packages/features/Binahai/src/BinahCamera/BinahCamera.js
+
+  - task: CmdLine@2
+    displayName: Uncomment Binah import
+    inputs:
+      script: |
+        sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/BinahCamera/BinahCamera.js && sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/shared/components/HealthMonitorView.js
+
+  - task: CmdLine@2
+    displayName: Install dependencies
+    inputs:
+      script: |
+        yarn config set httpTimeout 600000 && yarn install --ignore-engines
+      # script: |
+      #   yarn config set httpTimeout 600000 && yarn install && yarn add @react-spring/native -W
+      workingDirectory: "$(Build.SourcesDirectory)"
+      failOnStderr: false
+
+  - task: CmdLine@2
+    displayName: Add Binah dependency
+    inputs:
+      script: |
+        cp -R ./binahsdk ../../binahsdk
+        yarn add 'file:./binahsdk'
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  # - task: CocoaPods@0
+  #   displayName: "Install CocoaPods dependencies"
+  #   inputs:
+  #     workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/ios"
+  #     forceRepoUpdate: true
+
+  - script: |
+      echo "Installing CocoaPods"
+      sudo gem install cocoapods
+    displayName: "Install CocoaPods"
+
+  - task: CmdLine@2
+    displayName: Install CocoaPods dependencies
+    inputs:
+      script: |
+        pod install
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/ios"
+      failOnStderr: false
+
+  # - task: PowerShell@2
+  #   displayName: Log custom build id iOS
+  #   inputs:
+  #     targetType: 'inline'
+  #     script: |
+  #       Write-Host "CustomBuildId Value is : $(CustomBuildId)"
+
+  - script: fastlane run increment_build_number build_number:$(CustomBuildId) xcodeproj:ios/NCPAMobile.xcodeproj
+    displayName: Increment build number
+    workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+
+  - task: CmdLine@2
+    displayName: Install React Native
+    inputs:
+      script: |
+        yarn global add react-native-cli
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  - task: CmdLine@2
+    displayName: Bundle React Native
+    inputs:
+      # script: yarn add react-native && react-native bundle --entry-file='index.js' --assets-dest ./ --bundle-output='./ios/main.jsbundle' --dev=false --platform='ios'
+      script: react-native bundle --entry-file='index.js' --assets-dest ./ --bundle-output='./ios/main.jsbundle' --dev=false --platform='ios'
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  - task: DeleteFiles@1
+    displayName: Delete export.plist file
+    inputs:
+      Contents: "export.plist"
+      SourceFolder: $(Pipeline.Workspace)
+
+  - task: Bash@3
+    displayName: "Build export.plist file"
+    inputs:
+      targetType: "inline"
+      script:
+        /usr/libexec/PlistBuddy -c "Add :method string app-store" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :provisioningProfiles dict" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :provisioningProfiles:$(appIdentifier) string $(APPLE_PROV_PROFILE_UUID)" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :signingCertificate string $(APPLE_CERTIFICATE_SIGNING_IDENTITY)" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :signingStyle string manual" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :teamID string $(teamId)" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :iCloudContainerEnvironment string Production" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :stripSwiftSymbols bool true" $(Pipeline.Workspace)/export.plist &&
+        /usr/libexec/PlistBuddy -c "Add :compileBitcode bool false" $(Pipeline.Workspace)/export.plist
+
+  - task: CmdLine@2
+    displayName: Xcode Build Show SDKs
+    inputs:
+      script: xcodebuild -showsdks
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+      failOnStderr: false
+
+  - task: Xcode@5
+    displayName: "Build iOS app"
+    inputs:
+      actions: "archive"
+      scheme: "NCPAMobileProduction"
+      sdk: "iphoneos17.2"
+      configuration: "Release"
+      xcWorkspacePath: "packages/NCPAMobile/ios/NCPAMobile.xcworkspace"
+      xcodeVersion: "default"
+      packageApp: true
+      workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/ios"
+      exportOptions: "plist"
+      exportOptionsPlist: "$(Pipeline.Workspace)/export.plist"
+      # args: 'CODE_SIGNING_ALLOWED=No'
+    continueOnError: false
+
+  - task: CopyFiles@2
+    displayName: "Copy archive to staging folder"
+    inputs:
+      contents: "**/*.ipa"
+      targetFolder: "$(Build.ArtifactStagingDirectory)"
+      flattenFolders: true
+      overWrite: true
+
+  - script: fastlane run resign ipa:"NCPAMobile.ipa" signing_identity:"$(APPLE_CODE_SIGN_IDENTITY)" provisioning_profile:"/Users/runner/Library/MobileDevice/Provisioning Profiles/$(APPLE_PROV_PROFILE_UUID).mobileprovision" bundle_id:$(BUNDLE_ID)
+    displayName: Resign IPA with fastlane
+    workingDirectory: "$(Build.ArtifactStagingDirectory)"
+
+  - task: PublishPipelineArtifact@1
+    displayName: "Publish ipa"
+    inputs:
+      targetPath: "$(Build.ArtifactStagingDirectory)"
+      artifact: "$(buildType)_Artifacts"
+      publishLocation: "pipeline"

@@ -1,0 +1,40 @@
+{
+  "name": "@metlife-one/ambulanceservices",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "@react-navigation/native-stack": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-render-html": "*",
+    "react-native-toast-message": "*",
+    "react-redux": "*",
+    "redux": "*"
+  },
+  "dependencies": {
+    "@metlife-one-nepal/geolocation": "./packages/commons/geolocation",
+    "@metlife-one/ambulanceresultcard": "0.0.1",
+    "@metlife-one/button": "./packages/components/atoms/button",
+    "@metlife-one/colors": "0.0.1",
+    "@metlife-one/customheader": "0.0.1",
+    "@metlife-one/custominput": "0.0.1",
+    "@metlife-one/dashboard": " 0.0.1",
+    "@metlife-one/fontedtext": "0.0.1",
+    "@metlife-one/nodata": "0.0.1",
+    "@metlife-one/searchautocompleteinput": "0.0.1",
+    "@metlife-one/searchlistmodal": "0.0.1",
+    "@metlife-one/tagbox": "0.0.1",
+    "axios": "^1.2.2",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "moxios": "^0.4.0"
+  }
+}

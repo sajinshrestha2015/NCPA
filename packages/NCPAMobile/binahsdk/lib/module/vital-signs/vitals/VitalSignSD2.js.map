@@ -1,0 +1,1 @@
+{"version":3,"names":["VitalSignTypes","VitalSignBase","VitalSignSD2","constructor","value","SD2"],"sourceRoot":"../../../../src","sources":["vital-signs/vitals/VitalSignSD2.ts"],"mappings":"AAAA,SAASA,cAAc,QAAQ,mBAAmB;AAClD,SAASC,aAAa,QAAQ,iBAAiB;AAE/C,OAAO,MAAMC,YAAY,SAASD,aAAa,CAAS;EAEpDE,WAAWA,CAACC,KAAa,EAAE;IACvB,KAAK,CAACJ,cAAc,CAACK,GAAG,EAAED,KAAK,CAAC;EACpC;AACJ"}

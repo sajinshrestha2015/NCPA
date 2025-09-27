@@ -1,0 +1,11 @@
+export const agent = require("./agent.png");
+export const ambulance = require("./ambulance.png");
+export const calculator = require("./calculator.png");
+export const faq = require("./faq.png");
+export const iconMedic = require("./icon-medic.png");
+export const memberCard = require("./member-card.png");
+export const metlife = require("./metlife.png");
+export const pay = require("./pay.png");
+export const moneyRs = require("./money-rs.png");
+export const medic = require("./medic.png");
+export const phone = require("./phone.png");

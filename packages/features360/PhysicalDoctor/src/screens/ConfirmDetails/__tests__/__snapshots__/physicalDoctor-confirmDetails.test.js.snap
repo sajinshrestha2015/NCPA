@@ -1,0 +1,4606 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ConfirmDetails test cases should render correctly and match snapshot 1`] = `
+<View
+  style={
+    {
+      "flex": 1,
+    }
+  }
+>
+  <View
+    collapsable={false}
+    style={
+      {
+        "height": 100,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+        "zIndex": 1,
+      }
+    }
+  >
+    <View
+      collapsable={false}
+      style={
+        {
+          "transform": [
+            {
+              "translateY": 0,
+            },
+          ],
+        }
+      }
+    >
+      <View
+        accessibilityIgnoresInvertColors={true}
+        style={
+          [
+            {
+              "paddingBottom": 7.5,
+              "paddingTop": 11.25,
+              "width": 375,
+            },
+          ]
+        }
+      >
+        <Image
+          onLayout={[Function]}
+          resizeMethod="resize"
+          source={{}}
+          style={
+            [
+              {
+                "bottom": 0,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 0,
+              },
+              {
+                "height": undefined,
+                "width": 375,
+              },
+              undefined,
+            ]
+          }
+        />
+        <View
+          style={
+            [
+              {
+                "height": 60,
+                "paddingBottom": 7.5,
+                "paddingHorizontal": 15,
+                "paddingTop": 11.25,
+                "width": 375,
+                "zIndex": 10,
+              },
+            ]
+          }
+        >
+          <RCTSafeAreaView
+            emulateUnlessSupported={true}
+            style={
+              {
+                "padding": 5,
+              }
+            }
+          >
+            <View
+              collapsable={false}
+              style={
+                {
+                  "transform": [
+                    {
+                      "translateY": 0,
+                    },
+                  ],
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "justifyContent": "space-between",
+                    "zIndex": 10,
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="back-btn"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "height": 20.625,
+                      "opacity": 1,
+                      "width": 20.625,
+                    }
+                  }
+                  testID="back-btn"
+                >
+                  <Image
+                    resizeMode="contain"
+                    source={{}}
+                    style={
+                      {
+                        "height": 20.625,
+                        "tintColor": "white",
+                        "width": 20.625,
+                        "zIndex": 1,
+                      }
+                    }
+                  />
+                </View>
+                <View>
+                  <View
+                    accessibilityLabel="close-btn"
+                    accessible={true}
+                    collapsable={false}
+                    focusable={true}
+                    onClick={[Function]}
+                    onResponderGrant={[Function]}
+                    onResponderMove={[Function]}
+                    onResponderRelease={[Function]}
+                    onResponderTerminate={[Function]}
+                    onResponderTerminationRequest={[Function]}
+                    onStartShouldSetResponder={[Function]}
+                    style={
+                      {
+                        "opacity": 1,
+                      }
+                    }
+                    testID="close-btn"
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        {
+                          "height": 20.625,
+                          "tintColor": "white",
+                          "width": 20.625,
+                          "zIndex": 1,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+          </RCTSafeAreaView>
+        </View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 13.125,
+            }
+          }
+        >
+          <Text
+            accessibilityLabel="animationScrollHeader-counter-text"
+            collapsable={false}
+            style={
+              {
+                "color": "white",
+                "fontSize": 12,
+                "marginTop": 3.75,
+                "transform": [
+                  {
+                    "translateX": 0,
+                  },
+                  {
+                    "translateY": 0,
+                  },
+                ],
+              }
+            }
+            testID="animationScrollHeader-counter-text"
+          >
+            7
+             / 
+            8
+          </Text>
+          <Text
+            collapsable={false}
+            style={{}}
+          >
+            <View
+              onLayout={[Function]}
+              style={{}}
+            >
+              <Text
+                accessibilityLabel="animationScrollHeader-title-text"
+                collapsable={false}
+                currentLine={1}
+                numberOfLines={5}
+                onTextLayout={[Function]}
+                style={
+                  {
+                    "color": "white",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 22.5,
+                    "lineHeight": 25,
+                    "marginTop": 10,
+                    "transform": [
+                      {
+                        "translateX": 0,
+                      },
+                      {
+                        "translateY": 0,
+                      },
+                      {
+                        "scale": 1,
+                      },
+                    ],
+                  }
+                }
+                testID="animationScrollHeader-title-text"
+              >
+                Confirm your details
+              </Text>
+            </View>
+          </Text>
+        </View>
+      </View>
+      <View
+        collapsable={false}
+        style={
+          {
+            "backgroundColor": "white",
+            "zIndex": 999,
+          }
+        }
+      >
+        <LinearGradient
+          colors={
+            [
+              "#4CA9A0",
+              "#A4CE4E",
+            ]
+          }
+          end={
+            {
+              "x": 0.9,
+              "y": 1,
+            }
+          }
+          locations={
+            [
+              0.15,
+              0.85,
+            ]
+          }
+          start={
+            {
+              "x": 0,
+              "y": 0.25,
+            }
+          }
+          style={
+            {
+              "backgroundColor": "black",
+              "height": 13,
+              "width": " 87.5%",
+            }
+          }
+        />
+      </View>
+    </View>
+    <Modal
+      accessibilityLabel="customModal-backdrop-btn"
+      backdropTransitionOutTiming={0}
+      hardwareAccelerated={false}
+      isVisible={false}
+      onBackButtonPress={[Function]}
+      onBackdropPress={[Function]}
+      statusBarTranslucent={true}
+      style={
+        {
+          "margin": 0,
+        }
+      }
+      testID="customModal-backdrop-btn"
+      visible={true}
+    >
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderTopLeftRadius": 20,
+              "borderTopRightRadius": 20,
+              "bottom": 0,
+              "maxHeight": 1279,
+              "minHeight": 200,
+              "paddingTop": 30,
+              "position": "absolute",
+              "width": 750,
+            },
+            {
+              "height": undefined,
+            },
+            {
+              "height": "auto",
+              "paddingBottom": 1,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "height": 20,
+              "justifyContent": "center",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 14,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="customModal-close-btn"
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+                "paddingLeft": 10,
+                "paddingVertical": 10,
+                "position": "absolute",
+                "right": 16,
+              }
+            }
+            testID="customModal-close-btn"
+          >
+            <Image
+              source={{}}
+              style={
+                {
+                  "height": 20,
+                  "resizeMode": "contain",
+                  "tintColor": "#333333",
+                  "width": 20,
+                }
+              }
+            />
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignSelf": "center",
+              "backgroundColor": "#d9d9d6",
+              "height": 1,
+              "marginTop": 15,
+              "width": 718,
+            }
+          }
+        />
+        <View>
+          <View
+            style={
+              {
+                "paddingHorizontal": 15,
+                "paddingTop": 7.5,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "MetLifeCircular-Bold",
+                  "fontSize": 25,
+                  "lineHeight": 28,
+                }
+              }
+            >
+              Are you sure you want to exit?
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 16,
+                  "lineHeight": 20,
+                  "marginTop": 15,
+                }
+              }
+            >
+              You will lose the data that you have entered.
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "justifyContent": "space-around",
+                    "marginTop": 30,
+                  },
+                  {
+                    "flexDirection": "row",
+                  },
+                ]
+              }
+            >
+              <View>
+                <View
+                  accessibilityLabel="validationModal-secondary-btn"
+                  accessibilityState={
+                    {
+                      "disabled": false,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onBlur={[Function]}
+                  onClick={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "backgroundColor": "#3B71F3",
+                        "borderRadius": 8,
+                        "justifyContent": "center",
+                        "marginVertical": 5,
+                        "paddingBottom": 15,
+                        "paddingRight": 20,
+                        "paddingStart": 20,
+                        "paddingTop": 15,
+                      },
+                      {
+                        "backgroundColor": "#FFF",
+                        "borderColor": "#007ABC",
+                        "borderWidth": 2,
+                      },
+                      {
+                        "minWidth": 161.25,
+                      },
+                    ]
+                  }
+                  testID="validationModal-secondary-btn"
+                >
+                  <View
+                    collapsable={false}
+                    style={
+                      {
+                        "opacity": 1,
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        [
+                          {
+                            "color": "#ffffff",
+                            "fontFamily": "NotoSans-Bold",
+                            "fontSize": 14,
+                            "fontWeight": "bold",
+                            "letterSpacing": 0,
+                            "lineHeight": 19,
+                          },
+                          {
+                            "color": "#007ABC",
+                          },
+                          undefined,
+                        ]
+                      }
+                    >
+                      Exit
+                    </Text>
+                  </View>
+                </View>
+              </View>
+              <View>
+                <View
+                  accessibilityLabel="validationModal-primary-btn"
+                  accessibilityState={
+                    {
+                      "disabled": false,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onBlur={[Function]}
+                  onClick={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "backgroundColor": "#3B71F3",
+                        "borderRadius": 8,
+                        "justifyContent": "center",
+                        "marginVertical": 5,
+                        "paddingBottom": 15,
+                        "paddingRight": 20,
+                        "paddingStart": 20,
+                        "paddingTop": 15,
+                      },
+                      {
+                        "backgroundColor": "#007ABC",
+                        "borderColor": "#007ABC",
+                      },
+                      {
+                        "borderWidth": 2,
+                      },
+                      {
+                        "minWidth": 161.25,
+                      },
+                    ]
+                  }
+                  testID="validationModal-primary-btn"
+                >
+                  <View
+                    collapsable={false}
+                    style={
+                      {
+                        "opacity": 1,
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        [
+                          {
+                            "color": "#ffffff",
+                            "fontFamily": "NotoSans-Bold",
+                            "fontSize": 14,
+                            "fontWeight": "bold",
+                            "letterSpacing": 0,
+                            "lineHeight": 19,
+                          },
+                          {
+                            "color": "#FFFFFF",
+                          },
+                          undefined,
+                        ]
+                      }
+                    >
+                      Continue
+                    </Text>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View />
+    </Modal>
+    <Modal
+      accessibilityLabel="customModal-backdrop-btn"
+      backdropTransitionOutTiming={0}
+      hardwareAccelerated={false}
+      isVisible={false}
+      onBackButtonPress={[Function]}
+      onBackdropPress={[Function]}
+      statusBarTranslucent={true}
+      style={
+        {
+          "margin": 0,
+        }
+      }
+      testID="customModal-backdrop-btn"
+      visible={true}
+    >
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#ffffff",
+              "borderTopLeftRadius": 20,
+              "borderTopRightRadius": 20,
+              "bottom": 0,
+              "maxHeight": 1279,
+              "minHeight": 200,
+              "paddingTop": 30,
+              "position": "absolute",
+              "width": 750,
+            },
+            {
+              "height": undefined,
+            },
+            {
+              "height": "auto",
+              "paddingBottom": 1,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "height": 20,
+              "justifyContent": "center",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 14,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="customModal-close-btn"
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+                "paddingLeft": 10,
+                "paddingVertical": 10,
+                "position": "absolute",
+                "right": 16,
+              }
+            }
+            testID="customModal-close-btn"
+          >
+            <Image
+              source={{}}
+              style={
+                {
+                  "height": 20,
+                  "resizeMode": "contain",
+                  "tintColor": "#333333",
+                  "width": 20,
+                }
+              }
+            />
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignSelf": "center",
+              "backgroundColor": "#d9d9d6",
+              "height": 1,
+              "marginTop": 15,
+              "width": 718,
+            }
+          }
+        />
+        <View>
+          <View
+            style={
+              {
+                "paddingHorizontal": 15,
+                "paddingTop": 7.5,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "MetLifeCircular-Bold",
+                  "fontSize": 25,
+                  "lineHeight": 28,
+                }
+              }
+            >
+              No internet connection.
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 16,
+                  "lineHeight": 20,
+                  "marginTop": 15,
+                }
+              }
+            >
+              Your internet connection was interrupted. Please connect to Wi-Fi or mobile data to continue.
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "justifyContent": "space-around",
+                    "marginTop": 30,
+                  },
+                  {
+                    "flexDirection": "column",
+                  },
+                ]
+              }
+            >
+              <View>
+                <View
+                  accessibilityLabel="validationModal-primary-btn"
+                  accessibilityState={
+                    {
+                      "disabled": false,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onBlur={[Function]}
+                  onClick={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "backgroundColor": "#3B71F3",
+                        "borderRadius": 8,
+                        "justifyContent": "center",
+                        "marginVertical": 5,
+                        "paddingBottom": 15,
+                        "paddingRight": 20,
+                        "paddingStart": 20,
+                        "paddingTop": 15,
+                      },
+                      {
+                        "backgroundColor": "#007ABC",
+                        "borderColor": "#007ABC",
+                      },
+                      {
+                        "borderWidth": 2,
+                      },
+                      {
+                        "minWidth": 161.25,
+                      },
+                    ]
+                  }
+                  testID="validationModal-primary-btn"
+                >
+                  <View
+                    collapsable={false}
+                    style={
+                      {
+                        "opacity": 1,
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        [
+                          {
+                            "color": "#ffffff",
+                            "fontFamily": "NotoSans-Bold",
+                            "fontSize": 14,
+                            "fontWeight": "bold",
+                            "letterSpacing": 0,
+                            "lineHeight": 19,
+                          },
+                          {
+                            "color": "#FFFFFF",
+                          },
+                          undefined,
+                        ]
+                      }
+                    >
+                      Retry
+                    </Text>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View />
+    </Modal>
+  </View>
+  <RCTScrollView
+    collapsable={false}
+    contentContainerStyle={
+      {
+        "paddingBottom": 1,
+        "paddingTop": 4.75,
+      }
+    }
+    onScroll={[Function]}
+    scrollEventThrottle={16}
+    showsVerticalScrollIndicator={false}
+    style={{}}
+  >
+    <View>
+      <View
+        accessibilityLabel="confirmation-edit-btn-patient"
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "paddingBottom": 7.5,
+            "paddingHorizontal": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "borderBottomWidth": 1.3,
+              "borderColor": "#00000029",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginTop": 11.25,
+              "paddingBottom": 3.75,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+              }
+            }
+          >
+            Patient Information
+          </Text>
+          <View
+            accessibilityLabel="confirmation-edit-btn-patient"
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+            testID="confirmation-edit-btn-patient"
+          >
+            <Text
+              style={
+                {
+                  "color": "#007ABC",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Edit
+            </Text>
+          </View>
+        </View>
+        <View>
+          <View
+            style={
+              {
+                "marginTop": 5.625,
+              }
+            }
+          />
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Patient Name
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                >
+                  Rahul
+                </Text>
+              </View>
+            </View>
+          </View>
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Contact Number
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                >
+                  +977 9866429659
+                </Text>
+              </View>
+            </View>
+          </View>
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Email
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                >
+                  rahulshakya@hotmail.com
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        accessibilityLabel="confirmation-edit-btn-contact"
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "paddingBottom": 7.5,
+            "paddingHorizontal": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "borderBottomWidth": 1.3,
+              "borderColor": "#00000029",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginTop": 11.25,
+              "paddingBottom": 3.75,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+              }
+            }
+          >
+            Contact Information
+          </Text>
+          <View
+            accessibilityLabel="confirmation-edit-btn-contact"
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+            testID="confirmation-edit-btn-contact"
+          >
+            <Text
+              style={
+                {
+                  "color": "#007ABC",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Edit
+            </Text>
+          </View>
+        </View>
+        <View>
+          <View
+            style={
+              {
+                "marginTop": 5.625,
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "fontFamily": "NotoSans",
+                    "fontSize": 16,
+                    "lineHeight": 20,
+                  },
+                  {
+                    "color": "#333333",
+                  },
+                ]
+              }
+            >
+              The doctor’s office will call to confirm your appointment within
+              <Text
+                style={
+                  {
+                    "fontFamily": "NotoSans-Bold",
+                  }
+                }
+              >
+                 
+                2 business days
+              </Text>
+              .
+            </Text>
+          </View>
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Name
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                />
+              </View>
+            </View>
+          </View>
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Contact Number
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                >
+                  +977 
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        accessibilityLabel="confirmation-edit-btn-service"
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "paddingBottom": 7.5,
+            "paddingHorizontal": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "borderBottomWidth": 1.3,
+              "borderColor": "#00000029",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginTop": 11.25,
+              "paddingBottom": 3.75,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+              }
+            }
+          >
+            Consultation Details
+          </Text>
+        </View>
+        <View>
+          <View
+            style={
+              {
+                "marginTop": 5.625,
+              }
+            }
+          />
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Medical Concern / Specialty
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                />
+              </View>
+            </View>
+          </View>
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Hospital
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                />
+              </View>
+            </View>
+          </View>
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Selected doctor
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                />
+              </View>
+            </View>
+          </View>
+          <View>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "marginTop": 7.5,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "width": 67.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#75787B",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 12,
+                      "lineHeight": 17,
+                    }
+                  }
+                >
+                  Date
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginLeft": 7.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    }
+                  }
+                />
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        showEdit={true}
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "paddingBottom": 7.5,
+            "paddingHorizontal": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "borderBottomWidth": 1.3,
+              "borderColor": "#00000029",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginTop": 11.25,
+              "paddingBottom": 3.75,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+              }
+            }
+          >
+            Medical Symptoms (optional)
+          </Text>
+          <View
+            accessibilityLabel="medicalSymptomDetails-edit-btn"
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+            testID="medicalSymptomDetails-edit-btn"
+          >
+            <Text
+              style={
+                {
+                  "color": "#007ABC",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Edit
+            </Text>
+          </View>
+        </View>
+        <View>
+          <Text
+            style={
+              {
+                "color": "#707070",
+                "fontFamily": "NotoSans",
+                "fontSize": 14,
+                "marginTop": 7.5,
+              }
+            }
+          >
+            Note for the Doctor
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans-SemiBold",
+                "fontSize": 16,
+                "marginTop": 1.875,
+              }
+            }
+          />
+        </View>
+        <Modal
+          animationIn="fadeIn"
+          animationOut="fadeOut"
+          backdropOpacity={1}
+          backdropTransitionOutTiming={0}
+          hardwareAccelerated={false}
+          isVisible={false}
+          statusBarTranslucent={true}
+          style={
+            {
+              "backgroundColor": "#000000",
+              "marginHorizontal": 0,
+              "marginVertical": 0,
+            }
+          }
+          visible={true}
+        >
+          <View
+            style={
+              {
+                "alignItems": "flex-end",
+                "flex": 0.1,
+                "justifyContent": "flex-end",
+                "paddingHorizontal": 15,
+              }
+            }
+          >
+            <View
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              hitSlop={
+                {
+                  "bottom": 10,
+                  "left": 10,
+                  "right": 10,
+                  "top": 10,
+                }
+              }
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  [
+                    {
+                      "height": 11.25,
+                      "width": 11.25,
+                    },
+                    {
+                      "tintColor": "#FFFFFF",
+                    },
+                  ]
+                }
+              />
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "flex": 0.9,
+              }
+            }
+          >
+            <View
+              source={
+                {
+                  "uri": undefined,
+                }
+              }
+              style={
+                {
+                  "height": "100%",
+                  "width": "100%",
+                }
+              }
+            />
+          </View>
+        </Modal>
+      </View>
+      <View
+        style={
+          {
+            "paddingHorizontal": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "paddingTop": 18.75,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "color": "#75787b",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 12,
+                    "lineHeight": 17,
+                  },
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans-SemiBold",
+                    "fontSize": 16,
+                  },
+                ]
+              }
+            >
+              Total
+            </Text>
+            <Text
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans-SemiBold",
+                    "fontSize": 16,
+                    "lineHeight": 23,
+                  },
+                  {
+                    "color": "#333333",
+                    "fontSize": 19,
+                  },
+                ]
+              }
+            >
+              <Text
+                style={
+                  [
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans-SemiBold",
+                      "fontSize": 16,
+                      "lineHeight": 23,
+                    },
+                    {
+                      "fontFamily": "NotoSans",
+                    },
+                    {
+                      "color": "#333333",
+                      "fontSize": 19,
+                    },
+                  ]
+                }
+              >
+                Rs.
+              </Text>
+               
+              0
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "borderBottomWidth": 1.3,
+              "borderColor": "#00000029",
+              "marginTop": 18.75,
+            }
+          }
+        />
+        <View
+          style={
+            {
+              "paddingTop": 18.75,
+            }
+          }
+        >
+          <View>
+            <View
+              accessibilityLabel="myCheckbox"
+              accessibilityState={
+                {
+                  "disabled": false,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "marginVertical": 5,
+                  "opacity": 1,
+                }
+              }
+              testID="myCheckbox"
+            >
+              <View
+                style={
+                  [
+                    {
+                      "flexDirection": "row",
+                    },
+                    {},
+                  ]
+                }
+              >
+                <View>
+                  <View
+                    style={
+                      {
+                        "backgroundColor": "#707070",
+                        "borderRadius": 6,
+                        "height": 24,
+                        "marginTop": 2,
+                        "padding": 2.5,
+                        "width": 24,
+                      }
+                    }
+                  >
+                    <View
+                      style={
+                        {
+                          "backgroundColor": "#ffffff",
+                          "borderRadius": 4,
+                          "flex": 1,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+                <View
+                  style={
+                    [
+                      {
+                        "width": 5,
+                      },
+                    ]
+                  }
+                />
+                <View
+                  style={
+                    {
+                      "flex": 1,
+                      "paddingLeft": 7.5,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#333333",
+                          "fontFamily": "NotoSans",
+                          "fontSize": 16,
+                        },
+                      ]
+                    }
+                  >
+                    I have read and agreed to the 
+                    <View />
+                     and 
+                    <View />
+                     of MetLife services.
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View>
+          <View
+            accessibilityLabel="PrimaryButton"
+            accessibilityState={
+              {
+                "disabled": false,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#3B71F3",
+                  "borderRadius": 8,
+                  "justifyContent": "center",
+                  "marginVertical": 5,
+                  "paddingBottom": 15,
+                  "paddingRight": 20,
+                  "paddingStart": 20,
+                  "paddingTop": 15,
+                },
+                {
+                  "backgroundColor": "#007ABC",
+                  "borderColor": "#007ABC",
+                },
+                {
+                  "borderWidth": 2,
+                },
+                {
+                  "marginTop": 11.25,
+                },
+              ]
+            }
+            testID="PrimaryButton"
+          >
+            <View
+              collapsable={false}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+            >
+              <Text
+                style={
+                  [
+                    {
+                      "color": "#ffffff",
+                      "fontFamily": "NotoSans-Bold",
+                      "fontSize": 14,
+                      "fontWeight": "bold",
+                      "letterSpacing": 0,
+                      "lineHeight": 19,
+                    },
+                    {
+                      "color": "#FFFFFF",
+                    },
+                    undefined,
+                  ]
+                }
+              >
+                Proceed To Payment
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+  <Modal
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "justifyContent": "flex-end",
+        "margin": 0,
+      }
+    }
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "white",
+            "borderTopLeftRadius": 18.75,
+            "borderTopRightRadius": 18.75,
+            "height": "auto",
+            "paddingHorizontal": 15,
+          },
+          {
+            "paddingBottom": 0,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "paddingVertical": 22.5,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flex": 0.1,
+            }
+          }
+        />
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flex": 0.8,
+              "justifyContent": "center",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "black",
+              }
+            }
+          >
+            Edit
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.1,
+            }
+          }
+        >
+          <View
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={
+              {
+                "bottom": 5,
+                "left": 5,
+                "right": 5,
+                "top": 5,
+              }
+            }
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+            testID="customModal-close-btn"
+          >
+            <Image
+              source={{}}
+              style={
+                {
+                  "height": 20,
+                  "marginLeft": 10,
+                  "marginRight": 5,
+                  "width": 20,
+                }
+              }
+            />
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#D9D9D6",
+            "borderTopWidth": 1,
+          }
+        }
+      />
+      <View
+        style={
+          {
+            "marginTop": 15,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "MetLifeCircular-Bold",
+              "fontSize": 19,
+            }
+          }
+        >
+          Patient Information
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "maxHeight": 120,
+          }
+        }
+      >
+        <RCTScrollView
+          showsVerticalScrollIndicator={false}
+        >
+          <View>
+            <View>
+              <View
+                style={
+                  {
+                    "marginTop": 15,
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="textInputController-text-btn"
+                  accessibilityState={
+                    {
+                      "disabled": true,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "backgroundColor": "#ffffff",
+                      "height": 64,
+                      "justifyContent": "flex-end",
+                      "opacity": 1,
+                      "textAlign": "left",
+                      "width": "100%",
+                    }
+                  }
+                  testID="textInputController-text-btn"
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#707070",
+                        "fontSize": 12,
+                        "height": 20,
+                        "paddingLeft": 5,
+                      }
+                    }
+                  >
+                    Patient Name
+                  </Text>
+                  <View
+                    pointerEvents="auto"
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "borderBottomWidth": 1,
+                          "flexDirection": "row",
+                          "height": 42,
+                          "paddingHorizontal": 5,
+                        },
+                        {
+                          "borderBottomColor": "#007abc",
+                        },
+                      ]
+                    }
+                  >
+                    <TextInput
+                      accessibilityLabel="textInputController-text-input"
+                      blurOnSubmit={false}
+                      editable={true}
+                      keyboardType="default"
+                      onBlur={[Function]}
+                      onChangeText={[Function]}
+                      onFocus={[Function]}
+                      onSubmitEditing={[Function]}
+                      placeholder="Patient Name"
+                      placeholderTextColor="#75787b"
+                      returnKeyType="next"
+                      secureTextEntry={false}
+                      selectTextOnFocus={true}
+                      style={
+                        [
+                          {
+                            "flex": 1,
+                            "fontSize": 16,
+                            "height": 40,
+                            "margin": 0,
+                            "padding": 0,
+                            "width": "100%",
+                          },
+                          {
+                            "color": "#000000",
+                          },
+                        ]
+                      }
+                      testID="editInformationModal-patientname-input"
+                      value="Rahul"
+                    />
+                  </View>
+                </View>
+              </View>
+              <View
+                style={
+                  {
+                    "marginTop": 15,
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="textInputController-text-btn"
+                  accessibilityState={
+                    {
+                      "disabled": true,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "backgroundColor": "#ffffff",
+                      "height": 64,
+                      "justifyContent": "flex-end",
+                      "opacity": 1,
+                      "textAlign": "left",
+                      "width": "100%",
+                    }
+                  }
+                  testID="textInputController-text-btn"
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#707070",
+                        "fontSize": 12,
+                        "height": 20,
+                        "paddingLeft": 5,
+                      }
+                    }
+                  >
+                    Contact Number
+                  </Text>
+                  <View
+                    pointerEvents="auto"
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "borderBottomWidth": 1,
+                          "flexDirection": "row",
+                          "height": 42,
+                          "paddingHorizontal": 5,
+                        },
+                        {
+                          "borderBottomColor": "#007abc",
+                        },
+                      ]
+                    }
+                  >
+                    <TextInput
+                      accessibilityLabel="textInputController-text-input"
+                      blurOnSubmit={false}
+                      editable={true}
+                      keyboardType="number-pad"
+                      onBlur={[Function]}
+                      onChangeText={[Function]}
+                      onFocus={[Function]}
+                      onSubmitEditing={[Function]}
+                      placeholder="Contact Number"
+                      placeholderTextColor="#75787b"
+                      returnKeyType="done"
+                      secureTextEntry={false}
+                      selectTextOnFocus={true}
+                      style={
+                        [
+                          {
+                            "flex": 1,
+                            "fontSize": 16,
+                            "height": 40,
+                            "margin": 0,
+                            "padding": 0,
+                            "width": "100%",
+                          },
+                          {
+                            "color": "#000000",
+                          },
+                        ]
+                      }
+                      testID="editInformationModal-patientnumber-input"
+                      value="9866429659"
+                    />
+                  </View>
+                </View>
+              </View>
+              <View
+                style={
+                  {
+                    "marginTop": 15,
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="textInputController-text-btn"
+                  accessibilityState={
+                    {
+                      "disabled": true,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "backgroundColor": "#ffffff",
+                      "height": 64,
+                      "justifyContent": "flex-end",
+                      "opacity": 1,
+                      "textAlign": "left",
+                      "width": "100%",
+                    }
+                  }
+                  testID="textInputController-text-btn"
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#707070",
+                        "fontSize": 12,
+                        "height": 20,
+                        "paddingLeft": 5,
+                      }
+                    }
+                  >
+                    Contact Email
+                  </Text>
+                  <View
+                    pointerEvents="auto"
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "borderBottomWidth": 1,
+                          "flexDirection": "row",
+                          "height": 42,
+                          "paddingHorizontal": 5,
+                        },
+                        {
+                          "borderBottomColor": "#007abc",
+                        },
+                      ]
+                    }
+                  >
+                    <TextInput
+                      accessibilityLabel="textInputController-text-input"
+                      blurOnSubmit={false}
+                      editable={true}
+                      keyboardType="default"
+                      onBlur={[Function]}
+                      onChangeText={[Function]}
+                      onFocus={[Function]}
+                      onSubmitEditing={[Function]}
+                      placeholder="Contact Email"
+                      placeholderTextColor="#75787b"
+                      returnKeyType="next"
+                      secureTextEntry={false}
+                      selectTextOnFocus={true}
+                      style={
+                        [
+                          {
+                            "flex": 1,
+                            "fontSize": 16,
+                            "height": 40,
+                            "margin": 0,
+                            "padding": 0,
+                            "width": "100%",
+                          },
+                          {
+                            "color": "#000000",
+                          },
+                        ]
+                      }
+                      testID="editInformationModal-patientcontact-input"
+                      value="rahulshakya@hotmail.com"
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+        </RCTScrollView>
+      </View>
+      <View>
+        <View
+          accessibilityLabel="PrimaryButton"
+          accessibilityState={
+            {
+              "disabled": false,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "backgroundColor": "#3B71F3",
+                "borderRadius": 8,
+                "justifyContent": "center",
+                "marginVertical": 5,
+                "paddingBottom": 15,
+                "paddingRight": 20,
+                "paddingStart": 20,
+                "paddingTop": 15,
+              },
+              {
+                "backgroundColor": "#007ABC",
+                "borderColor": "#007ABC",
+              },
+              {
+                "borderWidth": 2,
+              },
+              {
+                "marginBottom": 22.5,
+                "marginHorizontal": 15,
+                "marginTop": 18.75,
+              },
+            ]
+          }
+          testID="editInformationModal-save-btn"
+        >
+          <View
+            collapsable={false}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "color": "#ffffff",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "fontWeight": "bold",
+                    "letterSpacing": 0,
+                    "lineHeight": 19,
+                  },
+                  {
+                    "color": "#FFFFFF",
+                  },
+                  undefined,
+                ]
+              }
+            >
+              Save
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </Modal>
+  <Modal
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "justifyContent": "flex-end",
+        "margin": 0,
+      }
+    }
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "white",
+            "borderTopLeftRadius": 18.75,
+            "borderTopRightRadius": 18.75,
+            "height": "auto",
+            "paddingHorizontal": 15,
+          },
+          {
+            "paddingBottom": 0,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "paddingVertical": 22.5,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flex": 0.1,
+            }
+          }
+        />
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flex": 0.8,
+              "justifyContent": "center",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "black",
+              }
+            }
+          >
+            Edit
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.1,
+            }
+          }
+        >
+          <View
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={
+              {
+                "bottom": 5,
+                "left": 5,
+                "right": 5,
+                "top": 5,
+              }
+            }
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+            testID="customModal-close-btn"
+          >
+            <Image
+              source={{}}
+              style={
+                {
+                  "height": 20,
+                  "marginLeft": 10,
+                  "marginRight": 5,
+                  "width": 20,
+                }
+              }
+            />
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#D9D9D6",
+            "borderTopWidth": 1,
+          }
+        }
+      />
+      <View
+        style={
+          {
+            "marginTop": 15,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "MetLifeCircular-Bold",
+              "fontSize": 19,
+            }
+          }
+        >
+          Contact Information
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "maxHeight": 120,
+          }
+        }
+      >
+        <RCTScrollView
+          showsVerticalScrollIndicator={false}
+        >
+          <View>
+            <View>
+              <View
+                style={
+                  {
+                    "marginTop": 15,
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="textInputController-text-btn"
+                  accessibilityState={
+                    {
+                      "disabled": true,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "backgroundColor": "#ffffff",
+                      "height": 64,
+                      "justifyContent": "flex-end",
+                      "opacity": 1,
+                      "textAlign": "left",
+                      "width": "100%",
+                    }
+                  }
+                  testID="textInputController-text-btn"
+                >
+                  <View
+                    pointerEvents="auto"
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "borderBottomWidth": 1,
+                          "flexDirection": "row",
+                          "height": 42,
+                          "paddingHorizontal": 5,
+                        },
+                        {
+                          "borderBottomColor": "#007abc",
+                        },
+                      ]
+                    }
+                  >
+                    <TextInput
+                      accessibilityLabel="textInputController-text-input"
+                      blurOnSubmit={false}
+                      editable={true}
+                      keyboardType="default"
+                      onBlur={[Function]}
+                      onChangeText={[Function]}
+                      onFocus={[Function]}
+                      onSubmitEditing={[Function]}
+                      placeholder="Contact Name"
+                      placeholderTextColor="#75787b"
+                      returnKeyType="next"
+                      secureTextEntry={false}
+                      selectTextOnFocus={true}
+                      style={
+                        [
+                          {
+                            "flex": 1,
+                            "fontSize": 16,
+                            "height": 40,
+                            "margin": 0,
+                            "padding": 0,
+                            "width": "100%",
+                          },
+                          {
+                            "color": "#000000",
+                          },
+                        ]
+                      }
+                      testID="editInformationModal-contactname-input"
+                      value=""
+                    />
+                  </View>
+                </View>
+              </View>
+              <View
+                style={
+                  {
+                    "marginTop": 15,
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="textInputController-text-btn"
+                  accessibilityState={
+                    {
+                      "disabled": true,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "backgroundColor": "#ffffff",
+                      "height": 64,
+                      "justifyContent": "flex-end",
+                      "opacity": 1,
+                      "textAlign": "left",
+                      "width": "100%",
+                    }
+                  }
+                  testID="textInputController-text-btn"
+                >
+                  <View
+                    pointerEvents="auto"
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "borderBottomWidth": 1,
+                          "flexDirection": "row",
+                          "height": 42,
+                          "paddingHorizontal": 5,
+                        },
+                        {
+                          "borderBottomColor": "#007abc",
+                        },
+                      ]
+                    }
+                  >
+                    <TextInput
+                      accessibilityLabel="textInputController-text-input"
+                      blurOnSubmit={false}
+                      editable={true}
+                      keyboardType="number-pad"
+                      onBlur={[Function]}
+                      onChangeText={[Function]}
+                      onFocus={[Function]}
+                      onSubmitEditing={[Function]}
+                      placeholder="Contact Number"
+                      placeholderTextColor="#75787b"
+                      returnKeyType="done"
+                      secureTextEntry={false}
+                      selectTextOnFocus={true}
+                      style={
+                        [
+                          {
+                            "flex": 1,
+                            "fontSize": 16,
+                            "height": 40,
+                            "margin": 0,
+                            "padding": 0,
+                            "width": "100%",
+                          },
+                          {
+                            "color": "#000000",
+                          },
+                        ]
+                      }
+                      testID="editInformationModal-contactnumber-input"
+                      value=""
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+        </RCTScrollView>
+      </View>
+      <View>
+        <View
+          accessibilityLabel="PrimaryButton"
+          accessibilityState={
+            {
+              "disabled": false,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "backgroundColor": "#3B71F3",
+                "borderRadius": 8,
+                "justifyContent": "center",
+                "marginVertical": 5,
+                "paddingBottom": 15,
+                "paddingRight": 20,
+                "paddingStart": 20,
+                "paddingTop": 15,
+              },
+              {
+                "backgroundColor": "#007ABC",
+                "borderColor": "#007ABC",
+              },
+              {
+                "borderWidth": 2,
+              },
+              {
+                "marginBottom": 22.5,
+                "marginHorizontal": 15,
+                "marginTop": 18.75,
+              },
+            ]
+          }
+          testID="editInformationModal-save-btn"
+        >
+          <View
+            collapsable={false}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "color": "#ffffff",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "fontWeight": "bold",
+                    "letterSpacing": 0,
+                    "lineHeight": 19,
+                  },
+                  {
+                    "color": "#FFFFFF",
+                  },
+                  undefined,
+                ]
+              }
+            >
+              Save
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </Modal>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": 375,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        >
+          Edit
+        </Text>
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "height": 273.75,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <RCTScrollView
+            showsVerticalScrollIndicator={false}
+          >
+            <View>
+              <View
+                style={
+                  {
+                    "paddingHorizontal": 15,
+                  }
+                }
+              >
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "flexDirection": "row",
+                      "justifyContent": "space-between",
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "MetLifeCircular-Bold",
+                        "fontSize": 19,
+                      }
+                    }
+                  >
+                    Medical Symptoms (optional)
+                  </Text>
+                  <Text
+                    onPress={[Function]}
+                    style={
+                      {
+                        "color": "#007ABC",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 14,
+                      }
+                    }
+                  >
+                    Clear all
+                  </Text>
+                </View>
+                <TextInput
+                  accessibilityLabel="editMedicalSymptomsModal-input-text"
+                  maxLength={1001}
+                  multiline={true}
+                  onChangeText={[Function]}
+                  placeholder="Please describe how your symptoms feel, how intense and how often they occur (optional)"
+                  placeholderTextColor="#75787B"
+                  style={
+                    [
+                      {
+                        "borderColor": "#007ABC",
+                        "borderRadius": 7.5,
+                        "borderWidth": 1.8,
+                        "color": "#333333",
+                        "fontFamily": "NotoSans",
+                        "fontSize": 16,
+                        "marginTop": 7.5,
+                        "maxHeight": 150,
+                        "minHeight": 75,
+                        "paddingBottom": 7.5,
+                        "paddingHorizontal": 15,
+                        "paddingTop": 7.5,
+                        "textAlignVertical": "top",
+                      },
+                      {
+                        "borderColor": "#007ABC",
+                      },
+                    ]
+                  }
+                  testID="editMedicalSymptomsModal-input-text"
+                  value=""
+                />
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#75787B",
+                        "fontFamily": "NotoSans",
+                        "fontSize": 12,
+                        "marginTop": 3.75,
+                      },
+                      {
+                        "color": "#75787B",
+                      },
+                    ]
+                  }
+                >
+                  1000/1000 characters left
+                   
+                </Text>
+                <View
+                  style={
+                    {
+                      "marginTop": 15,
+                    }
+                  }
+                >
+                  <View
+                    accessibilityState={
+                      {
+                        "disabled": false,
+                      }
+                    }
+                    accessible={true}
+                    collapsable={false}
+                    focusable={true}
+                    onBlur={[Function]}
+                    onClick={[Function]}
+                    onFocus={[Function]}
+                    onResponderGrant={[Function]}
+                    onResponderMove={[Function]}
+                    onResponderRelease={[Function]}
+                    onResponderTerminate={[Function]}
+                    onResponderTerminationRequest={[Function]}
+                    onStartShouldSetResponder={[Function]}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "alignSelf": "flex-start",
+                          "borderRadius": 8,
+                          "height": 50,
+                          "justifyContent": "center",
+                          "minWidth": 114,
+                          "paddingHorizontal": 20,
+                          "paddingVertical": 10,
+                        },
+                        undefined,
+                        {
+                          "height": 40,
+                          "paddingVertical": 5,
+                        },
+                        false,
+                        false,
+                        {
+                          "backgroundColor": "#ffffff",
+                          "borderColor": "#007abc",
+                          "borderWidth": 2,
+                        },
+                        false,
+                        false,
+                        false,
+                        false,
+                        false,
+                        false,
+                        false,
+                      ]
+                    }
+                  >
+                    <View
+                      style={
+                        {
+                          "alignItems": "center",
+                          "flexDirection": "row",
+                          "justifyContent": "center",
+                        }
+                      }
+                    >
+                      <Image
+                        source={{}}
+                        style={
+                          [
+                            {
+                              "height": 24,
+                              "marginRight": 4,
+                              "width": 24,
+                            },
+                            false,
+                            false,
+                            {
+                              "tintColor": "#007abc",
+                            },
+                            false,
+                            false,
+                            false,
+                            false,
+                            false,
+                            false,
+                            false,
+                          ]
+                        }
+                      />
+                      <Text
+                        style={
+                          [
+                            {
+                              "fontFamily": "NotoSans-Bold",
+                              "fontSize": 14,
+                              "lineHeight": 19,
+                            },
+                            false,
+                            false,
+                            {
+                              "color": "#007abc",
+                            },
+                            false,
+                            false,
+                            false,
+                            false,
+                            false,
+                            false,
+                          ]
+                        }
+                      >
+                        Upload Document
+                      </Text>
+                    </View>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "marginTop": 1.875,
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        {
+                          "color": "#75787B",
+                          "fontFamily": "NotoSans",
+                          "fontSize": 12,
+                        }
+                      }
+                    >
+                      Accepted File Format: PNG, JPEG, PDF (Max Size: 5 MB)
+                    </Text>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "marginTop": 3.75,
+                      }
+                    }
+                  />
+                  <Modal
+                    accessibilityLabel="customModal-backdrop-btn"
+                    backdropTransitionOutTiming={0}
+                    hardwareAccelerated={false}
+                    isVisible={false}
+                    onBackButtonPress={[Function]}
+                    onBackdropPress={[Function]}
+                    statusBarTranslucent={true}
+                    style={
+                      {
+                        "margin": 0,
+                      }
+                    }
+                    testID="customModal-backdrop-btn"
+                    visible={true}
+                  >
+                    <View
+                      style={
+                        [
+                          {
+                            "backgroundColor": "#ffffff",
+                            "borderTopLeftRadius": 20,
+                            "borderTopRightRadius": 20,
+                            "bottom": 0,
+                            "maxHeight": 1279,
+                            "minHeight": 200,
+                            "paddingTop": 30,
+                            "position": "absolute",
+                            "width": 750,
+                          },
+                          {
+                            "height": undefined,
+                          },
+                          {},
+                        ]
+                      }
+                    >
+                      <View
+                        style={
+                          {
+                            "alignItems": "center",
+                            "flexDirection": "row",
+                            "height": 20,
+                            "justifyContent": "center",
+                          }
+                        }
+                      >
+                        <Text
+                          style={
+                            {
+                              "color": "#333333",
+                              "fontFamily": "NotoSans-Bold",
+                              "fontSize": 14,
+                            }
+                          }
+                        />
+                        <View
+                          accessibilityLabel="customModal-close-btn"
+                          accessible={true}
+                          collapsable={false}
+                          focusable={true}
+                          onClick={[Function]}
+                          onResponderGrant={[Function]}
+                          onResponderMove={[Function]}
+                          onResponderRelease={[Function]}
+                          onResponderTerminate={[Function]}
+                          onResponderTerminationRequest={[Function]}
+                          onStartShouldSetResponder={[Function]}
+                          style={
+                            {
+                              "opacity": 1,
+                              "paddingLeft": 10,
+                              "paddingVertical": 10,
+                              "position": "absolute",
+                              "right": 16,
+                            }
+                          }
+                          testID="customModal-close-btn"
+                        >
+                          <Image
+                            source={{}}
+                            style={
+                              {
+                                "height": 20,
+                                "resizeMode": "contain",
+                                "tintColor": "#333333",
+                                "width": 20,
+                              }
+                            }
+                          />
+                        </View>
+                      </View>
+                      <View
+                        style={
+                          {
+                            "alignSelf": "center",
+                            "backgroundColor": "#d9d9d6",
+                            "height": 1,
+                            "marginTop": 15,
+                            "width": 718,
+                          }
+                        }
+                      />
+                      <View>
+                        <View
+                          style={
+                            {
+                              "paddingBottom": 9.375,
+                              "paddingHorizontal": 15,
+                            }
+                          }
+                        >
+                          <View
+                            accessible={true}
+                            collapsable={false}
+                            focusable={true}
+                            onClick={[Function]}
+                            onResponderGrant={[Function]}
+                            onResponderMove={[Function]}
+                            onResponderRelease={[Function]}
+                            onResponderTerminate={[Function]}
+                            onResponderTerminationRequest={[Function]}
+                            onStartShouldSetResponder={[Function]}
+                            style={
+                              {
+                                "opacity": 1,
+                              }
+                            }
+                          >
+                            <View
+                              style={
+                                {
+                                  "alignItems": "center",
+                                  "paddingVertical": 15,
+                                }
+                              }
+                            >
+                              <Text
+                                style={
+                                  {
+                                    "color": "#007AFF",
+                                    "fontFamily": "NotoSans",
+                                    "fontSize": 15,
+                                  }
+                                }
+                              >
+                                Take Photo
+                              </Text>
+                            </View>
+                            <View
+                              style={
+                                {
+                                  "borderBottomColor": "#D9D9D6",
+                                  "borderBottomWidth": 1,
+                                }
+                              }
+                            />
+                          </View>
+                          <View
+                            accessible={true}
+                            collapsable={false}
+                            focusable={true}
+                            onClick={[Function]}
+                            onResponderGrant={[Function]}
+                            onResponderMove={[Function]}
+                            onResponderRelease={[Function]}
+                            onResponderTerminate={[Function]}
+                            onResponderTerminationRequest={[Function]}
+                            onStartShouldSetResponder={[Function]}
+                            style={
+                              {
+                                "opacity": 1,
+                              }
+                            }
+                          >
+                            <View
+                              style={
+                                {
+                                  "alignItems": "center",
+                                  "paddingVertical": 15,
+                                }
+                              }
+                            >
+                              <Text
+                                style={
+                                  {
+                                    "color": "#007AFF",
+                                    "fontFamily": "NotoSans",
+                                    "fontSize": 15,
+                                  }
+                                }
+                              >
+                                Photo Library
+                              </Text>
+                            </View>
+                            <View
+                              style={
+                                {
+                                  "borderBottomColor": "#D9D9D6",
+                                  "borderBottomWidth": 1,
+                                }
+                              }
+                            />
+                          </View>
+                          <View
+                            accessible={true}
+                            collapsable={false}
+                            focusable={true}
+                            onClick={[Function]}
+                            onResponderGrant={[Function]}
+                            onResponderMove={[Function]}
+                            onResponderRelease={[Function]}
+                            onResponderTerminate={[Function]}
+                            onResponderTerminationRequest={[Function]}
+                            onStartShouldSetResponder={[Function]}
+                            style={
+                              {
+                                "opacity": 1,
+                              }
+                            }
+                          >
+                            <View
+                              style={
+                                {
+                                  "alignItems": "center",
+                                  "paddingVertical": 15,
+                                }
+                              }
+                            >
+                              <Text
+                                style={
+                                  {
+                                    "color": "#007AFF",
+                                    "fontFamily": "NotoSans",
+                                    "fontSize": 15,
+                                  }
+                                }
+                              >
+                                Files
+                              </Text>
+                            </View>
+                            <View
+                              style={
+                                {
+                                  "borderBottomColor": "#D9D9D6",
+                                  "borderBottomWidth": 1,
+                                }
+                              }
+                            />
+                          </View>
+                          <View
+                            accessible={true}
+                            collapsable={false}
+                            focusable={true}
+                            onClick={[Function]}
+                            onResponderGrant={[Function]}
+                            onResponderMove={[Function]}
+                            onResponderRelease={[Function]}
+                            onResponderTerminate={[Function]}
+                            onResponderTerminationRequest={[Function]}
+                            onStartShouldSetResponder={[Function]}
+                            style={
+                              {
+                                "opacity": 1,
+                              }
+                            }
+                          >
+                            <View
+                              style={
+                                {
+                                  "alignItems": "center",
+                                  "paddingVertical": 15,
+                                }
+                              }
+                            >
+                              <Text
+                                style={
+                                  {
+                                    "color": "#007AFF",
+                                    "fontFamily": "NotoSans",
+                                    "fontSize": 15,
+                                  }
+                                }
+                              >
+                                Cancel
+                              </Text>
+                            </View>
+                          </View>
+                        </View>
+                      </View>
+                    </View>
+                    <View />
+                  </Modal>
+                  <Modal
+                    animationIn="fadeIn"
+                    animationOut="fadeOut"
+                    backdropTransitionOutTiming={0}
+                    hardwareAccelerated={false}
+                    isVisible={false}
+                    statusBarTranslucent={true}
+                    style={
+                      {
+                        "backgroundColor": "#000000",
+                        "marginHorizontal": 0,
+                        "marginVertical": 0,
+                      }
+                    }
+                    visible={true}
+                  >
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-end",
+                          "flex": 0.1,
+                          "justifyContent": "flex-end",
+                          "paddingHorizontal": 15,
+                        }
+                      }
+                    >
+                      <View
+                        accessible={true}
+                        collapsable={false}
+                        focusable={true}
+                        hitSlop={
+                          {
+                            "bottom": 10,
+                            "left": 10,
+                            "right": 10,
+                            "top": 10,
+                          }
+                        }
+                        onClick={[Function]}
+                        onResponderGrant={[Function]}
+                        onResponderMove={[Function]}
+                        onResponderRelease={[Function]}
+                        onResponderTerminate={[Function]}
+                        onResponderTerminationRequest={[Function]}
+                        onStartShouldSetResponder={[Function]}
+                        style={
+                          {
+                            "opacity": 1,
+                          }
+                        }
+                      >
+                        <Image
+                          source={{}}
+                          style={
+                            [
+                              {
+                                "height": 11.25,
+                                "width": 11.25,
+                              },
+                              {
+                                "tintColor": "#FFFFFF",
+                              },
+                            ]
+                          }
+                        />
+                      </View>
+                    </View>
+                    <View
+                      style={
+                        {
+                          "flex": 0.9,
+                        }
+                      }
+                    >
+                      <View
+                        source={
+                          {
+                            "uri": undefined,
+                          }
+                        }
+                        style={
+                          {
+                            "height": "100%",
+                            "width": "100%",
+                          }
+                        }
+                      />
+                    </View>
+                  </Modal>
+                </View>
+              </View>
+            </View>
+          </RCTScrollView>
+        </View>
+        <View
+          style={
+            [
+              {
+                "paddingHorizontal": 15,
+              },
+              {
+                "height": 300,
+                "paddingTop": 15,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              accessibilityLabel="editMedicalSymptomsModal-save-btn"
+              accessibilityState={
+                {
+                  "disabled": false,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "#3B71F3",
+                    "borderRadius": 8,
+                    "justifyContent": "center",
+                    "marginVertical": 5,
+                    "paddingBottom": 15,
+                    "paddingRight": 20,
+                    "paddingStart": 20,
+                    "paddingTop": 15,
+                  },
+                  {
+                    "backgroundColor": "#007ABC",
+                    "borderColor": "#007ABC",
+                  },
+                  {
+                    "borderWidth": 2,
+                  },
+                  undefined,
+                ]
+              }
+              testID="editMedicalSymptomsModal-save-btn"
+            >
+              <View
+                collapsable={false}
+                style={
+                  {
+                    "opacity": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#ffffff",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 14,
+                        "fontWeight": "bold",
+                        "letterSpacing": 0,
+                        "lineHeight": 19,
+                      },
+                      {
+                        "color": "#FFFFFF",
+                      },
+                      undefined,
+                    ]
+                  }
+                >
+                  Save
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": 375,
+            "paddingBottom": 22.5,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        >
+          Payment Methods
+        </Text>
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "height": 273.75,
+            }
+          }
+        >
+          <RCTScrollView>
+            <View>
+              <View
+                style={
+                  {
+                    "marginTop": 3.75,
+                    "paddingHorizontal": 15,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 16,
+                    }
+                  }
+                >
+                  Select your preferred payment method and click next to proceed.
+                </Text>
+                <View
+                  style={
+                    {
+                      "marginTop": 7.5,
+                    }
+                  }
+                >
+                  <RCTScrollView
+                    ListHeaderComponent={[Function]}
+                    contentContainerStyle={
+                      {
+                        "paddingBottom": 7.5,
+                      }
+                    }
+                    data={
+                      [
+                        {
+                          "icon": {},
+                          "methods": "Pay with following payment options",
+                          "slug": "khalti",
+                          "title": "Khalti",
+                        },
+                        {
+                          "icon": {},
+                          "methods": "eSewa Wallet",
+                          "slug": "eSewa",
+                          "title": "eSewa",
+                        },
+                        {
+                          "icon": {},
+                          "methods": "Card",
+                          "slug": "visa-master",
+                          "title": "Card",
+                        },
+                      ]
+                    }
+                    getItem={[Function]}
+                    getItemCount={[Function]}
+                    keyExtractor={[Function]}
+                    onContentSizeChange={[Function]}
+                    onLayout={[Function]}
+                    onMomentumScrollBegin={[Function]}
+                    onMomentumScrollEnd={[Function]}
+                    onScroll={[Function]}
+                    onScrollBeginDrag={[Function]}
+                    onScrollEndDrag={[Function]}
+                    removeClippedSubviews={false}
+                    renderItem={[Function]}
+                    scrollEventThrottle={50}
+                    showsVerticalScrollIndicator={false}
+                    stickyHeaderIndices={[]}
+                    viewabilityConfigCallbackPairs={[]}
+                  >
+                    <View>
+                      <View
+                        onLayout={[Function]}
+                      >
+                        <View
+                          style={
+                            [
+                              {
+                                "backgroundColor": "#F2F2F2",
+                                "borderRadius": 6,
+                                "flexDirection": "row",
+                                "padding": 15,
+                              },
+                              {},
+                            ]
+                          }
+                        >
+                          <View
+                            style={
+                              [
+                                {
+                                  "alignItems": "center",
+                                  "flex": 0.1,
+                                },
+                              ]
+                            }
+                          >
+                            <Image
+                              source={{}}
+                              style={
+                                {
+                                  "height": 22.5,
+                                  "width": 22.5,
+                                }
+                              }
+                            />
+                          </View>
+                          <View
+                            style={
+                              {
+                                "flex": 0.9,
+                                "marginLeft": 7.5,
+                              }
+                            }
+                          >
+                            <Text
+                              style={
+                                [
+                                  {
+                                    "fontFamily": "NotoSans",
+                                    "fontSize": 14,
+                                    "lineHeight": 28,
+                                  },
+                                  {
+                                    "color": "#333333",
+                                    "lineHeight": 19,
+                                  },
+                                ]
+                              }
+                            >
+                              All online payments will be redirected to Checkout Nepal page.
+                            </Text>
+                          </View>
+                        </View>
+                      </View>
+                      <View
+                        onLayout={[Function]}
+                        style={null}
+                      >
+                        <View>
+                          <View
+                            accessibilityLabel="accordianSubList-radio-btn"
+                            accessible={true}
+                            collapsable={false}
+                            focusable={true}
+                            onClick={[Function]}
+                            onResponderGrant={[Function]}
+                            onResponderMove={[Function]}
+                            onResponderRelease={[Function]}
+                            onResponderTerminate={[Function]}
+                            onResponderTerminationRequest={[Function]}
+                            onStartShouldSetResponder={[Function]}
+                            style={
+                              {
+                                "opacity": 1,
+                              }
+                            }
+                            testID="accordianSubList-radio-btn"
+                          >
+                            <View
+                              style={
+                                [
+                                  {
+                                    "borderBottomWidth": 1,
+                                    "borderColor": "#00000029",
+                                  },
+                                  {
+                                    "customContainerStyle": {},
+                                  },
+                                ]
+                              }
+                            >
+                              <View
+                                style={
+                                  [
+                                    {
+                                      "alignItems": "center",
+                                      "flexDirection": "row",
+                                      "justifyContent": "space-between",
+                                      "paddingVertical": 9.375,
+                                    },
+                                    {
+                                      "alignItems": "center",
+                                      "flex": 1,
+                                      "flexDirection": "row",
+                                    },
+                                  ]
+                                }
+                              >
+                                <View
+                                  style={
+                                    {
+                                      "alignItems": "center",
+                                      "borderColor": "#707070",
+                                      "borderRadius": 19.875,
+                                      "borderWidth": 1.8,
+                                      "height": 19.875,
+                                      "justifyContent": "center",
+                                      "width": 19.875,
+                                    }
+                                  }
+                                />
+                                <View
+                                  style={
+                                    {
+                                      "flex": 1,
+                                    }
+                                  }
+                                >
+                                  <Text
+                                    style={
+                                      {
+                                        "color": "#333333",
+                                        "fontFamily": "NotoSans",
+                                        "fontSize": 16,
+                                        "marginLeft": 15,
+                                      }
+                                    }
+                                  >
+                                    Pay with following payment options
+                                  </Text>
+                                </View>
+                              </View>
+                              <View
+                                style={
+                                  {
+                                    "paddingBottom": 15,
+                                    "paddingLeft": 15,
+                                  }
+                                }
+                              >
+                                <View
+                                  style={
+                                    {
+                                      "alignItems": "center",
+                                      "flexDirection": "row",
+                                      "justifyContent": "space-between",
+                                      "marginLeft": 12.375,
+                                      "padding": 7.5,
+                                    }
+                                  }
+                                >
+                                  <Text
+                                    style={
+                                      {
+                                        "color": "#333333",
+                                        "fontFamily": "NotoSans",
+                                        "fontSize": 16,
+                                      }
+                                    }
+                                  >
+                                    Khalti Wallet
+                                  </Text>
+                                  <Image
+                                    resizeMode="contain"
+                                    source={{}}
+                                    style={
+                                      [
+                                        {
+                                          "height": 37.5,
+                                          "width": 75,
+                                        },
+                                        {},
+                                      ]
+                                    }
+                                  />
+                                </View>
+                                <View
+                                  style={
+                                    {
+                                      "alignItems": "center",
+                                      "flexDirection": "row",
+                                      "justifyContent": "space-between",
+                                      "marginLeft": 12.375,
+                                      "padding": 7.5,
+                                    }
+                                  }
+                                >
+                                  <Text
+                                    style={
+                                      {
+                                        "color": "#333333",
+                                        "fontFamily": "NotoSans",
+                                        "fontSize": 16,
+                                      }
+                                    }
+                                  >
+                                    E-Banking
+                                  </Text>
+                                  <Image
+                                    resizeMode="contain"
+                                    source={{}}
+                                    style={
+                                      [
+                                        {
+                                          "height": 37.5,
+                                          "width": 75,
+                                        },
+                                        {},
+                                      ]
+                                    }
+                                  />
+                                </View>
+                                <View
+                                  style={
+                                    {
+                                      "alignItems": "center",
+                                      "flexDirection": "row",
+                                      "justifyContent": "space-between",
+                                      "marginLeft": 12.375,
+                                      "padding": 7.5,
+                                    }
+                                  }
+                                >
+                                  <Text
+                                    style={
+                                      {
+                                        "color": "#333333",
+                                        "fontFamily": "NotoSans",
+                                        "fontSize": 16,
+                                      }
+                                    }
+                                  >
+                                    Mobile Banking
+                                  </Text>
+                                  <Image
+                                    resizeMode="contain"
+                                    source={{}}
+                                    style={
+                                      [
+                                        {
+                                          "height": 37.5,
+                                          "width": 75,
+                                        },
+                                        {},
+                                      ]
+                                    }
+                                  />
+                                </View>
+                                <View
+                                  style={
+                                    {
+                                      "alignItems": "center",
+                                      "flexDirection": "row",
+                                      "justifyContent": "space-between",
+                                      "marginLeft": 12.375,
+                                      "padding": 7.5,
+                                    }
+                                  }
+                                >
+                                  <Text
+                                    style={
+                                      {
+                                        "color": "#333333",
+                                        "fontFamily": "NotoSans",
+                                        "fontSize": 16,
+                                      }
+                                    }
+                                  >
+                                    SCT
+                                  </Text>
+                                  <Image
+                                    resizeMode="contain"
+                                    source={{}}
+                                    style={
+                                      [
+                                        {
+                                          "height": 37.5,
+                                          "width": 75,
+                                        },
+                                        {},
+                                      ]
+                                    }
+                                  />
+                                </View>
+                                <View
+                                  style={
+                                    {
+                                      "alignItems": "center",
+                                      "flexDirection": "row",
+                                      "justifyContent": "space-between",
+                                      "marginLeft": 12.375,
+                                      "padding": 7.5,
+                                    }
+                                  }
+                                >
+                                  <Text
+                                    style={
+                                      {
+                                        "color": "#333333",
+                                        "fontFamily": "NotoSans",
+                                        "fontSize": 16,
+                                      }
+                                    }
+                                  >
+                                    Connect IPS
+                                  </Text>
+                                  <Image
+                                    resizeMode="contain"
+                                    source={{}}
+                                    style={
+                                      [
+                                        {
+                                          "height": 37.5,
+                                          "width": 75,
+                                        },
+                                        {},
+                                      ]
+                                    }
+                                  />
+                                </View>
+                              </View>
+                            </View>
+                          </View>
+                        </View>
+                      </View>
+                      <View
+                        onLayout={[Function]}
+                        style={null}
+                      >
+                        <View>
+                          <View
+                            accessibilityLabel="accordianSubList-radio-btn"
+                            accessible={true}
+                            collapsable={false}
+                            focusable={true}
+                            onClick={[Function]}
+                            onResponderGrant={[Function]}
+                            onResponderMove={[Function]}
+                            onResponderRelease={[Function]}
+                            onResponderTerminate={[Function]}
+                            onResponderTerminationRequest={[Function]}
+                            onStartShouldSetResponder={[Function]}
+                            style={
+                              {
+                                "alignItems": "center",
+                                "borderBottomWidth": 1,
+                                "borderColor": "#00000029",
+                                "customContainerStyle": {},
+                                "flexDirection": "row",
+                                "justifyContent": "space-between",
+                                "opacity": 1,
+                                "paddingVertical": 9.375,
+                              }
+                            }
+                            testID="accordianSubList-radio-btn"
+                          >
+                            <View
+                              style={
+                                {
+                                  "alignItems": "center",
+                                  "flex": 1,
+                                  "flexDirection": "row",
+                                }
+                              }
+                            >
+                              <View
+                                style={
+                                  {
+                                    "alignItems": "center",
+                                    "borderColor": "#707070",
+                                    "borderRadius": 19.875,
+                                    "borderWidth": 1.8,
+                                    "height": 19.875,
+                                    "justifyContent": "center",
+                                    "width": 19.875,
+                                  }
+                                }
+                              />
+                              <View
+                                style={
+                                  {
+                                    "flexDirection": "column",
+                                  }
+                                }
+                              >
+                                <Text
+                                  style={
+                                    {
+                                      "color": "#333333",
+                                      "fontFamily": "NotoSans",
+                                      "fontSize": 16,
+                                      "marginLeft": 15,
+                                    }
+                                  }
+                                >
+                                  eSewa Wallet
+                                </Text>
+                              </View>
+                            </View>
+                            <Image
+                              resizeMode="contain"
+                              source={{}}
+                              style={
+                                [
+                                  {
+                                    "height": 37.5,
+                                    "width": 75,
+                                  },
+                                  {},
+                                ]
+                              }
+                            />
+                          </View>
+                        </View>
+                      </View>
+                      <View
+                        onLayout={[Function]}
+                        style={null}
+                      >
+                        <View>
+                          <View
+                            accessibilityLabel="accordianSubList-radio-btn"
+                            accessible={true}
+                            collapsable={false}
+                            focusable={true}
+                            onClick={[Function]}
+                            onResponderGrant={[Function]}
+                            onResponderMove={[Function]}
+                            onResponderRelease={[Function]}
+                            onResponderTerminate={[Function]}
+                            onResponderTerminationRequest={[Function]}
+                            onStartShouldSetResponder={[Function]}
+                            style={
+                              {
+                                "alignItems": "center",
+                                "borderBottomWidth": 1,
+                                "borderColor": "#00000029",
+                                "customContainerStyle": {},
+                                "flexDirection": "row",
+                                "justifyContent": "space-between",
+                                "opacity": 1,
+                                "paddingVertical": 9.375,
+                              }
+                            }
+                            testID="accordianSubList-radio-btn"
+                          >
+                            <View
+                              style={
+                                {
+                                  "alignItems": "center",
+                                  "flex": 1,
+                                  "flexDirection": "row",
+                                }
+                              }
+                            >
+                              <View
+                                style={
+                                  {
+                                    "alignItems": "center",
+                                    "borderColor": "#707070",
+                                    "borderRadius": 19.875,
+                                    "borderWidth": 1.8,
+                                    "height": 19.875,
+                                    "justifyContent": "center",
+                                    "width": 19.875,
+                                  }
+                                }
+                              />
+                              <View
+                                style={
+                                  {
+                                    "flexDirection": "column",
+                                  }
+                                }
+                              >
+                                <Text
+                                  style={
+                                    {
+                                      "color": "#333333",
+                                      "fontFamily": "NotoSans",
+                                      "fontSize": 16,
+                                      "marginLeft": 15,
+                                    }
+                                  }
+                                >
+                                  Card
+                                </Text>
+                              </View>
+                            </View>
+                            <Image
+                              resizeMode="contain"
+                              source={{}}
+                              style={
+                                [
+                                  {
+                                    "height": 37.5,
+                                    "width": 75,
+                                  },
+                                  {},
+                                ]
+                              }
+                            />
+                          </View>
+                        </View>
+                      </View>
+                    </View>
+                  </RCTScrollView>
+                </View>
+              </View>
+            </View>
+          </RCTScrollView>
+        </View>
+        <View
+          style={
+            {
+              "height": 63.75,
+              "paddingHorizontal": 15,
+              "paddingTop": 15,
+            }
+          }
+        >
+          <View>
+            <View
+              accessibilityLabel="PrimaryButton"
+              accessibilityState={
+                {
+                  "disabled": false,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "#3B71F3",
+                    "borderRadius": 8,
+                    "justifyContent": "center",
+                    "marginVertical": 5,
+                    "paddingBottom": 15,
+                    "paddingRight": 20,
+                    "paddingStart": 20,
+                    "paddingTop": 15,
+                  },
+                  {
+                    "backgroundColor": "#007ABC",
+                    "borderColor": "#007ABC",
+                  },
+                  {
+                    "borderWidth": 2,
+                  },
+                  undefined,
+                ]
+              }
+              testID="PrimaryButton"
+            >
+              <View
+                collapsable={false}
+                style={
+                  {
+                    "opacity": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#ffffff",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 14,
+                        "fontWeight": "bold",
+                        "letterSpacing": 0,
+                        "lineHeight": 19,
+                      },
+                      {
+                        "color": "#FFFFFF",
+                      },
+                      undefined,
+                    ]
+                  }
+                >
+                  Next
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+</View>
+`;

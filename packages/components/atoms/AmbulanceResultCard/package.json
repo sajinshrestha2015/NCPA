@@ -1,0 +1,16 @@
+{
+  "name": "@metlife-one/ambulanceresultcard",
+  "version": "0.0.1",
+  "main": "src/index.js",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1",
+    "lodash": "^4.17.21"
+  }
+}

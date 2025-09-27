@@ -1,0 +1,20 @@
+{
+  "name": "@metlife-one/metlifewebview",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-webview": "*"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1"
+  }
+}

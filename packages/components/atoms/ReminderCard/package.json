@@ -1,0 +1,15 @@
+{
+  "name": "@metlife-one/remindercard",
+  "version": "0.0.1",
+  "main": "src/index.js",
+  "license": "MIT",
+  "author": "MetLife-PN",
+  "scripts": {
+    "_test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1"
+  }
+}

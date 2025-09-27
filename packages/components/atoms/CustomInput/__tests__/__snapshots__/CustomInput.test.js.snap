@@ -1,0 +1,106 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CustomInput test cases Snapshot Testing 1`] = `
+<View
+  style={
+    [
+      {
+        "height": 64,
+        "justifyContent": "flex-end",
+        "textAlign": "left",
+        "width": "100%",
+      },
+      {
+        "backgroundColor": "#ffffff",
+      },
+    ]
+  }
+>
+  <Text
+    style={
+      {
+        "color": "#707070",
+        "fontSize": 12,
+        "height": 20,
+      }
+    }
+  >
+    test
+  </Text>
+  <View
+    style={
+      [
+        {
+          "alignItems": "center",
+          "borderBottomWidth": 1,
+          "flexDirection": "row",
+          "height": 42,
+          "paddingHorizontal": 5,
+        },
+        {
+          "borderBottomColor": "#007abc",
+        },
+      ]
+    }
+  >
+    <TextInput
+      editable={true}
+      keyboardType="default"
+      onBlur={[Function]}
+      onChangeText="test"
+      onFocus={[Function]}
+      onPressIn={[Function]}
+      placeholder="test"
+      placeholderTextColor="#75787b"
+      secureTextEntry="test"
+      selectTextOnFocus={true}
+      style={
+        [
+          {
+            "flex": 1,
+            "fontSize": 16,
+            "height": 40,
+            "margin": 0,
+            "padding": 0,
+            "width": "100%",
+          },
+          {
+            "color": "#000000",
+          },
+        ]
+      }
+      testID="title"
+      value="test"
+    />
+    <View>
+      <View
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 1,
+          }
+        }
+      >
+        <Image
+          source=""
+          style={
+            {
+              "height": 24,
+              "width": 24,
+            }
+          }
+        />
+      </View>
+    </View>
+  </View>
+</View>
+`;

@@ -1,0 +1,1 @@
+{"version":3,"names":["_reactNative","require","CameraPreviewView","requireNativeComponent","_default","exports","default"],"sourceRoot":"../../../src","sources":["ui/CameraPreviewView.ts"],"mappings":";;;;;;AACA,IAAAA,YAAA,GAAAC,OAAA;AAMA,MAAMC,iBAAiB,GAAG,IAAAC,mCAAsB,EAAyB,oBAAoB,CAAC;AAAA,IAAAC,QAAA,GAC/EF,iBAAiB;AAAAG,OAAA,CAAAC,OAAA,GAAAF,QAAA"}

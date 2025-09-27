@@ -1,0 +1,9 @@
+
+export enum ImageValidity {
+    VALID,
+    INVALID_DEVICE_ORIENTATION,
+    INVALID_ROI,
+    TILTED_HEAD,
+    FACE_TOO_FAR,
+    UNEVEN_LIGHT
+}

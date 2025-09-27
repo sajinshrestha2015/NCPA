@@ -1,0 +1,4645 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DrinkWaterReminder test cases should press edit-btn-drinkwater 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#FFFFFF",
+        "flex": 1,
+      },
+      {
+        "paddingBottom": 1,
+      },
+    ]
+  }
+>
+  <View
+    style={
+      [
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": 90,
+              "width": 750,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <View
+          accessibilityLabel="back-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "left": 0,
+              "opacity": 1,
+              "paddingRight": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+            }
+          }
+          testID="back-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "textAlign": "center",
+            }
+          }
+        >
+          Drink Water Reminder & Tracker
+        </Text>
+      </View>
+    </View>
+  </View>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "backgroundColor": "#F2F2F2",
+        },
+      ]
+    }
+    refreshControl={
+      <RefreshControlMock
+        onRefresh={[Function]}
+        refreshing={true}
+      />
+    }
+    showsVerticalScrollIndicator={false}
+  >
+    <RCTRefreshControl />
+    <View>
+      <View
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "paddingBottom": 18.75,
+            "paddingTop": 18.75,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "paddingHorizontal": 15,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+              }
+            }
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 14,
+                  "marginLeft": 3.75,
+                }
+              }
+            >
+              Water Intake Tracker
+            </Text>
+          </View>
+          <View>
+            <View
+              accessibilityLabel="button-set-goal"
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+              testID="button-set-goal"
+            >
+              <Text
+                style={
+                  {
+                    "color": "#007ABC",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "marginLeft": 3.75,
+                  }
+                }
+              >
+                Set goal
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View>
+          <View
+            style={
+              {
+                "marginLeft": 15,
+                "marginTop": 7.5,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 28,
+                }
+              }
+            >
+              0
+              <Text
+                style={
+                  {
+                    "fontSize": 16,
+                  }
+                }
+              >
+                 
+                / 
+                2000
+              </Text>
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              millilitre (ml)
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "marginTop": 3.75,
+              }
+            }
+          >
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-0"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-0"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        {
+                          "borderRadius": 13.125,
+                          "height": 13.125,
+                          "marginTop": 3.75,
+                          "width": 13.125,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-1"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-1"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-2"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-2"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-3"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-3"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-4"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-4"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-5"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-5"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-6"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-6"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-7"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-7"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <Text
+            style={
+              {
+                "color": "#75787b",
+                "fontFamily": "NotoSans",
+                "fontSize": 14,
+                "marginLeft": 15,
+                "marginTop": 3.75,
+              }
+            }
+          >
+            Note:1 glass of water equivalent to 250 ml.
+          </Text>
+          <View
+            style={
+              {
+                "borderColor": "#d9d9d6",
+                "borderTopWidth": 1.4,
+                "marginHorizontal": 15,
+                "marginTop": 18.75,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "justifyContent": "space-between",
+                  "marginTop": 11.25,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flex": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 14,
+                      "lineHeight": 18,
+                    }
+                  }
+                >
+                  View your water intake history to track patterns in drinking habits and to keep yourself motivated towards your goals.
+                </Text>
+              </View>
+              <Image
+                resizeMode="contain"
+                source={{}}
+                style={
+                  {
+                    "height": 52.5,
+                    "marginLeft": 11.25,
+                    "width": 52.5,
+                  }
+                }
+              />
+            </View>
+            <View
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#007ABC",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "marginTop": 7.5,
+                  }
+                }
+              >
+                View water intake history
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "marginTop": 15,
+            "paddingHorizontal": 15,
+            "paddingVertical": 18.75,
+          }
+        }
+      />
+    </View>
+  </RCTScrollView>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        >
+          Set Goal
+        </Text>
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+                "marginTop": 11.25,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Daily Limit (glasses)
+            </Text>
+            <View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="customizeGoal-minus-btn"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="customizeGoal-minus-btn"
+                >
+                  <Image
+                    resizeMode="contain"
+                    source={{}}
+                    style={
+                      {
+                        "borderRadius": 33.75,
+                        "height": 33.75,
+                        "width": 33.75,
+                      }
+                    }
+                  />
+                </View>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "borderBottomWidth": 2,
+                      "borderColor": "#75787b",
+                      "justifyContent": "center",
+                      "marginHorizontal": 11.25,
+                      "width": 86.25,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 16,
+                      }
+                    }
+                  >
+                    8
+                  </Text>
+                </View>
+                <View
+                  accessibilityLabel="customizeGoal-plus-btn"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="customizeGoal-plus-btn"
+                >
+                  <Image
+                    resizeMode="contain"
+                    source={{}}
+                    style={
+                      {
+                        "borderRadius": 33.75,
+                        "height": 33.75,
+                        "width": 33.75,
+                      }
+                    }
+                  />
+                </View>
+              </View>
+              <Text
+                style={
+                  {
+                    "color": "#707070",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 12,
+                    "marginTop": 7.5,
+                    "textAlign": "center",
+                  }
+                }
+              >
+                8
+                 glasses = 
+                2000
+                 ml
+              </Text>
+            </View>
+          </View>
+          <View>
+            <View
+              accessibilityLabel="button-customize-goal-save"
+              accessibilityState={
+                {
+                  "disabled": false,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "#3B71F3",
+                    "borderRadius": 8,
+                    "justifyContent": "center",
+                    "marginVertical": 5,
+                    "paddingBottom": 15,
+                    "paddingRight": 20,
+                    "paddingStart": 20,
+                    "paddingTop": 15,
+                  },
+                  {
+                    "backgroundColor": "#007ABC",
+                    "borderColor": "#007ABC",
+                  },
+                  {
+                    "borderWidth": 2,
+                  },
+                  {
+                    "marginTop": 18.75,
+                  },
+                ]
+              }
+              testID="button-customize-goal-save"
+            >
+              <View
+                collapsable={false}
+                style={
+                  {
+                    "opacity": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#ffffff",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 14,
+                        "fontWeight": "bold",
+                        "letterSpacing": 0,
+                        "lineHeight": 19,
+                      },
+                      {
+                        "color": "#FFFFFF",
+                      },
+                      undefined,
+                    ]
+                  }
+                >
+                  Save
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+</View>
+`;
+
+exports[`DrinkWaterReminder test cases should press set goal 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#FFFFFF",
+        "flex": 1,
+      },
+      {
+        "paddingBottom": 1,
+      },
+    ]
+  }
+>
+  <View
+    style={
+      [
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": 90,
+              "width": 750,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <View
+          accessibilityLabel="back-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "left": 0,
+              "opacity": 1,
+              "paddingRight": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+            }
+          }
+          testID="back-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "textAlign": "center",
+            }
+          }
+        >
+          Drink Water Reminder & Tracker
+        </Text>
+      </View>
+    </View>
+  </View>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "backgroundColor": "#F2F2F2",
+        },
+      ]
+    }
+    refreshControl={
+      <RefreshControlMock
+        onRefresh={[Function]}
+        refreshing={true}
+      />
+    }
+    showsVerticalScrollIndicator={false}
+  >
+    <RCTRefreshControl />
+    <View>
+      <View
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "paddingBottom": 18.75,
+            "paddingTop": 18.75,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "paddingHorizontal": 15,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+              }
+            }
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 14,
+                  "marginLeft": 3.75,
+                }
+              }
+            >
+              Water Intake Tracker
+            </Text>
+          </View>
+          <View>
+            <View
+              accessibilityLabel="button-set-goal"
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+              testID="button-set-goal"
+            >
+              <Text
+                style={
+                  {
+                    "color": "#007ABC",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "marginLeft": 3.75,
+                  }
+                }
+              >
+                Set goal
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View>
+          <View
+            style={
+              {
+                "marginLeft": 15,
+                "marginTop": 7.5,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 28,
+                }
+              }
+            >
+              0
+              <Text
+                style={
+                  {
+                    "fontSize": 16,
+                  }
+                }
+              >
+                 
+                / 
+                2000
+              </Text>
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              millilitre (ml)
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "marginTop": 3.75,
+              }
+            }
+          >
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-0"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-0"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        {
+                          "borderRadius": 13.125,
+                          "height": 13.125,
+                          "marginTop": 3.75,
+                          "width": 13.125,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-1"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-1"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-2"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-2"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-3"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-3"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-4"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-4"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-5"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-5"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-6"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-6"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-7"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-7"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <Text
+            style={
+              {
+                "color": "#75787b",
+                "fontFamily": "NotoSans",
+                "fontSize": 14,
+                "marginLeft": 15,
+                "marginTop": 3.75,
+              }
+            }
+          >
+            Note:1 glass of water equivalent to 250 ml.
+          </Text>
+          <View
+            style={
+              {
+                "borderColor": "#d9d9d6",
+                "borderTopWidth": 1.4,
+                "marginHorizontal": 15,
+                "marginTop": 18.75,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "justifyContent": "space-between",
+                  "marginTop": 11.25,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flex": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 14,
+                      "lineHeight": 18,
+                    }
+                  }
+                >
+                  View your water intake history to track patterns in drinking habits and to keep yourself motivated towards your goals.
+                </Text>
+              </View>
+              <Image
+                resizeMode="contain"
+                source={{}}
+                style={
+                  {
+                    "height": 52.5,
+                    "marginLeft": 11.25,
+                    "width": 52.5,
+                  }
+                }
+              />
+            </View>
+            <View
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#007ABC",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "marginTop": 7.5,
+                  }
+                }
+              >
+                View water intake history
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "marginTop": 15,
+            "paddingHorizontal": 15,
+            "paddingVertical": 18.75,
+          }
+        }
+      />
+    </View>
+  </RCTScrollView>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        >
+          Set Goal
+        </Text>
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+                "marginTop": 11.25,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Daily Limit (glasses)
+            </Text>
+            <View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="customizeGoal-minus-btn"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="customizeGoal-minus-btn"
+                >
+                  <Image
+                    resizeMode="contain"
+                    source={{}}
+                    style={
+                      {
+                        "borderRadius": 33.75,
+                        "height": 33.75,
+                        "width": 33.75,
+                      }
+                    }
+                  />
+                </View>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "borderBottomWidth": 2,
+                      "borderColor": "#75787b",
+                      "justifyContent": "center",
+                      "marginHorizontal": 11.25,
+                      "width": 86.25,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 16,
+                      }
+                    }
+                  >
+                    8
+                  </Text>
+                </View>
+                <View
+                  accessibilityLabel="customizeGoal-plus-btn"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="customizeGoal-plus-btn"
+                >
+                  <Image
+                    resizeMode="contain"
+                    source={{}}
+                    style={
+                      {
+                        "borderRadius": 33.75,
+                        "height": 33.75,
+                        "width": 33.75,
+                      }
+                    }
+                  />
+                </View>
+              </View>
+              <Text
+                style={
+                  {
+                    "color": "#707070",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 12,
+                    "marginTop": 7.5,
+                    "textAlign": "center",
+                  }
+                }
+              >
+                8
+                 glasses = 
+                2000
+                 ml
+              </Text>
+            </View>
+          </View>
+          <View>
+            <View
+              accessibilityLabel="button-customize-goal-save"
+              accessibilityState={
+                {
+                  "disabled": false,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "#3B71F3",
+                    "borderRadius": 8,
+                    "justifyContent": "center",
+                    "marginVertical": 5,
+                    "paddingBottom": 15,
+                    "paddingRight": 20,
+                    "paddingStart": 20,
+                    "paddingTop": 15,
+                  },
+                  {
+                    "backgroundColor": "#007ABC",
+                    "borderColor": "#007ABC",
+                  },
+                  {
+                    "borderWidth": 2,
+                  },
+                  {
+                    "marginTop": 18.75,
+                  },
+                ]
+              }
+              testID="button-customize-goal-save"
+            >
+              <View
+                collapsable={false}
+                style={
+                  {
+                    "opacity": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#ffffff",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 14,
+                        "fontWeight": "bold",
+                        "letterSpacing": 0,
+                        "lineHeight": 19,
+                      },
+                      {
+                        "color": "#FFFFFF",
+                      },
+                      undefined,
+                    ]
+                  }
+                >
+                  Save
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+</View>
+`;
+
+exports[`DrinkWaterReminder test cases should render correctly and match snapshot 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#FFFFFF",
+        "flex": 1,
+      },
+      {
+        "paddingBottom": 1,
+      },
+    ]
+  }
+>
+  <View
+    style={
+      [
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": 90,
+              "width": 750,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <View
+          accessibilityLabel="back-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "left": 0,
+              "opacity": 1,
+              "paddingRight": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+            }
+          }
+          testID="back-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "textAlign": "center",
+            }
+          }
+        >
+          Drink Water Reminder & Tracker
+        </Text>
+      </View>
+    </View>
+  </View>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "backgroundColor": "#F2F2F2",
+        },
+      ]
+    }
+    refreshControl={
+      <RefreshControlMock
+        onRefresh={[Function]}
+        refreshing={true}
+      />
+    }
+    showsVerticalScrollIndicator={false}
+  >
+    <RCTRefreshControl />
+    <View>
+      <View
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "paddingBottom": 18.75,
+            "paddingTop": 18.75,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "paddingHorizontal": 15,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+              }
+            }
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 14,
+                  "marginLeft": 3.75,
+                }
+              }
+            >
+              Water Intake Tracker
+            </Text>
+          </View>
+          <View>
+            <View
+              accessibilityLabel="button-set-goal"
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+              testID="button-set-goal"
+            >
+              <Text
+                style={
+                  {
+                    "color": "#007ABC",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "marginLeft": 3.75,
+                  }
+                }
+              >
+                Set goal
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View>
+          <View
+            style={
+              {
+                "marginLeft": 15,
+                "marginTop": 7.5,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans-Bold",
+                  "fontSize": 28,
+                }
+              }
+            >
+              0
+              <Text
+                style={
+                  {
+                    "fontSize": 16,
+                  }
+                }
+              >
+                 
+                / 
+                2000
+              </Text>
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              millilitre (ml)
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "marginTop": 3.75,
+              }
+            }
+          >
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-0"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-0"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        {
+                          "borderRadius": 13.125,
+                          "height": 13.125,
+                          "marginTop": 3.75,
+                          "width": 13.125,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-1"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-1"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-2"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-2"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-3"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-3"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-4"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-4"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-5"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-5"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-6"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-6"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              style={{}}
+            >
+              <View>
+                <View
+                  accessibilityLabel="glass-btn-7"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="glass-btn-7"
+                >
+                  <View
+                    accessibilityIgnoresInvertColors={true}
+                    style={
+                      [
+                        {
+                          "alignItems": "center",
+                          "height": 56.25,
+                          "justifyContent": "center",
+                          "marginLeft": 11.25,
+                          "width": 48.75,
+                        },
+                        {
+                          "tintColor": undefined,
+                        },
+                      ]
+                    }
+                  >
+                    <Image
+                      resizeMode="contain"
+                      source={{}}
+                      style={
+                        [
+                          {
+                            "bottom": 0,
+                            "left": 0,
+                            "position": "absolute",
+                            "right": 0,
+                            "top": 0,
+                          },
+                          {
+                            "height": 56.25,
+                            "width": 48.75,
+                          },
+                          undefined,
+                        ]
+                      }
+                    />
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <Text
+            style={
+              {
+                "color": "#75787b",
+                "fontFamily": "NotoSans",
+                "fontSize": 14,
+                "marginLeft": 15,
+                "marginTop": 3.75,
+              }
+            }
+          >
+            Note:1 glass of water equivalent to 250 ml.
+          </Text>
+          <View
+            style={
+              {
+                "borderColor": "#d9d9d6",
+                "borderTopWidth": 1.4,
+                "marginHorizontal": 15,
+                "marginTop": 18.75,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "flexDirection": "row",
+                  "justifyContent": "space-between",
+                  "marginTop": 11.25,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flex": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#333333",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 14,
+                      "lineHeight": 18,
+                    }
+                  }
+                >
+                  View your water intake history to track patterns in drinking habits and to keep yourself motivated towards your goals.
+                </Text>
+              </View>
+              <Image
+                resizeMode="contain"
+                source={{}}
+                style={
+                  {
+                    "height": 52.5,
+                    "marginLeft": 11.25,
+                    "width": 52.5,
+                  }
+                }
+              />
+            </View>
+            <View
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#007ABC",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "marginTop": 7.5,
+                  }
+                }
+              >
+                View water intake history
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "marginTop": 15,
+            "paddingHorizontal": 15,
+            "paddingVertical": 18.75,
+          }
+        }
+      />
+    </View>
+  </RCTScrollView>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        >
+          Set Goal
+        </Text>
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+                "marginTop": 11.25,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Daily Limit (glasses)
+            </Text>
+            <View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                  }
+                }
+              >
+                <View
+                  accessibilityLabel="customizeGoal-minus-btn"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="customizeGoal-minus-btn"
+                >
+                  <Image
+                    resizeMode="contain"
+                    source={{}}
+                    style={
+                      {
+                        "borderRadius": 33.75,
+                        "height": 33.75,
+                        "width": 33.75,
+                      }
+                    }
+                  />
+                </View>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "borderBottomWidth": 2,
+                      "borderColor": "#75787b",
+                      "justifyContent": "center",
+                      "marginHorizontal": 11.25,
+                      "width": 86.25,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 16,
+                      }
+                    }
+                  >
+                    8
+                  </Text>
+                </View>
+                <View
+                  accessibilityLabel="customizeGoal-plus-btn"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                  testID="customizeGoal-plus-btn"
+                >
+                  <Image
+                    resizeMode="contain"
+                    source={{}}
+                    style={
+                      {
+                        "borderRadius": 33.75,
+                        "height": 33.75,
+                        "width": 33.75,
+                      }
+                    }
+                  />
+                </View>
+              </View>
+              <Text
+                style={
+                  {
+                    "color": "#707070",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 12,
+                    "marginTop": 7.5,
+                    "textAlign": "center",
+                  }
+                }
+              >
+                8
+                 glasses = 
+                2000
+                 ml
+              </Text>
+            </View>
+          </View>
+          <View>
+            <View
+              accessibilityLabel="button-customize-goal-save"
+              accessibilityState={
+                {
+                  "disabled": false,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "#3B71F3",
+                    "borderRadius": 8,
+                    "justifyContent": "center",
+                    "marginVertical": 5,
+                    "paddingBottom": 15,
+                    "paddingRight": 20,
+                    "paddingStart": 20,
+                    "paddingTop": 15,
+                  },
+                  {
+                    "backgroundColor": "#007ABC",
+                    "borderColor": "#007ABC",
+                  },
+                  {
+                    "borderWidth": 2,
+                  },
+                  {
+                    "marginTop": 18.75,
+                  },
+                ]
+              }
+              testID="button-customize-goal-save"
+            >
+              <View
+                collapsable={false}
+                style={
+                  {
+                    "opacity": 1,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#ffffff",
+                        "fontFamily": "NotoSans-Bold",
+                        "fontSize": 14,
+                        "fontWeight": "bold",
+                        "letterSpacing": 0,
+                        "lineHeight": 19,
+                      },
+                      {
+                        "color": "#FFFFFF",
+                      },
+                      undefined,
+                    ]
+                  }
+                >
+                  Save
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+</View>
+`;

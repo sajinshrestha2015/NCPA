@@ -1,0 +1,17 @@
+{
+  "name": "@metlife-one/animatedheader",
+  "version": "0.0.1",
+  "author": "MetLife-PN",
+  "main": "src/index.js",
+  "license": "MIT",
+  "scripts": {
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1",
+    "lodash": "^4.17.21",
+    "@metlife-one/customheader": "0.0.1"
+  }
+}

@@ -1,0 +1,884 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HealthyPushReminderList test cases should match snapshot  1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      [
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": 90,
+              "width": 750,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <View
+          accessibilityLabel="back-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "left": 0,
+              "opacity": 1,
+              "paddingRight": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+            }
+          }
+          testID="back-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "textAlign": "center",
+            }
+          }
+        >
+          Healthy Push Reminder
+        </Text>
+      </View>
+    </View>
+  </View>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+  <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingBottom": 10,
+      }
+    }
+    data={
+      [
+        {
+          "description": "Receive a workout reminder to help you stay
+motivated",
+          "icon": {},
+          "label": "exercise",
+          "onPress": "ExerciseReminder",
+          "title": "Exercise Reminder",
+        },
+        {
+          "description": "Receive a stand up and walk reminder to keep you
+active all day.",
+          "icon": {},
+          "label": "standupWalk",
+          "onPress": "WalkReminder",
+          "title": "Stand Up & Walk Reminder",
+        },
+        {
+          "description": "Receive a drink water reminder and track water
+intake to maintain general health wellbeing.",
+          "icon": {},
+          "label": "drinkWater",
+          "onPress": "DrinkWaterReminder",
+          "title": "Drink Water Reminder & Tracker",
+        },
+        {
+          "description": "Receive a medicine intake reminder to help control
+your health conditions.",
+          "icon": {},
+          "label": "medicineIntake",
+          "onPress": "MedicineReminder",
+          "title": "Medicine Reminder & Tracker",
+        },
+      ]
+    }
+    getItem={[Function]}
+    getItemCount={[Function]}
+    keyExtractor={[Function]}
+    onContentSizeChange={[Function]}
+    onLayout={[Function]}
+    onMomentumScrollBegin={[Function]}
+    onMomentumScrollEnd={[Function]}
+    onScroll={[Function]}
+    onScrollBeginDrag={[Function]}
+    onScrollEndDrag={[Function]}
+    refreshControl={
+      <RefreshControlMock
+        onRefresh={[Function]}
+        refreshing={false}
+        testID="healthyPushReminder-refresh-control"
+      />
+    }
+    removeClippedSubviews={false}
+    renderItem={[Function]}
+    scrollEventThrottle={50}
+    showsVerticalScrollIndicator={false}
+    stickyHeaderIndices={[]}
+    viewabilityConfigCallbackPairs={[]}
+  >
+    <RCTRefreshControl />
+    <View>
+      <View
+        onLayout={[Function]}
+        style={null}
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderBottomWidth": 1,
+              "borderColor": "#D9D9D6",
+              "marginHorizontal": 15,
+              "opacity": 1,
+              "paddingVertical": 22.5,
+            }
+          }
+          testID="exercise-btn"
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "flex": 1,
+                  "marginLeft": 7.5,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 16,
+                  }
+                }
+              >
+                Exercise Reminder
+              </Text>
+            </View>
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginTop": 3.75,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Receive a workout reminder to help you stay
+motivated
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        onLayout={[Function]}
+        style={null}
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderBottomWidth": 1,
+              "borderColor": "#D9D9D6",
+              "marginHorizontal": 15,
+              "opacity": 1,
+              "paddingVertical": 22.5,
+            }
+          }
+          testID="standupWalk-btn"
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "flex": 1,
+                  "marginLeft": 7.5,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 16,
+                  }
+                }
+              >
+                Stand Up & Walk Reminder
+              </Text>
+            </View>
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginTop": 3.75,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Receive a stand up and walk reminder to keep you
+active all day.
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        onLayout={[Function]}
+        style={null}
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderBottomWidth": 1,
+              "borderColor": "#D9D9D6",
+              "marginHorizontal": 15,
+              "opacity": 1,
+              "paddingVertical": 22.5,
+            }
+          }
+          testID="drinkWater-btn"
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "flex": 1,
+                  "marginLeft": 7.5,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 16,
+                  }
+                }
+              >
+                Drink Water Reminder & Tracker
+              </Text>
+            </View>
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginTop": 3.75,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Receive a drink water reminder and track water
+intake to maintain general health wellbeing.
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        onLayout={[Function]}
+        style={null}
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderBottomWidth": 1,
+              "borderColor": "#D9D9D6",
+              "marginHorizontal": 15,
+              "opacity": 1,
+              "paddingVertical": 22.5,
+            }
+          }
+          testID="medicineIntake-btn"
+        >
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "flex": 1,
+                  "marginLeft": 7.5,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 16,
+                  }
+                }
+              >
+                Medicine Reminder & Tracker
+              </Text>
+            </View>
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "width": 22.5,
+                }
+              }
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginTop": 3.75,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Receive a medicine intake reminder to help control
+your health conditions.
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</View>
+`;

@@ -1,0 +1,54 @@
+import { StyleSheet } from "react-native";
+import {
+  widthPercentageToDP as wp,
+  heightPercentageToDP as hp,
+} from "react-native-responsive-screen";
+import * as assets from "@metlife-one/assets";
+export default styles = StyleSheet.create({
+  DropdownStyle: {
+    backgroundColor: assets.textLightColor,
+    padding: 8,
+    borderRadius: 6,
+    minHeight: 64,
+    justifyContent: "space-between",
+    flexDirection: "row",
+    alignItems: "flex-end",
+  },
+
+  BorderLine: {
+    borderBottomWidth: 1,
+    borderColor: assets.activePrimaryDarkColor,
+    borderRadius: 4,
+    width: "100%",
+  },
+  placeHolder: {
+    color: assets.neutralDarkestColor,
+    fontSize: 16,
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+  },
+  focusedStyle: {
+    color: assets.neutralDarkestColor,
+    fontSize: 12,
+  },
+  DropdownText: {
+    padding: 4,
+    color: "lightgrey",
+  },
+  textStyle: {
+    fontSize: 16,
+    lineHeight: 24,
+    marginTop: 10,
+    fontFamily: assets?.fontFamily?.NotoSans.Regular,
+    color: assets.darkestgray,
+    textTransform: "capitalize",
+  },
+  error: {
+    color: "#DB0A5B",
+    paddingTop: 2,
+    fontSize: 12,
+  },
+  icon: {
+    height: wp(5.5),
+    width: wp(5.5),
+  },
+});

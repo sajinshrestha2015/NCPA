@@ -1,0 +1,25 @@
+{
+  "name": "@metlife-one/adobeanalytics",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "test": "jest --verbose --coverage --config jest.config.js --passWithNoTests",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "dependencies": {
+    "@adobe/react-native-aepcore": "5.0.1",
+    "@adobe/react-native-aepedge": "5.0.0",
+    "@adobe/react-native-aepedgeconsent": "5.0.0",
+    "@adobe/react-native-aepedgeidentity": "5.0.0"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

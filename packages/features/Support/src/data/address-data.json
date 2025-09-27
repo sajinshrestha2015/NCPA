@@ -1,0 +1,332 @@
+{
+    "status": "success",
+    "data": {
+        "Offices": [
+            {
+                "type": "Head Office",
+                "name": "Narayani Complex",
+                "addressLine1": "Pulchowk, Lalitpur",
+                "addressLine2": "PO Box: 11590",
+                "contactNumber": "+977 01-5555166",
+                "tollFree": "1660-01-55555",
+                "fax": "01-5555173"
+            },
+            {
+                "type": "Office",
+                "name": "Jawalakhel Agency Office",
+                "addressLine1": "Jawalakhel Chowk",
+                "addressLine2": "Ward No 13, Jawalakhel",
+                "contactNumber": "+977 01-5555940",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Kantipath Agency Office",
+                "addressLine1": "Siddhartha Bhawan",
+                "addressLine2": "Ward No 30, Kantipath",
+                "contactNumber": "+977 01-4266578",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Minbhawan Agency Office",
+                "addressLine1": "Ward No 10, Minbhawan",
+                "addressLine2": " ",
+                "contactNumber": "+977 01-4620570",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Kamalpokhari Agency Office",
+                "addressLine1": "Ward No 01,Opposite of CIty Centre, Kamalpokhari",
+                "addressLine2": "",
+                "contactNumber": "01-4437297",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Thapathali Agency Office",
+                "addressLine1": "Ward No 11, Thapathali",
+                "addressLine2": " ",
+                "contactNumber": "+977 01-4239979",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Thamel Agency Office",
+                "addressLine1": "Nepal Plaza",
+                "addressLine2": "Ward NO 29, Thamel",
+                "contactNumber": "+977 01-4419654",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Bhaktapur Agency Office",
+                "addressLine1": "Ward No 1, Sipadol",
+                "addressLine2": "Surya Binayak",
+                "contactNumber": "+977 01-6617589",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Boudha Agency office",
+                "addressLine1": "Ward no 6,Boudha",
+                "addressLine2": "",
+                "contactNumber": "+977 01-4498027",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Ravi Bhawan Agency office",
+                "addressLine1": "Maathuri Housing, Ravibhavan",
+                "addressLine2": "Kathmandu-13",
+                "contactNumber": "+977 01-4276799",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Banepa Agency Office",
+                "addressLine1": "Ward No 10, Chandeswori Marg",
+                "addressLine2": "Banepa",
+                "contactNumber": "+977 016-211833",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Biratnagar Branch Office",
+                "addressLine1": "City Center, Ward No 8",
+                "addressLine2": "Dharan Road, Biratnagar ",
+                "contactNumber": "+977 021-537442,+977 021-534456,+977 021-534457",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Dhangadi Branch Office",
+                "addressLine1": "Sabjimandi Road,",
+                "addressLine2": "Ward No 2, Dhangadi",
+                "contactNumber": "+977 091-523815",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Narayangadh Branch Office",
+                "addressLine1": "Charan Tower, Lions Chowk",
+                "addressLine2": "Ward No 4, Bharatpur",
+                "contactNumber": "+977 056-570611,+977 056-571370",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Birtamod Agency Office",
+                "addressLine1": "Ward No 4, Anarmani VDC",
+                "addressLine2": "",
+                "contactNumber": "+977 057-523357",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Butwal Agency Office",
+                "addressLine1": "Shrawan Path -8, Butwal",
+                "addressLine2": "",
+                "contactNumber": "+977 071-503113",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Bardaghat Agency Office",
+                "addressLine1": "Ward No. 4, Nawalparasi",
+                "addressLine2": " ",
+                "contactNumber": "+977 078-580783",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Dharan Agency Office",
+                "addressLine1": "Putali Line, Ward No 9",
+                "addressLine2": "Dharan",
+                "contactNumber": "+977 023-5544025",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Gaighat Agency Office",
+                "addressLine1": "2nd Floor, Ward No 4",
+                "addressLine2": "Gaighat",
+                "contactNumber": "+977 035-421660",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Hetauda Agency Office",
+                "addressLine1": "Sita Bhawan, TCN Road",
+                "addressLine2": "Ward No 10, Hetauda",
+                "contactNumber": "057-523353",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Ilam Agency Office",
+                "addressLine1": "Ilam Bazar Main Chowk,",
+                "addressLine2": "Ward No 1, Ilam",
+                "contactNumber": "025-532791",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Mahendranagar Agency Office",
+                "addressLine1": "Campus Road, Ward No 18",
+                "addressLine2": "Bhimdatta, Mahendranagar",
+                "contactNumber": "099-525200",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Nepalgunj Agency Office",
+                "addressLine1": "Puspalal Chowk, Ward No 3",
+                "addressLine2": "Surkhet Road, Nepalgunj",
+                "contactNumber": "081-411015",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Pokhara Agency Office",
+                "addressLine1": "New Road, Ward No 9",
+                "addressLine2": "Pokhara",
+                "contactNumber": "061-550095,061-532715",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Palpa Agency Office",
+                "addressLine1": "Makhan Tole, Ward No 4",
+                "addressLine2": "Tansen",
+                "contactNumber": "075-522557",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Tikapur Agency Office",
+                "addressLine1": "Hospital Chowk,",
+                "addressLine2": "Ward No 9, Tikapur",
+                "contactNumber": "091-561437",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Damak Agency Office",
+                "addressLine1": "Near Pashupati Petrol Pump,Jhapa",
+                "addressLine2": " ",
+                "contactNumber": "023-583971,023-583970",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Itahari Agency Office",
+                "addressLine1": "Itahari 5, Sunsari District, Ithari Municipality",
+                "addressLine2": " ",
+                "contactNumber": "016214734",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Katari Agency Office",
+                "addressLine1": "Udaypur District, Katari Municipality Ward no 4",
+                "addressLine2": "",
+                "contactNumber": "035-450431",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Butwal Agency Office",
+                "addressLine1": "Shrawan Path,Ward no-8",
+                "addressLine2": "",
+                "contactNumber": "071-503113",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Dang Agency Office",
+                "addressLine1": "Hapur,Ward no-4",
+                "addressLine2": " ",
+                "contactNumber": "082-564018",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Surkhet Agency Office",
+                "addressLine1": "Ari chowk. Ward no- 2",
+                "addressLine2": "Brendranagar.",
+                "contactNumber": "083-521588",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Birgunj Agency Office",
+                "addressLine1": "Sripur, Ward no-8, Birgunj",
+                "addressLine2": "Parsa.",
+                "contactNumber": "051-520757",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Janakpur Agency Office",
+                "addressLine1": "Bhanu Chowk, Mills Area Road",
+                "addressLine2": "Dhanusha, Janakpur- 1",
+                "contactNumber": "977-41-590425,977-41-590426,977-41-590427",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Lahan Agency Office",
+                "addressLine1": "Opposite of Pashupati College, Road No 1",
+                "addressLine2": "Lahan-8, Siraha",
+                "contactNumber": "977-033-590402,977-033-590401",
+                "tollFree": "",
+                "fax": ""
+            },
+            {
+                "type": "Office",
+                "name": "Bhairahawa Agency Office",
+                "addressLine1": "Shashwat Bhawan, Narayanpath",
+                "addressLine2": "Bhairahawa-8, Rupandehi",
+                "contactNumber": "977-071-590864,977-071-590863",
+                "tollFree": "",
+                "fax": ""
+            }
+        ]
+    },
+    "message": "List of offices successfully retrieve"
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"DetectionRect.d.ts","sourceRoot":"","sources":["../../../../src/images/DetectionRect.ts"],"names":[],"mappings":"AACA,MAAM,MAAM,aAAa,GAAG;IAExB,QAAQ,CAAC,IAAI,EAAE,MAAM,CAAC;IACtB,QAAQ,CAAC,GAAG,EAAE,MAAM,CAAC;IACrB,QAAQ,CAAC,KAAK,EAAE,MAAM,CAAC;IACvB,QAAQ,CAAC,MAAM,EAAE,MAAM,CAAC;CAE3B,CAAA"}

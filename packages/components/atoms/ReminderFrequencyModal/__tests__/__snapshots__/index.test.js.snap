@@ -1,0 +1,432 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ReminderFrequencyModal test cases should render without props  1`] = `
+[
+  <View
+    style={
+      [
+        {
+          "borderBottomWidth": 1,
+          "borderColor": "#007ABC",
+          "borderRadius": 4,
+          "width": "100%",
+        },
+        {
+          "borderBottomColor": "#007ABC",
+        },
+      ]
+    }
+  >
+    <View
+      accessibilityLabel="frequency-dateselector-date-input"
+      accessibilityState={
+        {
+          "disabled": false,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "flex-end",
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": 6,
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+          "minHeight": 64,
+          "opacity": 1,
+          "padding": 8,
+        }
+      }
+      testID="frequency-dateselector-date-input"
+    >
+      <View
+        style={
+          {
+            "flexDirection": "column",
+            "paddingBottom": 3.75,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#75787B",
+              "fontFamily": "NotoSans",
+              "fontSize": 16,
+            }
+          }
+        />
+      </View>
+      <Image
+        source=""
+        style={
+          {
+            "height": 20.625,
+            "width": 20.625,
+          }
+        }
+      />
+    </View>
+  </View>,
+  <View>
+    <Text
+      style={
+        {
+          "color": "#333333",
+          "fontFamily": "NotoSans",
+          "fontSize": 15,
+          "marginTop": 7.5,
+        }
+      }
+    >
+      Add reminder time below and you can add up more than 1 reminder time in a day.
+    </Text>
+  </View>,
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source=""
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "position": "absolute",
+              "top": -110,
+              "width": 750,
+            }
+          }
+        >
+          <View>
+            <Text />
+          </View>
+        </View>
+        <View>
+          <RCTScrollView
+            contentContainerStyle={
+              {
+                "paddingBottom": 11.25,
+              }
+            }
+            showsVerticalScrollIndicator={false}
+          >
+            <View>
+              <View>
+                <View
+                  accessibilityLabel="options 0"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                      "paddingBottom": 15,
+                      "paddingHorizontal": 15,
+                      "paddingTop": 7.5,
+                    }
+                  }
+                  testID="options 0"
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "NotoSans",
+                        "fontSize": 16,
+                        "lineHeight": 24,
+                        "marginTop": 10,
+                      }
+                    }
+                  >
+                    Everyday
+                  </Text>
+                </View>
+                <View
+                  style={
+                    {
+                      "borderBottomColor": "#D9D9D6",
+                      "borderBottomWidth": 0.8,
+                      "marginHorizontal": 15,
+                    }
+                  }
+                />
+              </View>
+              <View>
+                <View
+                  accessibilityLabel="options 1"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                      "paddingBottom": 15,
+                      "paddingHorizontal": 15,
+                      "paddingTop": 7.5,
+                    }
+                  }
+                  testID="options 1"
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "NotoSans",
+                        "fontSize": 16,
+                        "lineHeight": 24,
+                        "marginTop": 10,
+                      }
+                    }
+                  >
+                    Weekdays
+                  </Text>
+                </View>
+                <View
+                  style={
+                    {
+                      "borderBottomColor": "#D9D9D6",
+                      "borderBottomWidth": 0.8,
+                      "marginHorizontal": 15,
+                    }
+                  }
+                />
+              </View>
+              <View>
+                <View
+                  accessibilityLabel="options 2"
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                      "paddingBottom": 15,
+                      "paddingHorizontal": 15,
+                      "paddingTop": 7.5,
+                    }
+                  }
+                  testID="options 2"
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "NotoSans",
+                        "fontSize": 16,
+                        "lineHeight": 24,
+                        "marginTop": 10,
+                      }
+                    }
+                  >
+                    Weekends
+                  </Text>
+                </View>
+                <View
+                  style={
+                    {
+                      "borderBottomColor": "#D9D9D6",
+                      "borderBottomWidth": 0.8,
+                      "marginHorizontal": 15,
+                    }
+                  }
+                />
+              </View>
+              <View>
+                <View
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onClick={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "opacity": 1,
+                      "paddingBottom": 15,
+                      "paddingHorizontal": 15,
+                      "paddingTop": 7.5,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "#333333",
+                        "fontFamily": "NotoSans",
+                        "fontSize": 16,
+                        "lineHeight": 24,
+                        "marginTop": 10,
+                      }
+                    }
+                  >
+                    Custom
+                  </Text>
+                  <Text
+                    style={
+                      {
+                        "color": "#707070",
+                        "fontFamily": "NotoSans",
+                        "fontSize": 12,
+                      }
+                    }
+                  >
+                    Receive reminder on specific days, time and multiple
+reminders for each day selected.
+                  </Text>
+                </View>
+                <View
+                  style={
+                    {
+                      "borderBottomColor": "#D9D9D6",
+                      "borderBottomWidth": 0.8,
+                      "marginHorizontal": 15,
+                    }
+                  }
+                />
+              </View>
+            </View>
+          </RCTScrollView>
+        </View>
+      </View>
+    </View>
+    <View>
+      <Text />
+    </View>
+  </Modal>,
+]
+`;

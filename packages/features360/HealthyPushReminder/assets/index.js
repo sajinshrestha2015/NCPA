@@ -1,0 +1,10 @@
+export const Fitness = require("./icons/fitness/fitness.png");
+export const Medicine = require("./icons/medicine/medicine.png");
+export const Walking = require("./icons/walking/walking.png");
+export const Drop = require("./icons/drop/drop.png");
+export const Air = require("./icons/air/air.png");
+export const AddWater = require("./icons/addWater/addWater.png");
+export const EmptyGlass = require("./icons/emptyGlass/emptyGlass.png");
+export const GlassTimer = require("./icons/glassTimer/glassTimer.png");
+export const Close = require("./icons/close/close.png");
+export const Back = require("./icons/back/back.png");

@@ -1,0 +1,19 @@
+{
+  "name": "@metlife-one/textinputcontroller",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "_test": "echo \"Error: no test360 todo specified\" && exit 0",
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "test360": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "react-hook-form": "^7.40.0"
+  }
+}

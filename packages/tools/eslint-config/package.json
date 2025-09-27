@@ -1,0 +1,26 @@
+{
+  "name": "@metlife-one-tool/eslint-config-react",
+  "version": "1.0.0",
+  "main": "./eslint-config.js",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "_test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "peerDependencies": {
+    "@babel/eslint-parser": "^7.19.1",
+    "eslint": "^8.27.0",
+    "eslint-config-prettier": "^8.5.0",
+    "eslint-config-standard": "^17.0.0",
+    "eslint-plugin-import": "^2.26.0",
+    "eslint-plugin-n": "^15.5.0",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-prettier": "^4.2.1",
+    "eslint-plugin-promise": "^6.1.1",
+    "eslint-plugin-react": "^7.31.10",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^2.7.1"
+  }
+}

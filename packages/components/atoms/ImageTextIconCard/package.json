@@ -1,0 +1,22 @@
+{
+  "name": "@metlife-one/imagetexticoncard",
+  "version": "0.0.1",
+  "description": "Image Text Icon Card based on Design Systems Atom Card directory",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "echo \"Error: no test360 specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-linear-gradient": "*"
+  },
+  "dependencies": {
+    "@metlife-one/colors": "./packages/components/atoms/Colors",
+    "@metlife-one/assets": "./packages/commons/assets"
+  }
+}

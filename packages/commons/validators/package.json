@@ -1,0 +1,14 @@
+{
+  "name": "@metlife-one-nepal/validators",
+  "version": "0.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "class-validator": "^0.13.2"
+  }
+}

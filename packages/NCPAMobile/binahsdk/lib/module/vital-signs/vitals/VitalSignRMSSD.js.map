@@ -1,0 +1,1 @@
+{"version":3,"names":["VitalSignTypes","VitalSignBase","VitalSignRMSSD","constructor","value","RMSSD"],"sourceRoot":"../../../../src","sources":["vital-signs/vitals/VitalSignRMSSD.ts"],"mappings":"AAAA,SAASA,cAAc,QAAQ,mBAAmB;AAClD,SAASC,aAAa,QAAQ,iBAAiB;AAE/C,OAAO,MAAMC,cAAc,SAASD,aAAa,CAAS;EAEtDE,WAAWA,CAACC,KAAa,EAAE;IACvB,KAAK,CAACJ,cAAc,CAACK,KAAK,EAAED,KAAK,CAAC;EACtC;AACJ"}

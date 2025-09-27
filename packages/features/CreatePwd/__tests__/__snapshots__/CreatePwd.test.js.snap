@@ -1,0 +1,643 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CreatePwd renders correctly 1`] = `
+<View>
+  <Modal
+    animationType="slide"
+    hardwareAccelerated={true}
+    statusBarTranslucent={true}
+    transparent={true}
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "alignItems": "center",
+            "backgroundColor": "#00000099",
+            "flex": 1,
+            "justifyContent": "center",
+          },
+          undefined,
+        ]
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#000",
+              "borderRadius": 20,
+              "borderWidth": 1,
+              "bottom": 0,
+              "flex": 1,
+              "left": 0,
+              "paddingBottom": 50,
+              "right": 0,
+              "top": 50,
+              "width": "100%",
+            },
+            undefined,
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+              "marginTop": 5,
+              "padding": 5,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "width": 40,
+              }
+            }
+          />
+          <Text
+            style={
+              {
+                "alignSelf": "center",
+                "color": "#000",
+                "fontSize": 14,
+                "fontWeight": "bold",
+                "justifyContent": "center",
+                "top": 5,
+              }
+            }
+          />
+          <View
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+            testID="customModal-close-btn"
+          >
+            <Image
+              source=""
+              style={
+                {
+                  "height": 20,
+                  "marginLeft": 10,
+                  "marginRight": 5,
+                  "marginTop": 10,
+                  "width": 20,
+                }
+              }
+            />
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "borderColor": "#d9d9d6",
+              "borderWidth": 1,
+              "marginBottom": 15,
+              "marginHorizontal": 16,
+              "marginTop": 15,
+            }
+          }
+        />
+        <View
+          style={
+            {
+              "flex": 1,
+            }
+          }
+        >
+          <RCTScrollView>
+            <View>
+              <Text
+                style={
+                  {
+                    "alignSelf": "center",
+                    "color": "#333333",
+                    "fontSize": 25,
+                    "fontWeight": "bold",
+                    "lineHeight": 28,
+                    "margin": 15,
+                    "marginTop": 106.72,
+                  }
+                }
+              >
+                Create your password
+              </Text>
+              <View>
+                <View
+                  style={
+                    [
+                      {
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                      },
+                      {
+                        "marginTop": 15,
+                      },
+                    ]
+                  }
+                >
+                  <View
+                    style={
+                      [
+                        {
+                          "height": 64,
+                          "justifyContent": "flex-end",
+                          "marginBottom": 15,
+                          "textAlign": "left",
+                          "width": "100%",
+                        },
+                        {
+                          "backgroundColor": "#ffffff",
+                        },
+                        "",
+                      ]
+                    }
+                  >
+                    <View
+                      style={
+                        [
+                          {
+                            "alignItems": "center",
+                            "borderBottomWidth": 2,
+                            "flexDirection": "row",
+                            "height": 42,
+                            "paddingHorizontal": 5,
+                          },
+                          {
+                            "borderBottomColor": "#007abc",
+                          },
+                        ]
+                      }
+                    >
+                      <TextInput
+                        editable={true}
+                        keyboardType="default"
+                        onBlur={[Function]}
+                        onChangeText={[Function]}
+                        onFocus={[Function]}
+                        placeholder="Password"
+                        placeholderTextColor="#75787b"
+                        secureTextEntry={true}
+                        selectTextOnFocus={true}
+                        style={
+                          [
+                            {
+                              "color": "#000000",
+                              "flex": 1,
+                              "fontFamily": "NotoSans",
+                              "fontSize": 16,
+                              "height": 40,
+                              "margin": 0,
+                              "padding": 0,
+                              "width": "100%",
+                            },
+                            {
+                              "color": "#000000",
+                            },
+                          ]
+                        }
+                        testID="title"
+                        testId="password"
+                        value=""
+                      />
+                      <View>
+                        <View
+                          accessible={true}
+                          collapsable={false}
+                          focusable={true}
+                          onClick={[Function]}
+                          onResponderGrant={[Function]}
+                          onResponderMove={[Function]}
+                          onResponderRelease={[Function]}
+                          onResponderTerminate={[Function]}
+                          onResponderTerminationRequest={[Function]}
+                          onStartShouldSetResponder={[Function]}
+                          style={
+                            {
+                              "opacity": 1,
+                            }
+                          }
+                        >
+                          <Image
+                            source=""
+                            style={
+                              {
+                                "height": 24,
+                                "width": 24,
+                              }
+                            }
+                          />
+                        </View>
+                      </View>
+                    </View>
+                  </View>
+                </View>
+                <View
+                  style={
+                    [
+                      {
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                      },
+                      {
+                        "marginTop": 15,
+                      },
+                    ]
+                  }
+                >
+                  <View
+                    style={
+                      [
+                        {
+                          "height": 64,
+                          "justifyContent": "flex-end",
+                          "marginBottom": 15,
+                          "textAlign": "left",
+                          "width": "100%",
+                        },
+                        {
+                          "backgroundColor": "#ffffff",
+                        },
+                        "",
+                      ]
+                    }
+                  >
+                    <View
+                      style={
+                        [
+                          {
+                            "alignItems": "center",
+                            "borderBottomWidth": 2,
+                            "flexDirection": "row",
+                            "height": 42,
+                            "paddingHorizontal": 5,
+                          },
+                          {
+                            "borderBottomColor": "#007abc",
+                          },
+                        ]
+                      }
+                    >
+                      <TextInput
+                        editable={true}
+                        keyboardType="default"
+                        onBlur={[Function]}
+                        onChangeText={[Function]}
+                        onFocus={[Function]}
+                        placeholder="Confirm Password"
+                        placeholderTextColor="#75787b"
+                        secureTextEntry={true}
+                        selectTextOnFocus={true}
+                        style={
+                          [
+                            {
+                              "color": "#000000",
+                              "flex": 1,
+                              "fontFamily": "NotoSans",
+                              "fontSize": 16,
+                              "height": 40,
+                              "margin": 0,
+                              "padding": 0,
+                              "width": "100%",
+                            },
+                            {
+                              "color": "#000000",
+                            },
+                          ]
+                        }
+                        testID="title"
+                        testId="confirmPwd"
+                        value=""
+                      />
+                      <View>
+                        <View
+                          accessible={true}
+                          collapsable={false}
+                          focusable={true}
+                          onClick={[Function]}
+                          onResponderGrant={[Function]}
+                          onResponderMove={[Function]}
+                          onResponderRelease={[Function]}
+                          onResponderTerminate={[Function]}
+                          onResponderTerminationRequest={[Function]}
+                          onStartShouldSetResponder={[Function]}
+                          style={
+                            {
+                              "opacity": 1,
+                            }
+                          }
+                        >
+                          <Image
+                            source=""
+                            style={
+                              {
+                                "height": 24,
+                                "width": 24,
+                              }
+                            }
+                          />
+                        </View>
+                      </View>
+                    </View>
+                  </View>
+                </View>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "column",
+                    "justifyContent": "space-between",
+                    "paddingHorizontal": 15,
+                    "paddingTop": 10,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#000000",
+                      "fontFamily": "Noto Sans",
+                      "fontSize": 14,
+                      "fontWeight": "bold",
+                    }
+                  }
+                >
+                  Your new password should:
+                </Text>
+                <View
+                  style={
+                    {
+                      "flexDirection": "column",
+                      "paddingHorizontal": 0,
+                      "paddingTop": 5,
+                    }
+                  }
+                >
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        {
+                          "color": "#333333",
+                          "fontFamily": "Noto Sans",
+                          "fontSize": 14,
+                          "padding": 2,
+                        }
+                      }
+                    >
+                      •
+                    </Text>
+                    <Text
+                      style={
+                        [
+                          {
+                            "color": "#333333",
+                            "fontFamily": "Noto Sans",
+                            "fontSize": 14,
+                            "padding": 2,
+                          },
+                          undefined,
+                        ]
+                      }
+                    >
+                      At least 8 characters
+                    </Text>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        {
+                          "color": "#333333",
+                          "fontFamily": "Noto Sans",
+                          "fontSize": 14,
+                          "padding": 2,
+                        }
+                      }
+                    >
+                      •
+                    </Text>
+                    <Text
+                      style={
+                        [
+                          {
+                            "color": "#333333",
+                            "fontFamily": "Noto Sans",
+                            "fontSize": 14,
+                            "padding": 2,
+                          },
+                          undefined,
+                        ]
+                      }
+                    >
+                      At least 1 upper case alphabet
+                    </Text>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        {
+                          "color": "#333333",
+                          "fontFamily": "Noto Sans",
+                          "fontSize": 14,
+                          "padding": 2,
+                        }
+                      }
+                    >
+                      •
+                    </Text>
+                    <Text
+                      style={
+                        [
+                          {
+                            "color": "#333333",
+                            "fontFamily": "Noto Sans",
+                            "fontSize": 14,
+                            "padding": 2,
+                          },
+                          undefined,
+                        ]
+                      }
+                    >
+                      At least 1 lower case alphabet
+                    </Text>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        {
+                          "color": "#333333",
+                          "fontFamily": "Noto Sans",
+                          "fontSize": 14,
+                          "padding": 2,
+                        }
+                      }
+                    >
+                      •
+                    </Text>
+                    <Text
+                      style={
+                        [
+                          {
+                            "color": "#333333",
+                            "fontFamily": "Noto Sans",
+                            "fontSize": 14,
+                            "padding": 2,
+                          },
+                          undefined,
+                        ]
+                      }
+                    >
+                      At least 1 number or 1 special character.
+                    </Text>
+                  </View>
+                </View>
+              </View>
+              <View
+                style={
+                  {
+                    "marginHorizontal": 16,
+                    "marginVertical": 11,
+                  }
+                }
+              >
+                <View
+                  accessibilityState={
+                    {
+                      "disabled": false,
+                    }
+                  }
+                  accessible={true}
+                  collapsable={false}
+                  focusable={true}
+                  onBlur={[Function]}
+                  onClick={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  primary={true}
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "alignSelf": "flex-start",
+                        "borderRadius": 8,
+                        "height": 50,
+                        "justifyContent": "center",
+                        "minWidth": 154,
+                        "paddingHorizontal": 20,
+                        "paddingVertical": 10,
+                      },
+                      undefined,
+                      false,
+                      {
+                        "backgroundColor": "#007abc",
+                      },
+                      false,
+                      false,
+                      false,
+                      false,
+                      false,
+                      false,
+                      false,
+                      false,
+                      false,
+                    ]
+                  }
+                  testId="subumitBtn"
+                  whiteReversed={false}
+                >
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        [
+                          {
+                            "fontFamily": "NotoSans-Bold",
+                            "fontSize": 14,
+                            "lineHeight": 19,
+                          },
+                          {
+                            "color": "#ffffff",
+                          },
+                          false,
+                          false,
+                          false,
+                          false,
+                          false,
+                          false,
+                          false,
+                          false,
+                        ]
+                      }
+                    >
+                      Create Password
+                    </Text>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </RCTScrollView>
+        </View>
+      </View>
+    </View>
+    <RCTSafeAreaView
+      emulateUnlessSupported={true}
+    />
+  </Modal>
+</View>
+`;

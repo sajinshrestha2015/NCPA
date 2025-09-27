@@ -1,0 +1,119 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Faq test case should render without Props 1`] = `
+<View
+  style={
+    {
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "flex": 0.8,
+        "marginBottom": 20,
+      }
+    }
+  >
+    <RCTScrollView>
+      <View>
+        <View />
+      </View>
+    </RCTScrollView>
+  </View>
+  <View
+    style={
+      {
+        "flex": 0.2,
+        "paddingHorizontal": 16,
+      }
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "disabled": false,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onBlur={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        [
+          {
+            "alignItems": "center",
+            "alignSelf": "flex-start",
+            "borderRadius": 8,
+            "height": 50,
+            "justifyContent": "center",
+            "minWidth": 114,
+            "paddingHorizontal": 20,
+            "paddingVertical": 10,
+          },
+          undefined,
+          false,
+          {
+            "backgroundColor": "#007abc",
+          },
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          {
+            "width": "100%",
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            [
+              {
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 14,
+                "lineHeight": 19,
+              },
+              {
+                "color": "#ffffff",
+              },
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+            ]
+          }
+        >
+          Join Us
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

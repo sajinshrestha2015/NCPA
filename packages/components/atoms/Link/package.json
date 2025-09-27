@@ -1,0 +1,16 @@
+{
+  "name": "@metlife-one/link",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "_test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

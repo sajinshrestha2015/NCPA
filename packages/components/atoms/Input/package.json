@@ -1,0 +1,22 @@
+{
+  "name": "@metlife-one/input",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test:update": "yarn test -- --coverage --updateSnapshot"
+  },
+  "dependencies": {
+    "moment": "2.29.4",
+    "react-native-mask-input": "1.2.3",
+    "@twotalltotems/react-native-otp-input": "1.3.7"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

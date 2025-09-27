@@ -1,0 +1,12 @@
+export const onboarding1 = require("./onboarding1/onboarding1N.png");
+export const onboarding2 = require("./onboarding2/onboarding2N.png");
+export const onboarding3 = require("./onboarding3/onboarding3N.png");
+export const FinancialCarepathway = require("./financialCarepathway/financialCarepathway.png");
+export const HealthPathway = require("./healthPathway/healthPathway.png");
+export const OngoingCarepathway = require("./ongoingCarepathway/ongoingCarepathway.png");
+export const PreventionPathway = require("./preventionPathway/preventionPathway.png");
+export const TreatmentPathway = require("./treatmentPathway/treatment.png");
+export const Prevention1Pathway = require("./prevention1/prevention1.png");
+export const EarlyDiagnosis = require("./earlyDiagnosis/earlyDIagnosis.png");
+export const Treatment2Pathway = require("./treatment2/treatment2.png");
+export const HealthRiskAssessment = require("./healthRiskAssessment/healthRiskAssessment.png");

@@ -1,0 +1,15 @@
+{
+  "name": "@metlife-one-tool/prettier-config",
+  "version": "1.0.0",
+  "main": "./prettier-config.json",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "_test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "peerDependencies": {
+    "prettier": "^2.7.1"
+  }
+}

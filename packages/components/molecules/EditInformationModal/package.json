@@ -1,0 +1,26 @@
+{
+  "name": "@metlife-one/editinformationmodal",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "echo \"Error: no test360 specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "@react-navigation/native-stack": "*",
+    "react-native-keyboard-aware-scroll-view": "*",
+    "react-redux": "*",
+    "redux": "*"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/custommodal": "0.0.1",
+    "@metlife-one/button": "0.0.1",
+    "@react-native-community/hooks": "^2.8.1"
+  }
+}

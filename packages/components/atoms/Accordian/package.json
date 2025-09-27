@@ -1,0 +1,16 @@
+{
+  "name": "@metlife-one/accordian",
+  "version": "0.0.1",
+  "main": "src/index.js",
+  "author": "Metlife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "testlocal": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1"
+  }
+}

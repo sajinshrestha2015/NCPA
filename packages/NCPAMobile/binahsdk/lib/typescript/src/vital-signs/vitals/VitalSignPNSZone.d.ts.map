@@ -1,0 +1,1 @@
+{"version":3,"file":"VitalSignPNSZone.d.ts","sourceRoot":"","sources":["../../../../../src/vital-signs/vitals/VitalSignPNSZone.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,OAAO,EAAE,MAAM,WAAW,CAAC;AACzC,OAAO,EAAE,aAAa,EAAE,MAAM,iBAAiB,CAAC;AAEhD,qBAAa,gBAAiB,SAAQ,aAAa,CAAC,OAAO,CAAC;gBAE5C,KAAK,EAAE,OAAO;CAG7B"}

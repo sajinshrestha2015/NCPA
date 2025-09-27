@@ -1,0 +1,22 @@
+{
+  "name": "@metlife-one/customizegoalmodal",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/button": "0.0.1",
+    "@metlife-one/custommodal": "0.0.1",
+    "@metlife-one/fontedtext": "0.0.1"
+  }
+}

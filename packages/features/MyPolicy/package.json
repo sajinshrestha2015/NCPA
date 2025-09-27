@@ -1,0 +1,39 @@
+{
+  "name": "@metlife-one/mypolicy",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "dependencies": {
+    "@metlife-one/accordian": "0.0.1",
+    "@metlife-one/apiclient": "0.0.1",
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/button": "0.0.1",
+    "@metlife-one/checkbox": "0.0.1",
+    "@metlife-one/colors": "0.0.1",
+    "@metlife-one/customcard": "0.0.1",
+    "@metlife-one/customdropdown": "0.0.1",
+    "@metlife-one/entrycard": "0.0.1",
+    "@metlife-one/custominput": "0.0.1",
+    "@metlife-one/custommodal": "0.0.1",
+    "@metlife-one/dialogbox": "0.0.1",
+    "@metlife-one/header": "0.0.1",
+    "@metlife-one/login": "0.0.1",
+    "@metlife-one/shortcut": "0.0.1",
+    "react-native-linear-gradient": "^2.6.2",
+    "@react-native-clipboard/clipboard": "^1.11.2"
+  },
+  "peerDependencies": {
+    "axios": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

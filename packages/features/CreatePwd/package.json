@@ -1,0 +1,26 @@
+{
+  "name": "@metlife-one/createpwd",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "dependencies": {
+    "@metlife-one/apiclient": "0.0.1",
+    "@metlife-one/button": "0.0.1",
+    "@metlife-one/custominput": "0.0.1",
+    "@metlife-one/custommodal": "0.0.1",
+    "@metlife-one/link": "0.0.1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "peerDependencies": {
+    "axios": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

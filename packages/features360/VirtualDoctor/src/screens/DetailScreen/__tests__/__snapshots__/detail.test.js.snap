@@ -1,0 +1,786 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DetailScreen test cases should render correctly and match snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#ffffff",
+      "flex": 1,
+    }
+  }
+>
+  <View>
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "paddingBottom": 7.5,
+          "paddingTop": 18.75,
+          "width": 375,
+        }
+      }
+    >
+      <Image
+        resizeMethod="resize"
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": undefined,
+              "width": 375,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          [
+            {
+              "height": 18.75,
+              "paddingBottom": 7.5,
+              "paddingHorizontal": 15,
+              "paddingTop": 11.25,
+              "width": 375,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "space-between",
+            }
+          }
+        >
+          <View
+            accessibilityLabel="back-btn"
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+            testID="back-btn"
+          >
+            <Image
+              resizeMode="contain"
+              source={{}}
+              style={
+                {
+                  "height": 22.5,
+                  "tintColor": "white",
+                  "width": 22.5,
+                }
+              }
+            />
+          </View>
+        </View>
+      </View>
+    </View>
+  </View>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            No internet connection.
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            Your internet connection was interrupted. Please connect to Wi-Fi or mobile data to continue.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "column",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Retry
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>
+  <RCTSafeAreaView
+    emulateUnlessSupported={true}
+    style={
+      {
+        "flex": 1,
+        "marginBottom": 22.5,
+      }
+    }
+  >
+    <Text>
+      &lt;!DOCTYPE html&gt;
+              &lt;html&gt;
+                  &lt;head&gt;
+                  &lt;style&gt;
+                  @font-face {
+                    font-family: 'Noto Sans';
+                    font-style: normal;
+                    font-weight: 400;
+                    src: url(https://fonts.gstatic.com/s/notosans/v27/o-0IIpQlx3QUlC5A4PNr5TRASf6M7Q.woff2) format('woff2');
+                    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+                  }
+                      h1{
+                        font-family: "Noto Sans", sans-serif;
+                        font-weight: bold;
+                        font-size: 48pt;
+                      }
+                      *{
+                        font-family: "Noto Sans", sans-serif;
+                        font-size:  38pt
+                      }
+                    &lt;/style&gt;
+                  &lt;/head&gt;
+                  &lt;body&gt;
+                    &lt;div&gt;
+                      &lt;h1&gt;What is a Prothrombin Time ?&lt;/h1&gt;&lt;p&gt;The prothrombin time, sometimes referred to as PT or pro time, test is a test to evaluate blood clotting. Prothrombin is a protein produced by your liver.&lt;/p&gt;
+                    &lt;div&gt;
+                  &lt;/body&gt;
+                &lt;/html&gt;
+    </Text>
+    <ActivityIndicator
+      color="#007ABC"
+      size="large"
+      style={
+        {
+          "left": 357.1428571428571,
+          "position": "absolute",
+          "top": 667,
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "paddingHorizontal": 15,
+        }
+      }
+    >
+      <View>
+        <View
+          accessibilityLabel="PrimaryButton"
+          accessibilityState={
+            {
+              "disabled": false,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "backgroundColor": "#3B71F3",
+                "borderRadius": 8,
+                "justifyContent": "center",
+                "marginVertical": 5,
+                "paddingBottom": 15,
+                "paddingRight": 20,
+                "paddingStart": 20,
+                "paddingTop": 15,
+              },
+              {
+                "backgroundColor": "#007ABC",
+                "borderColor": "#007ABC",
+              },
+              {
+                "borderWidth": 2,
+              },
+              undefined,
+            ]
+          }
+          testID="PrimaryButton"
+        >
+          <View
+            collapsable={false}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "color": "#ffffff",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "fontWeight": "bold",
+                    "letterSpacing": 0,
+                    "lineHeight": 19,
+                  },
+                  {
+                    "color": "#FFFFFF",
+                  },
+                  undefined,
+                ]
+              }
+            >
+              Select
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTSafeAreaView>
+</View>
+`;

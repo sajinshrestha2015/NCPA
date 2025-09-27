@@ -1,0 +1,85 @@
+# PR pipeline for React Native
+
+trigger:
+  - none
+
+variables:
+  - name: isBuildToolInstalled
+    value: false
+  - name: isAndroidRequired
+    value: true
+  - name: isIOSRequired
+    value: true
+
+jobs:
+  - job: ReactNative
+    displayName: Unit test, Coverage
+    pool:
+      name: Linux
+
+    steps:
+      - task: NodeTool@0
+        displayName: Install nodejs 18.x
+        inputs:
+          versionSource: "spec"
+          versionSpec: "18.x"
+
+      - task: CmdLine@2
+        displayName: Enable yarn
+        inputs:
+          script: |
+            corepack enable
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: true
+
+      - task: CmdLine@2
+        displayName: Install RN dependencies
+        inputs:
+          script: |
+            yarn config set network-timeout 300000 && yarn install
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: SonarQubePrepare@5
+        inputs:
+          SonarQube: "SonarQube"
+          scannerMode: "CLI"
+          configMode: "manual"
+          cliProjectKey: "NPCSP_12821_MetLife-One_Atoms"
+          cliProjectName: "MetLife One - Atoms"
+          cliSources: "./packages/components"
+          extraProperties: sonar.exclusions=**/tmp/**
+
+      - task: CmdLine@2
+        displayName: Run unit test
+        inputs:
+          script: |
+            yarn workspaces run test
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: PublishTestResults@2
+        displayName: "Publish Test result"
+        inputs:
+          testResultsFormat: "JUnit"
+          testResultsFiles: |
+            **/tmp/reports/*.xml
+          searchFolder: "$(Build.SourcesDirectory)/packages"
+
+      - task: CmdLine@2
+        displayName: Merge coverage reports
+        inputs:
+          script: |
+            yarn run mergeCoverage
+          workingDirectory: "$(Build.SourcesDirectory)"
+
+      - task: PublishCodeCoverageResults@1
+        inputs:
+          codeCoverageTool: "Cobertura"
+          summaryFileLocation: "$(Build.SourcesDirectory)/coverage/cobertura-coverage.xml"
+
+      - task: SonarQubeAnalyze@5
+
+      - task: SonarQubePublish@5
+        inputs:
+          pollingTimeoutSec: "300"

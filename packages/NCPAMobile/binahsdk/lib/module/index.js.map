@@ -1,0 +1,1 @@
+{"version":3,"names":["version","build","BinahReackNativeSDK"],"sourceRoot":"../../src","sources":["index.ts"],"mappings":"AAAA,SAASA,OAAO,EAAEC,KAAK,QAAQ,iBAAiB;AAEhD,MAAMC,mBAAmB,GAAG;EACxBF,OAAO;EACPC;AACJ,CAAC;AAED,eAAeC,mBAAmB;AAElC,cAAc,WAAW;AACzB,cAAc,UAAU;AACxB,cAAc,gBAAgB;AAC9B,cAAc,eAAe;AAC7B,cAAc,MAAM;AACpB,cAAc,UAAU;AACxB,cAAc,yBAAyB;AACvC,cAAc,SAAS;AACvB,cAAc,cAAc"}

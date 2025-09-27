@@ -1,0 +1,158 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Home renders correctly 1`] = `
+<View>
+  <View
+    accessibilityState={
+      {
+        "disabled": false,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      [
+        {
+          "alignItems": "center",
+          "alignSelf": "flex-start",
+          "borderRadius": 8,
+          "height": 50,
+          "justifyContent": "center",
+          "minWidth": 154,
+          "paddingHorizontal": 20,
+          "paddingVertical": 10,
+        },
+        undefined,
+        false,
+        {
+          "backgroundColor": "#007abc",
+        },
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "center",
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "lineHeight": 19,
+            },
+            {
+              "color": "#ffffff",
+            },
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+          ]
+        }
+      >
+        Press Me 123
+      </Text>
+    </View>
+  </View>
+  <View
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      [
+        {
+          "alignItems": "center",
+          "backgroundColor": "#ffffff",
+          "borderColor": "#D9D9D6",
+          "borderRadius": 30,
+          "borderWidth": 2,
+          "flexDirection": "row",
+          "justifyContent": "center",
+          "minHeight": 39,
+          "minWidth": 78,
+          "padding": 5,
+        },
+        undefined,
+        {
+          "flexDirection": "row-reverse",
+        },
+      ]
+    }
+    testID="pillTestID"
+  >
+    <View>
+      <Image
+        source={
+          {
+            "default": "",
+          }
+        }
+      />
+    </View>
+    <View
+      collapsable={false}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "color": "#333333",
+              "fontFamily": "Noto Sans",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "marginHorizontal": 5,
+            },
+            undefined,
+          ]
+        }
+      >
+        Pill
+      </Text>
+    </View>
+  </View>
+</View>
+`;

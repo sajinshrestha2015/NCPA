@@ -1,0 +1,1 @@
+{"version":3,"names":["VitalSignTypes","VitalSignBase","VitalSignLFHF","constructor","value","LFHF"],"sourceRoot":"../../../../src","sources":["vital-signs/vitals/VitalSignLFHF.ts"],"mappings":"AAAA,SAASA,cAAc,QAAQ,mBAAmB;AAClD,SAASC,aAAa,QAAQ,iBAAiB;AAE/C,OAAO,MAAMC,aAAa,SAASD,aAAa,CAAS;EAErDE,WAAWA,CAACC,KAAa,EAAE;IACvB,KAAK,CAACJ,cAAc,CAACK,IAAI,EAAED,KAAK,CAAC;EACrC;AACJ"}

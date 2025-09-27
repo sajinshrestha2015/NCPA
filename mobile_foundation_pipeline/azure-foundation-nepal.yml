@@ -1,0 +1,51 @@
+# A pipeline with no CI trigger
+trigger: none
+name: $(Date:yyyyMMdd)_$(Rev:r)
+
+parameters:
+  - name: envbuild
+    displayName: Build Environment
+    type: string
+    default: QA
+    values:
+      - QA
+      - Production
+      - All
+  - name: appbuild
+    displayName: Build App
+    type: string
+    default: All
+    values:
+      - All
+      - iOS
+      - Android
+
+resources:
+  repositories:
+  - repository: foundationtemplate
+    type: git
+    name: Global-Mobile-CoE/Mobile-Foundation
+    ref: develop
+    endpoint: MetLife_Global_Org
+
+extends:
+  template: mobileapp-foundation-certificate-setup.yml@foundationtemplate
+  parameters:
+    appbuild: ${{ parameters.appbuild }}
+    applicationBuildSteps:
+      - template: nepal-mobileapp-template.yml
+    applicationStages:
+      - ${{ if or(eq(parameters.envbuild, 'QA'),eq(parameters.envbuild, 'All')) }}:
+        - stage: qa
+          displayName: QA (Scan, Build, Deploy and Distribute)
+          variables:
+            - template: mobile_foundation_pipeline/nepal-mobileapp-variables.yml@self
+              parameters:
+                environment: qa
+      - ${{ if or(eq(parameters.envbuild, 'Production'),eq(parameters.envbuild, 'All')) }}:
+        - stage: internalrelease
+          displayName: INTREL (Scan, Build, Deploy and Distribute)
+          variables:
+            - template: mobile_foundation_pipeline/nepal-mobileapp-variables.yml@self
+              parameters:
+                environment: prod

@@ -1,0 +1,40 @@
+{
+  "name": "@metlife-one/dashboard",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-redux": "*",
+    "react-native-responsive-screen": "*",
+    "@react-native-async-storage/async-storage": "*",
+    "react-native-config": "*"
+  },
+  "dependencies": {
+    "@metlife-one/button": "./packages/components/atoms/button",
+    "@metlife-one/colors": "./packages/components/atoms/Colors",
+    "@metlife-one/customcard": "./packages/components/atoms/CustomCard",
+    "@metlife-one/entrycard": "0.0.1",
+    "@metlife-one/custommodal": "./packages/components/atoms/CustomModal",
+    "@metlife-one/servicetitletext": "0.0.1",
+    "@metlife-one/ambulanceservices": "0.0.1",
+    "@metlife-one/customheader": "0.0.1",
+    "@metlife-one/fontedtext": "./packages/components/atoms/FontedText",
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/poweredbytext": "0.0.1",
+    "@metlife-one/internationaldoctoraccess": "0.0.1",
+    "@metlife-one/header": "0.0.1",
+    "@metlife-one/onboardingcard": "0.0.1",
+    "@metlife-one/onboardingswipeview": "0.0.1",
+    "@metlife-one/pathwayinformation": "0.0.1",
+    "@metlife-one/login": "0.0.1",
+    "@metlife-apac/react-hooks": "1.0.0"
+  }
+}

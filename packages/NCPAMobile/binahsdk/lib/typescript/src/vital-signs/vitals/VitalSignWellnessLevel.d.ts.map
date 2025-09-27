@@ -1,0 +1,1 @@
+{"version":3,"file":"VitalSignWellnessLevel.d.ts","sourceRoot":"","sources":["../../../../../src/vital-signs/vitals/VitalSignWellnessLevel.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,aAAa,EAAE,MAAM,iBAAiB,CAAC;AAChD,OAAO,KAAK,EAAE,aAAa,EAAE,MAAM,iBAAiB,CAAC;AAErD,qBAAa,sBAAuB,SAAQ,aAAa,CAAC,aAAa,CAAC;gBAExD,KAAK,EAAE,aAAa;CAGnC"}

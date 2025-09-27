@@ -1,0 +1,23 @@
+{
+  "name": "@metlife-one/poweredbytext",
+  "version": "0.0.1",
+  "license": "MIT",
+  "main": "src",
+  "author": "MetLife-PN",
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "scripts": {
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-native": ">=0.72.4",
+    "react-native-responsive-screen": "*"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1"
+  }
+}

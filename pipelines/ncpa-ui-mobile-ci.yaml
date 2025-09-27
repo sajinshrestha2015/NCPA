@@ -1,0 +1,497 @@
+# CI pipeline to build the android and ios
+
+trigger: none # CI trigger disabled
+
+variables:
+  - group: NCPAv2_DEV_IOS_BUILD_CONFIG
+  - name: isBuildToolInstalled
+    value: true
+  - name: isAndroidRequired
+    value: true
+  - name: isIOSRequired
+    value: true
+  - name: isIOSRequired
+    value: false
+  - name: CustomBuildId
+    value: 0 # Initial value
+  - name: BuildIdIncrement
+    value: 0
+
+jobs:
+  - job: ReactNative
+    displayName: Unit test, Coverage, Sonar
+    pool:
+      name: Linux
+
+    steps:
+      - task: NodeTool@0
+        displayName: Install nodejs 18.x
+        inputs:
+          versionSource: "spec"
+          versionSpec: "18.x"
+
+      - task: CmdLine@2
+        displayName: Enable yarn
+        inputs:
+          script: |
+            corepack enable
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: true
+
+      # - task: DeleteFiles@1
+      #   inputs:
+      #     Contents: 'yarn.lock'
+
+      - task: CmdLine@2
+        displayName: Install RN dependencies
+        inputs:
+          script: |
+            yarn config set httpTimeout 600000 && yarn install
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: CmdLine@2
+        displayName: Add Binah dependency
+        inputs:
+          script: |
+            yarn add 'file:./packages/ncpamobile/binahsdk'
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      - task: SonarQubePrepare@5
+        inputs:
+          SonarQube: "SonarQube"
+          scannerMode: "CLI"
+          configMode: "manual"
+          cliProjectKey: "NPCSP_12821_MetLife-One_Atoms"
+          cliProjectName: "MetLife One - Atoms"
+          cliSources: "./packages/components"
+          extraProperties: sonar.exclusions=**/tmp/**
+
+      - task: CmdLine@2
+        displayName: Run unit test
+        inputs:
+          script: |
+            yarn workspaces run test
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: PublishTestResults@2
+        displayName: "Publish Test result"
+        inputs:
+          testResultsFormat: "JUnit"
+          testResultsFiles: |
+            **/tmp/reports/*.xml
+          searchFolder: "$(Build.SourcesDirectory)/packages"
+
+      - task: CmdLine@2
+        displayName: Merge coverage reports
+        inputs:
+          script: |
+            yarn run mergeCoverage
+          workingDirectory: "$(Build.SourcesDirectory)"
+
+      - task: PublishCodeCoverageResults@1
+        inputs:
+          codeCoverageTool: "Cobertura"
+          summaryFileLocation: "$(Build.SourcesDirectory)/coverage/cobertura-coverage.xml"
+
+      - task: SonarQubeAnalyze@5
+
+      - task: SonarQubePublish@5
+        inputs:
+          pollingTimeoutSec: "300"
+
+  - job: Android
+    displayName: "Build and package Android"
+    dependsOn: ReactNative
+    condition: eq(variables.isAndroidRequired, 'true')
+    pool:
+      vmImage: macos-latest
+      # name: MacOS2
+      # demands:
+      # - gradle
+      # - android
+
+    steps:
+      - task: NodeTool@0
+        condition: eq(variables.isBuildToolInstalled, 'false')
+        displayName: Install nodejs 18.x
+        inputs:
+          versionSource: "spec"
+          versionSpec: "18.x"
+
+      - task: CmdLine@2
+        condition: eq(variables.isBuildToolInstalled, 'false')
+        displayName: Enable yarn
+        inputs:
+          script: |
+            corepack enable
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: true
+      - task: JavaToolInstaller@0
+        inputs:
+          versionSpec: "11"
+          jdkArchitectureOption: "x64"
+          jdkSourceOption: "PreInstalled"
+
+      # - task: DeleteFiles@1
+      #   displayName: Delete yarn.lock file
+      #   inputs:
+      #     Contents: 'yarn.lock'
+
+      - task: PowerShell@2
+        displayName: "Increment CustomBuildId"
+        inputs:
+          targetType: "inline"
+          script: |
+            $currentBuildId = $(Build.BuildId)
+            $incrementedBuildId = $currentBuildId + $(BuildIdIncrement)
+            Write-Host "##vso[task.setvariable variable=CustomBuildId]$incrementedBuildId"
+
+      - task: CmdLine@2
+        displayName: Set version number for app build
+        inputs:
+          script: |
+            sed -i "" 's/##buildnumber##/$(CustomBuildId)/g' $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+            cat $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+
+      - task: CmdLine@2
+        displayName: Uncomment Binah import
+        inputs:
+          script: |
+            sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/BinahCamera/BinahCamera.js && sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/shared/components/HealthMonitorView.js
+
+      - task: CmdLine@2
+        displayName: Install RN dependencies
+        inputs:
+          script: |
+            yarn config set httpTimeout 600000 && yarn install
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: CmdLine@2
+        displayName: Add Binah dependency
+        inputs:
+          script: |
+            yarn add 'file:./packages/ncpamobile/binahsdk'
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      - task: CmdLine@2
+        displayName: Install React Native
+        inputs:
+          script: |
+            yarn global add react-native-cli
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      - task: CmdLine@2
+        displayName: Bundle React Native
+        inputs:
+          script: |
+            react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      # - task: DeleteFiles@1
+      #   displayName: Delete dir_dir files
+      #   inputs:
+      #       Contents: '**/dir_*'
+      #       SourceFolder: "$(Pipeline.Workspace)/packages/NCPAMobile/android/app/src/main/res"
+
+      # - task: CmdLine@2
+      #   displayName: Delete dir files
+      #   inputs:
+      #     script: |
+      #       rm -rf ./android/app/src/main/res/drawable-*
+      #     workingDirectory: '$(Build.SourcesDirectory)/packages/NCPAMobile'
+      #     failOnStderr: false
+
+      - task: PowerShell@2
+        displayName: Log custom build id Android
+        inputs:
+          targetType: "inline"
+          script: |
+            Write-Host "CustomBuildId Value is : $(CustomBuildId)"
+
+      - task: Gradle@2
+        displayName: Build android
+        inputs:
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/android"
+          gradleWrapperFile: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/gradlew"
+          tasks: "clean assembleQADebug :app:bundleQARelease"
+          #options: "-PappVersionCode=$(Build.BuildId) -PappVersionName=$(Build.BuildId)"
+          options: "-PversionName=$(Build.BuildNumber) -PversionCode=$(CustomBuildId)"
+        continueOnError: false
+
+      - task: CmdLine@2
+        displayName: List android artifacts
+        inputs:
+          script: |
+            ls -l
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/app/build/outputs"
+
+      - task: AndroidSigning@3
+        displayName: "Sign Android app"
+        inputs:
+          apkFiles: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/**/app-qa-release.aab"
+          apksign: true
+          apksignerKeystoreFile: "ncpa-v2.jks"
+          apksignerKeystorePassword: $(androidKeyStorePwd)
+          apksignerKeystoreAlias: $(androidKeyStoreAlias)
+          apksignerKeyPassword: $(androidKeyPwd)
+          apksignerArguments: "--min-sdk-version 22"
+        continueOnError: false
+
+      # - task: CmdLine@2
+      #   displayName: 'Delete .apk and .aab files in Artifact Staging Directory'
+      #   inputs:
+      #     script: |
+      #       find $(Build.ArtifactStagingDirectory) -type f \( -name "*.apk" -o -name "*.aab" \) -delete
+
+      - task: CopyFiles@2
+        displayName: "Collect android artifacts"
+        inputs:
+          SourceFolder: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/app/build"
+          Contents: |
+            **/*.aab
+            **/*.apk
+          TargetFolder: "$(Build.ArtifactStagingDirectory)"
+          CleanTargetFolder: true
+          flattenFolders: true
+
+      - task: PublishPipelineArtifact@1
+        displayName: "Publish apk"
+        inputs:
+          targetPath: "$(Build.ArtifactStagingDirectory)"
+          artifact: "android"
+          publishLocation: "pipeline"
+
+  - job: iOS
+    timeoutInMinutes: 120
+    displayName: "Build and package IOS"
+    dependsOn: ReactNative
+    condition: eq(variables.isIOSRequired, 'true')
+    pool:
+      vmImage: macos-13
+      # name: MacOS2
+      # demands:
+      # - xcode
+      # - ncpa
+
+    variables:
+      - group: NCPAv2_DEV_IOS_BUILD_CONFIG
+
+    steps:
+      - task: InstallAppleCertificate@2
+        displayName: "Install Apple certificate"
+        inputs:
+          certSecureFile: "13502-ios-distribution.p12"
+          certPwd: $(certPassword)
+          keychain: "temp"
+          deleteCert: true
+
+      - task: InstallAppleProvisioningProfile@1
+        displayName: "Install Apple provisioning profile"
+        inputs:
+          provisioningProfileLocation: "secureFiles"
+          provProfileSecureFile: "13502-ios-distribution.mobileprovision"
+          removeProfile: true
+
+      - task: CmdLine@2
+        condition: eq(variables.isBuildToolInstalled, 'false')
+        displayName: Enable yarn
+        inputs:
+          script: |
+            corepack enable
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: true
+
+      # - task: DeleteFiles@1
+      #   displayName: Delete yarn.lock file
+      #   inputs:
+      #     Contents: 'yarn.lock'
+      - task: PowerShell@2
+        displayName: "Increment CustomBuildId"
+        inputs:
+          targetType: "inline"
+          script: |
+            $currentBuildId = $(Build.BuildId)
+            $incrementedBuildId = $currentBuildId + $(BuildIdIncrement)
+            Write-Host "##vso[task.setvariable variable=CustomBuildId]$incrementedBuildId"
+
+      - task: CmdLine@2
+        displayName: Set version number for app build
+        inputs:
+          script: |
+            sed -i "" 's/##buildnumber##/$(CustomBuildId)/g' $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+            cat $(Build.SourcesDirectory)/packages/features/Login/utils/constants.js
+
+      - task: CmdLine@2
+        displayName: Uncomment Binah import
+        inputs:
+          script: |
+            sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/BinahCamera/BinahCamera.js && sed -i "" '/binah-react-native-sdk/s/^\/\/\s*//' $(Build.SourcesDirectory)/packages/features/Binahai/src/shared/components/HealthMonitorView.js
+
+      - task: CmdLine@2
+        displayName: Install dependencies
+        inputs:
+          script: |
+            yarn config set httpTimeout 600000 && yarn install --ignore-engines
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: CmdLine@2
+        displayName: Add Binah dependency
+        inputs:
+          script: |
+            yarn add 'file:./packages/ncpamobile/binahsdk'
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      - task: CocoaPods@0
+        displayName: "Install CocoaPods dependencies"
+        inputs:
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/ios"
+          forceRepoUpdate: true
+
+      - task: PowerShell@2
+        displayName: Log custom build id iOS
+        inputs:
+          targetType: "inline"
+          script: |
+            Write-Host "CustomBuildId Value is : $(CustomBuildId)"
+
+      - script: fastlane run increment_build_number build_number:$(CustomBuildId) xcodeproj:ios/NCPAMobile.xcodeproj
+        displayName: Increment build number
+        workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+
+      - task: CmdLine@2
+        displayName: Install React Native
+        inputs:
+          script: |
+            yarn global add react-native-cli
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      - task: CmdLine@2
+        displayName: Bundle React Native
+        inputs:
+          # script: yarn add react-native && react-native bundle --entry-file='index.js' --assets-dest ./ --bundle-output='./ios/main.jsbundle' --dev=false --platform='ios'
+          script: react-native bundle --entry-file='index.js' --assets-dest ./ --bundle-output='./ios/main.jsbundle' --dev=false --platform='ios'
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      - task: DeleteFiles@1
+        displayName: Delete export.plist file
+        inputs:
+          Contents: "export.plist"
+          SourceFolder: $(Pipeline.Workspace)
+
+      - task: Bash@3
+        displayName: "Build export.plist file"
+        inputs:
+          targetType: "inline"
+          script:
+            /usr/libexec/PlistBuddy -c "Add :method string app-store" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :provisioningProfiles dict" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :provisioningProfiles:$(appIdentifier) string $(APPLE_PROV_PROFILE_UUID)" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :signingCertificate string $(APPLE_CERTIFICATE_SIGNING_IDENTITY)" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :signingStyle string manual" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :teamID string $(teamId)" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :iCloudContainerEnvironment string Production" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :stripSwiftSymbols bool true" $(Pipeline.Workspace)/export.plist &&
+            /usr/libexec/PlistBuddy -c "Add :compileBitcode bool false" $(Pipeline.Workspace)/export.plist
+
+      - task: Xcode@5
+        displayName: "Build iOS app"
+        inputs:
+          #actions: 'clean build test archive'
+          actions: "archive"
+          scheme: "NCPAMobileQA" # Build mobile version
+          sdk: "iphoneos17.2"
+          configuration: "Release"
+          xcWorkspacePath: "packages/NCPAMobile/ios/NCPAMobile.xcworkspace"
+          xcodeVersion: "default"
+          # xcodeVersion: 'specifyPath'
+          # xcodeDeveloperDir: '/Applications/Xcode13.app/Contents/Developer'
+          packageApp: true
+          signingOption: manual
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/ios"
+          # exportOptions: "specify"
+          # exportTeamId: "R92GK4KJS3"
+          # exportOptions: 'auto'
+          exportOptionsPlist: "$(Pipeline.Workspace)/export.plist"
+          signingIdentity: "$(APPLE_CERTIFICATE_SIGNING_IDENTITY)"
+          provisioningProfileUuid: "$(APPLE_PROV_PROFILE_UUID)"
+          # args: SP_PRODUCT_BUNDLE_IDENTIFIER=$(bundleIdentifier) SP_PROVISIONING_PROFILE_SPECIFIER=$(iosProvisioningProfile)
+          # args: 'CODE_SIGNING_ALLOWED=No'
+
+      # - task: CmdLine@2
+      #   displayName: 'Delete .ipa files in Artifact Staging Directory'
+      #   inputs:
+      #     script: |
+      #       find $(Build.ArtifactStagingDirectory) -type f -name "*.ipa" -delete
+
+      - task: CopyFiles@2
+        displayName: "Copy archive to staging folder"
+        inputs:
+          contents: "**/*.ipa"
+          targetFolder: "$(Build.ArtifactStagingDirectory)"
+          flattenFolders: true
+          overWrite: true
+
+      - task: PublishPipelineArtifact@1
+        displayName: "Publish ipa"
+        inputs:
+          targetPath: "$(Build.ArtifactStagingDirectory)"
+          artifact: "ios"
+          publishLocation: "pipeline"
+
+  - job: Veracode
+    dependsOn: ReactNative
+    pool:
+      name: Linux
+
+    steps:
+      - task: CmdLine@2
+        displayName: "Veracode - Remove non source"
+        inputs:
+          script: |
+            ls -l
+            echo '***************************'
+          workingDirectory: "$(Build.SourcesDirectory)"
+
+      - task: ArchiveFiles@2
+        displayName: "Veracode - Create zip"
+        inputs:
+          rootFolderOrFile: "$(Build.SourcesDirectory)"
+          includeRootFolder: true
+          archiveType: "zip"
+          archiveFile: "$(Build.ArtifactStagingDirectory)/$(CustomBuildId).zip"
+          replaceExistingArchive: true
+
+      - task: Veracode@3
+        displayName: "Veracode upload and scan"
+        inputs:
+          ConnectionDetailsSelection: "Service Connection"
+          AnalysisService: "Veracode-LKW"
+          veracodeAppProfile: "12821_Asia Digital Servicing"
+          version: "$(build.buildNumber)"
+          filepath: "$(Build.ArtifactStagingDirectory)"
+          sandboxName: "Mobile App Development Sandbox"
+          optargs: "-include *.js"
+          maximumWaitTime: "360"
+
+schedules:
+  - cron: "30 7 * * Mon-Fri"
+    displayName: Daily 1 PM IST build
+    branches:
+      include:
+        - releases/*
+  - cron: "30 12 * * Mon-Fri"
+    displayName: Daily 6 PM IST build
+    branches:
+      include:
+        - releases/*

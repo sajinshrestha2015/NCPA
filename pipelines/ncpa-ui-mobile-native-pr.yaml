@@ -1,0 +1,140 @@
+# PR pipeline to build the android and ios
+
+trigger:
+  - none
+
+variables:
+  - name: isBuildToolInstalled
+    value: false
+  - name: isAndroidRequired
+    value: true
+  - name: isIOSRequired
+    value: true
+
+jobs:
+  - job: Android
+    displayName: Verify Android dependency
+    condition: eq(variables.isAndroidRequired, 'true')
+
+    pool:
+      vmImage: macos-13
+      #name: MacOS
+      #demands:
+      #- gradle
+      #- android
+
+    steps:
+      - task: NodeTool@0
+        condition: eq(variables.isBuildToolInstalled, 'false')
+        displayName: Install nodejs 18.x
+        inputs:
+          versionSource: "spec"
+          versionSpec: "18.x"
+
+      - task: CmdLine@2
+        condition: eq(variables.isBuildToolInstalled, 'false')
+        displayName: Enable yarn
+        inputs:
+          script: |
+            corepack enable
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: true
+
+      # Download java 11 from Artifactory when using on-prem agent
+      #- task: ArtifactoryGenericDownload@3
+      #  condition: eq(variables.isBuildToolInstalled, 'false')
+      #  inputs:
+      #    connection: 'Artifactory'
+      #    specSource: 'taskConfiguration'
+      #    fileSpec: |
+      #      {
+      #        "files": [
+      #          {
+      #            "pattern": "libs-release/com/metlife/OpenJDK/Linux/OpenJDK11U-jdk_x64_linux_hotspot-11.0.6_10.tar.gz",
+      #            "target": "dependencies/files/"
+      #          }
+      #        ]
+      #      }
+      #    failNoOp: true
+
+      # Install java 11 on agent when using on-prem agent
+      #- task: JavaToolInstaller@0
+      #  condition: eq(variables.isBuildToolInstalled, 'false')
+      #  inputs:
+      #    versionSpec: '11'
+      #    jdkArchitectureOption: 'x64'
+      #    jdkSourceOption: 'LocalDirectory'
+      #    jdkFile: 'dependencies/files/com/metlife/OpenJDK/Linux/OpenJDK11U-jdk_x64_linux_hotspot-11.0.6_10.tar.gz'
+      #    jdkDestinationDirectory: 'dependencies/jdk11'
+      #    cleanDestinationDirectory: true
+
+      # Install java11 on MS agent
+      - task: JavaToolInstaller@0
+        inputs:
+          versionSpec: "11"
+          jdkArchitectureOption: "x64"
+          jdkSourceOption: "PreInstalled"
+
+      - task: CmdLine@2
+        displayName: Install RN dependencies
+        inputs:
+          script: |
+
+            yarn install
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: Gradle@2
+        displayName: Build android
+        inputs:
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/android"
+          gradleWrapperFile: "$(Build.SourcesDirectory)/packages/NCPAMobile/android/gradlew"
+          tasks: "assembleQADebug"
+          options: "-PappVersionCode=$(Build.BuildId) -PappVersionName=$(Build.BuildId)"
+        continueOnError: false
+
+  - job: iOS
+    displayName: Verify iOS dependency
+    condition: eq(variables.isIOSRequired, 'true')
+
+    pool:
+      vmImage: macos-13
+      #name: MacOS
+      #demands:
+      #- xcode
+      #- ncpa
+
+    steps:
+      - task: CmdLine@2
+        displayName: Install RN dependencies
+        inputs:
+          script: |
+            yarn install
+          workingDirectory: "$(Build.SourcesDirectory)"
+          failOnStderr: false
+
+      - task: CocoaPods@0
+        displayName: "Install CocoaPods dependencies"
+        inputs:
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/ios"
+          forceRepoUpdate: true
+
+      - task: CmdLine@2
+        displayName: Bundle React Native
+        inputs:
+          script: yarn global add react-native-cli && react-native bundle --entry-file='index.js' --assets-dest ./ --bundle-output='./ios/main.jsbundle' --dev=false --platform='ios'
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile"
+          failOnStderr: false
+
+      - task: Xcode@5
+        displayName: "Build iOS app"
+        inputs:
+          actions: "clean archive"
+          scheme: "NCPAMobile"
+          sdk: "iphoneos"
+          configuration: "Release"
+          workingDirectory: "$(Build.SourcesDirectory)/packages/NCPAMobile/ios"
+          xcWorkspacePath: "**/NCPAMobile.xcworkspace"
+          xcodeVersion: "default"
+          signingOption: nosign
+          packageApp: false

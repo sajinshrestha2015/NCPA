@@ -1,0 +1,23 @@
+{
+  "name": "@metlife-one/servererrormodal",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "dependencies": {
+    "@metlife-one/colors": "0.0.1",
+    "@metlife-one/assets": "0.0.1"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

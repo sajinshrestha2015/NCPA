@@ -1,0 +1,26 @@
+{
+  "name": "@metlife-one/customcalendar",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "peerDependencies": {
+    "moment": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1"
+  },
+  "devDependencies": {
+    "lodash": "^4.17.21"
+  }
+}

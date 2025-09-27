@@ -1,0 +1,1 @@
+export { BiometricsResetModal } from "./BiometricsResetModal";

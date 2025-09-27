@@ -1,0 +1,70 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DotPaginator test cases should render with props  1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+      },
+      {},
+    ]
+  }
+>
+  <View
+    collapsable={false}
+    style={
+      {
+        "backgroundColor": "rgba(255, 255, 255, 1)",
+        "borderRadius": 4,
+        "height": 8,
+        "margin": 4,
+        "width": 8,
+      }
+    }
+  />
+  <View
+    collapsable={false}
+    style={
+      {
+        "backgroundColor": "rgba(255, 255, 255, 0.502)",
+        "borderRadius": 4,
+        "height": 8,
+        "margin": 4,
+        "width": 8,
+      }
+    }
+  />
+  <View
+    collapsable={false}
+    style={
+      {
+        "backgroundColor": "rgba(255, 255, 255, 0.502)",
+        "borderRadius": 4,
+        "height": 8,
+        "margin": 4,
+        "width": 8,
+      }
+    }
+  />
+</View>
+`;
+
+exports[`DotPaginator test cases should render without props  1`] = `
+<View
+  style={
+    [
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+      },
+      {},
+    ]
+  }
+/>
+`;

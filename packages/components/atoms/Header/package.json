@@ -1,0 +1,33 @@
+{
+  "name": "@metlife-one/header",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "_test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "dependencies": {
+    "@metlife-one/colors": "0.0.1",
+    "@metlife-one/statusbar": "0.0.1",
+    "react-native-linear-gradient": "^2.6.2"
+  },
+  "peerDependencies": {
+    "@react-navigation/native": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "^11.3.0"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "\\.(jpg|ico|jpeg|png|gif|eot|otf|webp|svg|ttf|woff|woff2|mp4|webm|wav|mp3|m4a|aac|oga)$/": "<rootDir>/mocks/fileMock.js"
+    }
+  }
+}

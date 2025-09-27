@@ -1,0 +1,1 @@
+{"version":3,"file":"LicenseInfo.d.ts","sourceRoot":"","sources":["../../../../src/session-info/LicenseInfo.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,qBAAqB,EAAE,MAAM,yBAAyB,CAAC;AACrE,OAAO,KAAK,EAAE,0BAA0B,EAAE,MAAM,8BAA8B,CAAC;AAG/E,MAAM,MAAM,WAAW,GAAG;IAEtB,QAAQ,CAAC,cAAc,EAAE,qBAAqB,CAAA;IAC9C,QAAQ,CAAC,mBAAmB,CAAC,EAAE,0BAA0B,CAAA;CAC5D,CAAA"}

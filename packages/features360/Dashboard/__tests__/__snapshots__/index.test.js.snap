@@ -1,0 +1,6358 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Dashboard test cases should render correctly and match snapshot 1`] = `
+[
+  <StatusBar
+    backgroundColor="transparent"
+    barStyle="light-content"
+    translucent={true}
+  />,
+  <View
+    style={
+      [
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": 90,
+              "width": 750,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "textAlign": "center",
+            }
+          }
+        >
+          360Health
+        </Text>
+      </View>
+    </View>
+  </View>,
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>,
+  <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingHorizontal": 15,
+        "paddingVertical": 19.875,
+      }
+    }
+  >
+    <View>
+      <View
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "opacity": 1,
+            "paddingRight": 19,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flex": 0.42857142857142855,
+              "justifyContent": "center",
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={{}}
+            style={
+              {
+                "height": 152,
+                "resizeMode": "contain",
+                "width": 130,
+              }
+            }
+          />
+        </View>
+        <View
+          style={
+            {
+              "flex": 0.5714285714285714,
+              "justifyContent": "space-around",
+            }
+          }
+        >
+          <View>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontSize": 19,
+                  "fontWeight": "bold",
+                  "lineHeight": 24,
+                }
+              }
+            >
+              What is
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "MetLifeCircular-Bold",
+                  "fontSize": 19,
+                  "lineHeight": 24,
+                }
+              }
+            >
+              360Health?
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                  "lineHeight": 18,
+                }
+              }
+            >
+              Learn how we protect and make life healthier.
+            </Text>
+          </View>
+          <Text
+            onPress={[Function]}
+            style={
+              {
+                "color": "#007abc",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 14,
+                "lineHeight": 23,
+              }
+            }
+          >
+            Learn More
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#5f259f",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Prevention
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-style.marginTop1"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 0,
+            "paddingVertical": 0,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-style.marginTop1"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 15,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Health Risk Assessment
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Monitor your health on your smartphone.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "marginLeft": 53,
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={{}}
+            style={
+              {
+                "minHeight": 130,
+                "width": 130,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Healthy Push Reminder"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Healthy Push Reminder"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Healthy Push Reminder
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Get reminded to take action to stay active during the day!
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#0090da",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Early Diagnosis
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-At-home Medical Test"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-At-home Medical Test"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                At-home Medical Test
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Skip the travel and find out your current health status at home.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#0061A0",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Access to Treatments 
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Ambulance Service"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Ambulance Service"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Ambulance Service
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Call for an ambulance nearest to you.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Visit A Doctor"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Visit A Doctor"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Visit A Doctor
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Book an in-office visit to the doctor from MetLife’s network.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-General Doctor Tele-Consultation"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-General Doctor Tele-Consultation"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                General Doctor Tele-Consultation
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Speak to a general physician from home and assess your overall health and its condition.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Doctors Across Borders"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Doctors Across Borders"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Doctors Across Borders
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Get a virtual consultation from overseas doctors across MetLife’s network.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Specialist Clinic Online"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Specialist Clinic Online"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Specialist Clinic Online
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Consult a locally-licensed specialist doctor from home.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "backgroundColor": "#A4CE4E",
+              "borderRadius": 5,
+              "height": 17,
+              "marginRight": 5,
+              "marginTop": 2.25,
+              "width": 17,
+            }
+          }
+        />
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Ongoing Care
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Home Medicine Delivery"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Home Medicine Delivery"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Home Medicine Delivery
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Have your medication delivered to your doorstep.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "backgroundColor": "#00ACA0",
+              "borderRadius": 5,
+              "height": 17,
+              "marginRight": 5,
+              "marginTop": 2.25,
+              "width": 17,
+            }
+          }
+        />
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Financial Support
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-My Life Card"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-My Life Card"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                My Life Card
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Exclusive discounts at a wide range of hospitals, clinics and diagnostic centres.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 15,
+          }
+        }
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "marginBottom": 15,
+              "opacity": 1,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#707070",
+                "fontFamily": "NotoSans",
+                "fontSize": 12,
+                "paddingHorizontal": 1.875,
+              }
+            }
+          >
+            Powered by Peace Nepal DOT Com
+          </Text>
+          <Image
+            source={{}}
+            style={
+              {
+                "width": 31.875,
+              }
+            }
+          />
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>,
+  <View />,
+  <View>
+    <Modal
+      animationType="slide"
+      hardwareAccelerated={true}
+      onRequestClose={[Function]}
+      onShow={[Function]}
+      statusBarTranslucent={true}
+      transparent={true}
+      visible={false}
+    />
+  </View>,
+]
+`;
+
+exports[`Dashboard test cases should render correctly and match snapshot 2`] = `
+[
+  <StatusBar
+    backgroundColor="transparent"
+    barStyle="light-content"
+    translucent={true}
+  />,
+  <View
+    style={
+      [
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": 90,
+              "width": 750,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "textAlign": "center",
+            }
+          }
+        >
+          360Health
+        </Text>
+      </View>
+    </View>
+  </View>,
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>,
+  <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingHorizontal": 15,
+        "paddingVertical": 19.875,
+      }
+    }
+  >
+    <View>
+      <View
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "opacity": 1,
+            "paddingRight": 19,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flex": 0.42857142857142855,
+              "justifyContent": "center",
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={{}}
+            style={
+              {
+                "height": 152,
+                "resizeMode": "contain",
+                "width": 130,
+              }
+            }
+          />
+        </View>
+        <View
+          style={
+            {
+              "flex": 0.5714285714285714,
+              "justifyContent": "space-around",
+            }
+          }
+        >
+          <View>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontSize": 19,
+                  "fontWeight": "bold",
+                  "lineHeight": 24,
+                }
+              }
+            >
+              What is
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "MetLifeCircular-Bold",
+                  "fontSize": 19,
+                  "lineHeight": 24,
+                }
+              }
+            >
+              360Health?
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                  "lineHeight": 18,
+                }
+              }
+            >
+              Learn how we protect and make life healthier.
+            </Text>
+          </View>
+          <Text
+            onPress={[Function]}
+            style={
+              {
+                "color": "#007abc",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 14,
+                "lineHeight": 23,
+              }
+            }
+          >
+            Learn More
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#5f259f",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Prevention
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-style.marginTop1"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 0,
+            "paddingVertical": 0,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-style.marginTop1"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 15,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Health Risk Assessment
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Monitor your health on your smartphone.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "marginLeft": 53,
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={{}}
+            style={
+              {
+                "minHeight": 130,
+                "width": 130,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Healthy Push Reminder"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Healthy Push Reminder"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Healthy Push Reminder
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Get reminded to take action to stay active during the day!
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#0090da",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Early Diagnosis
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-At-home Medical Test"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-At-home Medical Test"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                At-home Medical Test
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Skip the travel and find out your current health status at home.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#0061A0",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Access to Treatments 
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Ambulance Service"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Ambulance Service"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Ambulance Service
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Call for an ambulance nearest to you.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Visit A Doctor"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Visit A Doctor"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Visit A Doctor
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Book an in-office visit to the doctor from MetLife’s network.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-General Doctor Tele-Consultation"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-General Doctor Tele-Consultation"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                General Doctor Tele-Consultation
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Speak to a general physician from home and assess your overall health and its condition.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Doctors Across Borders"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Doctors Across Borders"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Doctors Across Borders
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Get a virtual consultation from overseas doctors across MetLife’s network.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Specialist Clinic Online"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Specialist Clinic Online"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Specialist Clinic Online
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Consult a locally-licensed specialist doctor from home.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "backgroundColor": "#A4CE4E",
+              "borderRadius": 5,
+              "height": 17,
+              "marginRight": 5,
+              "marginTop": 2.25,
+              "width": 17,
+            }
+          }
+        />
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Ongoing Care
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Home Medicine Delivery"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Home Medicine Delivery"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Home Medicine Delivery
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Have your medication delivered to your doorstep.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "backgroundColor": "#00ACA0",
+              "borderRadius": 5,
+              "height": 17,
+              "marginRight": 5,
+              "marginTop": 2.25,
+              "width": 17,
+            }
+          }
+        />
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Financial Support
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-My Life Card"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-My Life Card"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                My Life Card
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Exclusive discounts at a wide range of hospitals, clinics and diagnostic centres.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 15,
+          }
+        }
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "marginBottom": 15,
+              "opacity": 1,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#707070",
+                "fontFamily": "NotoSans",
+                "fontSize": 12,
+                "paddingHorizontal": 1.875,
+              }
+            }
+          >
+            Powered by Peace Nepal DOT Com
+          </Text>
+          <Image
+            source={{}}
+            style={
+              {
+                "width": 31.875,
+              }
+            }
+          />
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>,
+  <View />,
+  <View>
+    <Modal
+      animationType="slide"
+      hardwareAccelerated={true}
+      onRequestClose={[Function]}
+      onShow={[Function]}
+      statusBarTranslucent={true}
+      transparent={true}
+      visible={false}
+    />
+  </View>,
+]
+`;
+
+exports[`Dashboard test cases should render correctly and match snapshot and simualte login 1`] = `
+[
+  <StatusBar
+    backgroundColor="transparent"
+    barStyle="light-content"
+    translucent={true}
+  />,
+  <View
+    style={
+      [
+        undefined,
+      ]
+    }
+  >
+    <View
+      accessibilityIgnoresInvertColors={true}
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          [
+            {
+              "bottom": 0,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            },
+            {
+              "height": 90,
+              "width": 750,
+            },
+            undefined,
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#ffffff",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+              "textAlign": "center",
+            }
+          }
+        >
+          360Health
+        </Text>
+      </View>
+    </View>
+  </View>,
+  <Modal
+    accessibilityLabel="customModal-backdrop-btn"
+    backdropTransitionOutTiming={0}
+    hardwareAccelerated={false}
+    isVisible={false}
+    onBackButtonPress={[Function]}
+    onBackdropPress={[Function]}
+    statusBarTranslucent={true}
+    style={
+      {
+        "margin": 0,
+      }
+    }
+    testID="customModal-backdrop-btn"
+    visible={true}
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#ffffff",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "bottom": 0,
+            "maxHeight": 1279,
+            "minHeight": 200,
+            "paddingTop": 30,
+            "position": "absolute",
+            "width": 750,
+          },
+          {
+            "height": undefined,
+          },
+          {
+            "height": "auto",
+            "paddingBottom": 1,
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 20,
+            "justifyContent": "center",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#333333",
+              "fontFamily": "NotoSans-Bold",
+              "fontSize": 14,
+            }
+          }
+        />
+        <View
+          accessibilityLabel="customModal-close-btn"
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "paddingLeft": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+              "right": 16,
+            }
+          }
+          testID="customModal-close-btn"
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 20,
+                "resizeMode": "contain",
+                "tintColor": "#333333",
+                "width": 20,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#d9d9d6",
+            "height": 1,
+            "marginTop": 15,
+            "width": 718,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "paddingHorizontal": 15,
+              "paddingTop": 7.5,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 25,
+                "lineHeight": 28,
+              }
+            }
+          >
+            Are you sure you want to exit?
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#333333",
+                "fontFamily": "NotoSans",
+                "fontSize": 16,
+                "lineHeight": 20,
+                "marginTop": 15,
+              }
+            }
+          >
+            You will lose the data that you have entered.
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "justifyContent": "space-around",
+                  "marginTop": 30,
+                },
+                {
+                  "flexDirection": "row",
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                accessibilityLabel="validationModal-secondary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#FFF",
+                      "borderColor": "#007ABC",
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-secondary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#007ABC",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Exit
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View>
+              <View
+                accessibilityLabel="validationModal-primary-btn"
+                accessibilityState={
+                  {
+                    "disabled": false,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#3B71F3",
+                      "borderRadius": 8,
+                      "justifyContent": "center",
+                      "marginVertical": 5,
+                      "paddingBottom": 15,
+                      "paddingRight": 20,
+                      "paddingStart": 20,
+                      "paddingTop": 15,
+                    },
+                    {
+                      "backgroundColor": "#007ABC",
+                      "borderColor": "#007ABC",
+                    },
+                    {
+                      "borderWidth": 2,
+                    },
+                    {
+                      "minWidth": 161.25,
+                    },
+                  ]
+                }
+                testID="validationModal-primary-btn"
+              >
+                <View
+                  collapsable={false}
+                  style={
+                    {
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "#ffffff",
+                          "fontFamily": "NotoSans-Bold",
+                          "fontSize": 14,
+                          "fontWeight": "bold",
+                          "letterSpacing": 0,
+                          "lineHeight": 19,
+                        },
+                        {
+                          "color": "#FFFFFF",
+                        },
+                        undefined,
+                      ]
+                    }
+                  >
+                    Continue
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View />
+  </Modal>,
+  <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingHorizontal": 15,
+        "paddingVertical": 19.875,
+      }
+    }
+  >
+    <View>
+      <View
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "opacity": 1,
+            "paddingRight": 19,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flex": 0.42857142857142855,
+              "justifyContent": "center",
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={{}}
+            style={
+              {
+                "height": 152,
+                "resizeMode": "contain",
+                "width": 130,
+              }
+            }
+          />
+        </View>
+        <View
+          style={
+            {
+              "flex": 0.5714285714285714,
+              "justifyContent": "space-around",
+            }
+          }
+        >
+          <View>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontSize": 19,
+                  "fontWeight": "bold",
+                  "lineHeight": 24,
+                }
+              }
+            >
+              What is
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "MetLifeCircular-Bold",
+                  "fontSize": 19,
+                  "lineHeight": 24,
+                }
+              }
+            >
+              360Health?
+            </Text>
+            <Text
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                  "lineHeight": 18,
+                }
+              }
+            >
+              Learn how we protect and make life healthier.
+            </Text>
+          </View>
+          <Text
+            onPress={[Function]}
+            style={
+              {
+                "color": "#007abc",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 14,
+                "lineHeight": 23,
+              }
+            }
+          >
+            Learn More
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#5f259f",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Prevention
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-style.marginTop1"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 0,
+            "paddingVertical": 0,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-style.marginTop1"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 15,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Health Risk Assessment
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Monitor your health on your smartphone.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "marginLeft": 53,
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={{}}
+            style={
+              {
+                "minHeight": 130,
+                "width": 130,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Healthy Push Reminder"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Healthy Push Reminder"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Healthy Push Reminder
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Get reminded to take action to stay active during the day!
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#0090da",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Early Diagnosis
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-At-home Medical Test"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-At-home Medical Test"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                At-home Medical Test
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Skip the travel and find out your current health status at home.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            [
+              {
+                "borderRadius": 5,
+                "height": 17,
+                "marginRight": 5,
+                "marginTop": 2.25,
+                "width": 17,
+              },
+              {
+                "flexDirection": "row",
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#0061A0",
+                "borderBottomLeftRadius": 5,
+                "borderBottomRightRadius": 5,
+                "borderTopLeftRadius": 5,
+                "borderTopRightRadius": 5,
+                "width": 17,
+              }
+            }
+          />
+        </View>
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Access to Treatments 
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Ambulance Service"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Ambulance Service"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Ambulance Service
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Call for an ambulance nearest to you.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Visit A Doctor"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Visit A Doctor"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Visit A Doctor
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Book an in-office visit to the doctor from MetLife’s network.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-General Doctor Tele-Consultation"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-General Doctor Tele-Consultation"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                General Doctor Tele-Consultation
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Speak to a general physician from home and assess your overall health and its condition.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Doctors Across Borders"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Doctors Across Borders"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Doctors Across Borders
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Get a virtual consultation from overseas doctors across MetLife’s network.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Specialist Clinic Online"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Specialist Clinic Online"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Specialist Clinic Online
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Consult a locally-licensed specialist doctor from home.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "backgroundColor": "#A4CE4E",
+              "borderRadius": 5,
+              "height": 17,
+              "marginRight": 5,
+              "marginTop": 2.25,
+              "width": 17,
+            }
+          }
+        />
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Ongoing Care
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-Home Medicine Delivery"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-Home Medicine Delivery"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Home Medicine Delivery
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Have your medication delivered to your doorstep.
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "flexDirection": "row",
+            },
+            {
+              "marginTop": 24.75,
+            },
+          ]
+        }
+      >
+        <View
+          style={
+            {
+              "backgroundColor": "#00ACA0",
+              "borderRadius": 5,
+              "height": 17,
+              "marginRight": 5,
+              "marginTop": 2.25,
+              "width": 17,
+            }
+          }
+        />
+        <Text
+          numberOfLines={2}
+          style={
+            [
+              {
+                "color": "#333333",
+                "flex": 1,
+                "fontFamily": "MetLifeCircular-Bold",
+                "fontSize": 19,
+                "lineHeight": 24,
+              },
+              {
+                "color": "#333333",
+              },
+            ]
+          }
+        >
+          Financial Support
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="entry-card-My Life Card"
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "backgroundColor": "#ffffff",
+            "borderRadius": 8,
+            "elevation": 3,
+            "flexDirection": "row",
+            "marginTop": 15,
+            "minHeight": 130,
+            "opacity": 1,
+            "paddingLeft": 15,
+            "paddingRight": 15,
+            "paddingVertical": 15,
+            "shadowColor": "#75787b",
+            "shadowOffset": {
+              "height": 0,
+              "width": 0,
+            },
+            "shadowOpacity": 0.1,
+            "shadowRadius": 8,
+          }
+        }
+        testID="entry-card-My Life Card"
+      >
+        <View
+          style={
+            [
+              {
+                "flex": 1,
+                "justifyContent": "space-between",
+              },
+              {
+                "paddingVertical": 0,
+              },
+            ]
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "marginBottom": 5,
+                }
+              }
+            >
+              <Text
+                numberOfLines={2}
+                style={
+                  {
+                    "color": "#333333",
+                    "fontFamily": "MetLifeCircular-Bold",
+                    "fontSize": 19,
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                My Life Card
+              </Text>
+            </View>
+            <Text
+              numberOfLines={3}
+              style={
+                {
+                  "color": "#333333",
+                  "fontFamily": "NotoSans",
+                  "fontSize": 14,
+                }
+              }
+            >
+              Exclusive discounts at a wide range of hospitals, clinics and diagnostic centres.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "marginTop": 15,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#333333",
+                  "borderRadius": 5,
+                  "height": 18.5,
+                  "justifyContent": "center",
+                  "marginRight": 10,
+                  "width": 18.5,
+                }
+              }
+            >
+              <Image
+                source={{}}
+                style={
+                  {
+                    "height": 11,
+                    "resizeMode": "contain",
+                    "width": 8,
+                  }
+                }
+              />
+            </View>
+            <Text
+              numberOfLines={2}
+              style={
+                [
+                  {
+                    "color": "#333333",
+                    "fontFamily": "NotoSans",
+                    "fontSize": 14,
+                  },
+                  {
+                    "fontWeight": "bold",
+                  },
+                ]
+              }
+            >
+              Unlock Feature
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-end",
+              "flex": 0.2,
+            }
+          }
+        >
+          <Image
+            source={{}}
+            style={
+              {
+                "height": 32,
+                "width": 32,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 15,
+          }
+        }
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "marginBottom": 15,
+              "opacity": 1,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#707070",
+                "fontFamily": "NotoSans",
+                "fontSize": 12,
+                "paddingHorizontal": 1.875,
+              }
+            }
+          >
+            Powered by Peace Nepal DOT Com
+          </Text>
+          <Image
+            source={{}}
+            style={
+              {
+                "width": 31.875,
+              }
+            }
+          />
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>,
+  <View />,
+  <View>
+    <Modal
+      animationType="slide"
+      hardwareAccelerated={true}
+      onRequestClose={[Function]}
+      onShow={[Function]}
+      statusBarTranslucent={true}
+      transparent={true}
+      visible={false}
+    />
+  </View>,
+]
+`;

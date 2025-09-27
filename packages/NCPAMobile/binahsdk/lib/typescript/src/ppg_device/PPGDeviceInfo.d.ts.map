@@ -1,0 +1,1 @@
+{"version":3,"file":"PPGDeviceInfo.d.ts","sourceRoot":"","sources":["../../../../src/ppg_device/PPGDeviceInfo.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,aAAa,EAAE,MAAM,iBAAiB,CAAC;AAGhD,MAAM,MAAM,aAAa,GAAG;IACxB,UAAU,EAAE,aAAa,CAAC;IAC1B,QAAQ,EAAE,MAAM,CAAC;IACjB,OAAO,EAAE,MAAM,CAAC;CACnB,CAAA"}

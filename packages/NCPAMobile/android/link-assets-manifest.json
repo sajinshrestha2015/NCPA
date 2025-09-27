@@ -1,0 +1,65 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-Bold.otf",
+      "sha1": "f5bf198b96f4a997e691b234ef02d57f7ecd1931"
+    },
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-BoldItalic.otf",
+      "sha1": "75d5d472a2813c0eb47726647293ad9b3311153a"
+    },
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-Light.otf",
+      "sha1": "3ec97290a2f1b5578852232ccb7c800a9c306ddd"
+    },
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-LightItalic.otf",
+      "sha1": "577b830cf535bb8677733fd345d67d94a10d6e90"
+    },
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-Medium.otf",
+      "sha1": "0a43ff13ac244ef2c7369af8193569d57ce82080"
+    },
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-MediumItalic.otf",
+      "sha1": "fe69777f4d9b0f2e81597006929b08364815e621"
+    },
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-Normal.otf",
+      "sha1": "4f704af951b5f900df7f6ff223cb496e03e721b8"
+    },
+    {
+      "path": "assets/fonts/MetlifeCircular/MetLifeCircular-NormalItalic.otf",
+      "sha1": "e3386f55e65034a272829605a19918b7cb1f5856"
+    },
+    {
+      "path": "assets/fonts/Noto_Sans/LICENSE.txt",
+      "sha1": "47b573e3824cd5e02a1a3ae99e2735b49e0256e4"
+    },
+    {
+      "path": "assets/fonts/Noto_Sans/NotoSans-Bold.ttf",
+      "sha1": "00a4dc42180951b52eb9797cb4d6f64527432220"
+    },
+    {
+      "path": "assets/fonts/Noto_Sans/NotoSans-BoldItalic.ttf",
+      "sha1": "831a593460ebf18aab1ecfa6f048930eef5ac94f"
+    },
+    {
+      "path": "assets/fonts/Noto_Sans/NotoSans-Italic.ttf",
+      "sha1": "d6bd88af3739f63a63aebee5dbf5197726760c42"
+    },
+    {
+      "path": "assets/fonts/Noto_Sans/NotoSans-Regular.ttf",
+      "sha1": "2b2500b3269369d0d1a29768aaa869405d4f1575"
+    },
+    {
+      "path": "assets/fonts/Noto_Sans/NotoSans-SemiBold.ttf",
+      "sha1": "b85778134956f02b1c3c20617f14ae29b4680e12"
+    },
+    {
+      "path": "assets/fonts/Noto_Sans/NotoSans-SemiBoldItalic.ttf",
+      "sha1": "544b3e8103f2e9fa1f4d54296c286ddf7ea1e291"
+    }
+  ]
+}

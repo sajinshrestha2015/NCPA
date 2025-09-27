@@ -1,0 +1,1 @@
+{"version":3,"file":"VitalSignBase.d.ts","sourceRoot":"","sources":["../../../../../src/vital-signs/vitals/VitalSignBase.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,aAAa,CAAC;AAE7C,qBAAa,aAAa,CAAC,CAAC,CAAE,YAAW,SAAS;IAE9C,QAAQ,CAAC,IAAI,EAAE,MAAM,CAAC;IACtB,QAAQ,CAAC,KAAK,EAAE,CAAC,CAAC;gBAEN,IAAI,EAAE,MAAM,EAAE,KAAK,EAAE,CAAC;CAIrC"}

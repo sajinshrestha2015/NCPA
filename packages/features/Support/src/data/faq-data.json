@@ -1,0 +1,133 @@
+[
+  {
+    "titleId": "policy application",
+    "faqTitle": "I want to know status of my new policy application",
+    "content": [
+      {
+        "title": "New application",
+        "description": "For new policy status, please contact our representative below:",
+        "contacts": [
+          {
+            "person": "Ms. Sailaza Manandhar",
+            "phone": "+977 1-5455166",
+            "ext": "204",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titleId": "policy services",
+    "faqTitle": "I want to receive additional policy services",
+    "content": [
+      {
+        "title": "Reinstatement",
+        "description": "For policy reinstatement, please contact our representative below:",
+        "contacts": [
+          {
+            "person": "Ms. Jashmin Manandhar",
+            "phone": "+977 1-5455166",
+            "ext": "108",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      },
+      {
+        "title": "Policy Change",
+        "description": "For policy reinstatement, please contact our representative below:",
+        "contacts": [
+          {
+            "person": "Ms. Prajani Shahi",
+            "phone": "+977 1-5455166",
+            "ext": "323",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      },
+      {
+        "title": "Policy Loan",
+        "description": "For policy loan, please contact our representative below:",
+        "contacts": [
+          {
+            "person": "Ms. Sadikshya Bohara",
+            "phone": "+977 1-5455166 ",
+            "ext": "109",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      },
+      {
+        "title": "Policy Maturity",
+        "description": "For policy Maturity, please contact our representative below:",
+        "contacts": [
+          {
+            "person": "Ms. Puja Tamrakar",
+            "phone": "+977 1-5455166",
+            "ext": "111",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      },
+      {
+        "title": "Policy Surrender",
+        "description": "For policy surrender, please contact our representative below:",
+        "contacts": [
+          {
+            "person": "Ms. Salina Shakya",
+            "phone": "+977 1-5455166",
+            "ext": "104",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titleId": "policy claim",
+    "faqTitle": "I want to make a policy claim",
+    "content": [
+      {
+        "title": "Policy Claim",
+        "description": "For a Policy Claim,please contact our representatives below:",
+        "contacts": [
+          {
+            "person": "Mr. Pratik Bikram Rana",
+            "phone": "+977 1-5455166",
+            "ext": "225",
+            "email": "write-us@metlife.com.np"
+          },
+          {
+            "person": "Ms. Samina Banu",
+            "phone": "+977 1-5455166",
+            "ext": "228",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titleId": "insurance coverage",
+    "faqTitle": "I want to buy new insurance coverage",
+    "content": [
+      {
+        "title": "New Policy",
+        "description": "For New Policy ,please contact our representative below:",
+        "contacts": [
+          {
+            "person": "Ms. Babita Maharjan",
+            "phone": "+977 1-5455166",
+            "ext": "115",
+            "email": "write-us@metlife.com.np"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titleId": "premium online",
+    "faqTitle": "I want to pay my premium online",
+    "content": []
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "@metlife-one/dropdowninputmodal",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-native": ">=0.72.4"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/custommodal": "0.0.1",
+    "@metlife-one/regionpopup": "0.0.1"
+  }
+}

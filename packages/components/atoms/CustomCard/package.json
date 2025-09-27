@@ -1,0 +1,17 @@
+{
+  "name": "@metlife-one/customcard",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "Metlife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test:update": "yarn test -- --coverage --updateSnapshot"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

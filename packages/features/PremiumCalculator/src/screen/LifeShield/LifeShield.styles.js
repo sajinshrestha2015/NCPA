@@ -1,0 +1,146 @@
+import { StyleSheet } from "react-native";
+import { COLORS } from "@metlife-one/colors";
+import { fontFamily, fontSizes } from "@metlife-one/assets";
+
+const styles = StyleSheet.create({
+  container: {
+    display: "flex",
+    paddingHorizontal: 16,
+    backgroundColor: COLORS.white,
+  },
+  icon: {
+    width: 30,
+    height: 30,
+  },
+  titleWrapper: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "baseline",
+    flexWrap: "wrap",
+  },
+  title: {
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    fontSize: fontSizes.h2,
+    lineHeight: 28,
+    letterSpacing: -0.25,
+    color: COLORS.darkestgray,
+    flexGrow: 1,
+  },
+  coverageTitle: {
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    fontSize: fontSizes.h3,
+    letterSpacing: 0,
+    lineHeight: 24,
+    color: COLORS.darkestgray,
+  },
+  benefitWrapper: {},
+  benefitTitle: {
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    color: COLORS.darkestgray,
+    fontSize: fontSizes.h3,
+    letterSpacing: 0,
+    lineHeight: 24,
+  },
+  benefitDescription: {
+    fontFamily: fontFamily.NotoSans.Regular,
+    color: COLORS.darkestgray,
+    fontSize: fontSizes.body,
+    letterSpacing: -0.16,
+    lineHeight: 23,
+  },
+  benefitCardWrapper: {
+    paddingHorizontal: 16,
+    paddingBottom: 20,
+  },
+  buttonWrapper: {
+    width: "100%",
+    paddingHorizontal: 15,
+    backgroundColor: COLORS.white,
+    paddingVertical: 21,
+  },
+  selectPlanWrapper: {
+    fontFamily: fontFamily.NotoSans.Regular,
+    fontSize: fontSizes.body,
+    letterSpacing: -0.16,
+    lineHeight: 23,
+    color: COLORS.darkestgray,
+    paddingBottom: 6,
+  },
+  sectionTitle: {
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    fontSize: fontSizes.h3,
+    color: COLORS.darkestgray,
+    letterSpacing: 0,
+    lineHeight: 24,
+    textAlign: "left",
+    marginVertical: 20,
+  },
+  sectionSubtitle: {
+    color: COLORS.darkestgray,
+    fontSize: fontSizes.body,
+    fontFamily: fontFamily.NotoSans.Bold,
+    letterSpacing: -0.16,
+    lineHeight: 23,
+    textAlign: "left",
+    marginBottom: 10,
+  },
+  packageTitle: {
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    fontSize: fontSizes.body,
+    lineHeight: 23,
+    letterSpacing: -0.16,
+    textAlign: "left",
+    color: COLORS.darkestgray,
+  },
+  benefitTitle: {
+    fontFamily: fontFamily.NotoSans.Regular,
+    fontSize: fontSizes.labels,
+    color: COLORS.darkgray,
+    lineHeight: 17,
+    letterSpacing: 0.24,
+    textAlign: "left",
+  },
+  benefitValue: {
+    fontSize: fontSizes.body,
+    fontFamily: fontFamily.NotoSans.SemiBold,
+    color: COLORS.darkestgray,
+    letterSpacing: -0.16,
+    lineHeight: 24,
+    textAlign: "left",
+  },
+  benefitSym: {
+    fontFamily: fontFamily.NotoSans.Regular,
+    fontSize: fontSizes.body,
+    letterSpacing: -0.16,
+    lineHeight: 24,
+    textAlign: "left",
+  },
+  benefitBloc: {
+    marginVertical: 5,
+  },
+  tag: {
+    borderRadius: 8,
+    backgroundColor: COLORS.purple,
+    alignSelf: "flex-start",
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+  },
+  tagTitle: {
+    color: COLORS.white,
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    letterSpacing: -0.12,
+    textAlign: "center",
+    fontSize: fontSizes.labels,
+    lineHeight: 12,
+  },
+  benefitHeader: {
+    fontSize: fontSizes.h3,
+    fontFamily: fontFamily.MetLifeCircular.Bold,
+    color: COLORS.darkestgray,
+    letterSpacing: 0,
+    lineHeight: 24,
+    textAlign: "left",
+  },
+});
+
+export { styles };

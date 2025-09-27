@@ -1,0 +1,93 @@
+# CD pipeline to release android and ios
+
+trigger:
+  - none
+
+variables:
+  - group: NCPAv2_DEV_IOS_BUILD_CONFIG
+
+resources:
+  pipelines:
+    - pipeline: ncpaApps # Name of the pipeline resource
+      source: "ncpa-ui-mobile-CI" # Name of the triggering pipeline
+      trigger:
+        branches:
+          include:
+            - develop
+            - releases/*
+
+stages:
+  - stage: Beta
+    jobs:
+      - deployment: Android
+        displayName: Publish to Android Play Store
+
+        pool:
+          vmImage: macos-13
+          # name: MacOS2
+          # demands:
+          # - gradle
+          # - android
+
+        environment: "Beta Android Play Store"
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - task: CmdLine@2
+                  displayName: Release android
+                  inputs:
+                    script: |
+                      echo 'Release android'
+                      ls -l $(Pipeline.Workspace)/ncpaApps/android
+                    workingDirectory: "$(Build.SourcesDirectory)"
+                    failOnStderr: true
+
+                - task: GooglePlayRelease@4
+                  displayName: "Publish to Google Play Store"
+                  inputs:
+                    serviceConnection: "GooglePlayConnectionService"
+                    applicationId: "$(MobilePkgNameBundleID)"
+                    action: "SingleBundle"
+                    bundleFile: "$(build.artifactstagingdirectory)/../ncpaApps/android/app-qa-release.aab"
+                    track: "internal"
+                    isDraftRelease: false
+
+      - deployment: iOS
+        displayName: Publish to IOS App Store
+
+        pool:
+          # name: MacOS2
+          # demands:
+          # - xcode
+          # - ncpa
+          vmImage: macos-13
+
+        environment: "Beta IOS App Store"
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - task: AppStoreRelease@1
+                  displayName: "Publish to Apple App Store"
+                  inputs:
+                    authType: "ApiKey"
+                    apiKeyId: "$(AppleKeyID)"
+                    apiKeyIssuerId: "$(AppleKeyIssuerID)"
+                    apitoken: "$(AppleSecretKey)"
+                    appIdentifier: $(MobilePkgNameBundleID)
+                    appType: "iOS"
+                    releaseTrack: "TestFlight"
+                    ipaPath: "$(build.artifactstagingdirectory)/../ncpaApps/ios/NCPAMobile.ipa"
+                    shouldSkipWaitingForProcessing: true
+                    shouldSkipSubmission: true
+
+  - stage: Prod
+    jobs:
+      - job: Android
+        steps:
+          - checkout: none
+
+      - job: IOS
+        steps:
+          - checkout: none

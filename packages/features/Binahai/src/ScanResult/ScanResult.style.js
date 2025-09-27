@@ -1,0 +1,296 @@
+import { StyleSheet, Dimensions } from "react-native";
+import { COLORS } from "@metlife-one/colors";
+import * as assets from "@metlife-one/assets";
+const { height } = Dimensions.get("window");
+
+export default styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    width: "100%",
+    backgroundColor: COLORS.lightgray,
+  },
+  topSectionContainer: {
+    backgroundColor: COLORS.white,
+    paddingHorizontal: 16,
+    paddingTop: 16,
+  },
+  expiryRow: {
+    display: "flex",
+    flexDirection: "row",
+    justifyContent: "space-between",
+  },
+  expiryText: {
+    color: COLORS.darkestgray,
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+    lineHeight: 19,
+    fontSize: assets.fontSizes.secondary,
+    textAlign: "left",
+  },
+  learnMoreText: {
+    color: COLORS.blue2,
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+    fontSize: assets.fontSizes.secondary,
+    lineHeight: 19,
+    textAlign: "right",
+  },
+  findOutMoreText: {
+    color: COLORS.blue2,
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+    fontSize: assets.fontSizes.secondary,
+    lineHeight: 19,
+    paddingTop: 5,
+  },
+  alertContainer: {
+    display: "flex",
+    flexDirection: "row",
+    padding: 15,
+    backgroundColor: COLORS.lightgray,
+    borderRadius: 8,
+    marginVertical: 15,
+  },
+  healthAttentionContainer: {
+    padding: 15,
+    backgroundColor: "#F4FBFF",
+    borderRadius: 8,
+    marginVertical: 10,
+    borderWidth: 2,
+    borderColor: COLORS.blue2,
+  },
+  alertIcon: {
+    width: 24,
+    height: 24,
+    marginRight: 10,
+  },
+  alertTextContainer: {
+    width: "90%",
+    paddingRight: 15,
+  },
+  alertText: {
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    fontSize: assets.fontSizes.secondary,
+    lineHeight: 19,
+    color: COLORS.darkestgray,
+  },
+  attentionText: {
+    width: "63%",
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    fontSize: assets.fontSizes.secondary,
+    lineHeight: 19,
+    color: COLORS.darkestgray,
+  },
+  bold: {
+    fontWeight: "bold",
+  },
+  wellnessContainer: {
+    height: 213,
+    backgroundColor: COLORS.white,
+    borderRadius: 8,
+    padding: 15,
+    paddingRight: 20,
+    marginTop: 7.5,
+    marginBottom: 10,
+    shadowColor: "#0000001A",
+    shadowOpacity: 2,
+    shadowRadius: 15,
+    elevation: 3,
+  },
+  wellnessrow: {
+    display: "flex",
+    flexDirection: "row",
+  },
+  wellnessText: {
+    color: COLORS.darkestgray,
+    fontSize: assets.fontSizes.h4,
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+  },
+  pointRow: {
+    display: "flex",
+    flexDirection: "row",
+    height: 80,
+  },
+  linearGradient: {
+    borderRadius: 8,
+    width: 6,
+    margin: 2,
+    height: 75,
+  },
+  pointContainer: {
+    paddingStart: 10,
+  },
+  pointTextRow: {
+    display: "flex",
+    flexDirection: "row",
+    height: 61,
+  },
+  pointValueText: {
+    color: COLORS.darkestgray,
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+    fontSize: 45,
+  },
+  totalPointText: {
+    color: COLORS.darkestgray,
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+    fontSize: assets.fontSizes.h3,
+    paddingTop: 25,
+    // bottom: 0,
+  },
+  pointText: {
+    color: COLORS.darkestgray,
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    fontSize: assets.fontSizes.secondary,
+  },
+  divider: {
+    height: 1,
+    backgroundColor: COLORS.gray,
+    marginVertical: 20,
+  },
+  bottomContainer: {
+    width: "100%",
+    display: "flex",
+    flexDirection: "row",
+    justifyContent: "space-between",
+  },
+  scanYourTextContainer: {
+    flex: 2,
+  },
+  scanYourHealthText: {
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    color: COLORS.darkestgray,
+    fontSize: assets.fontSizes.cta,
+    lineHeight: 19,
+  },
+  scanBtnContainer: {
+    alignSelf: "flex-end",
+  },
+  bodyContainer: {
+    paddingHorizontal: 16,
+  },
+  lastScanText: {
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    fontSize: assets.fontSizes.labels,
+    lineHeight: 17,
+    color: COLORS.darkestgray,
+    marginTop: 15,
+    marginBottom: 10,
+  },
+  vitalSignsText: {
+    fontFamily: assets.fontFamily.MetLifeCircular.Bold,
+    fontSize: assets.fontSizes.h3,
+    color: COLORS.darkestgray,
+    lineHeight: 24,
+    textAlign: "left",
+    marginTop: 10,
+    marginBottom: 5,
+    paddingTop: 5,
+  },
+  margin16: {
+    margin: 16,
+  },
+  generalInfoContainer: {
+    // paddingVertical: 16,
+    // paddingHorizontal: 20,
+  },
+  accordianBodyContainer: {
+    paddingHorizontal: 20,
+  },
+  modalBoldText: {
+    fontFamily: assets.fontFamily.MetLifeCircular.Bold,
+    fontSize: assets.fontSizes.h3,
+    color: COLORS.darkestgray,
+    paddingBottom: 10,
+  },
+  modalSubtitleText: {
+    fontFamily: assets.fontFamily.MetLifeCircular.Bold,
+    fontSize: assets.fontSizes.h3,
+    color: COLORS.darkestgray,
+  },
+  modalDescText: {
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    fontSize: assets.fontSizes.h4,
+    color: COLORS.darkestgray,
+    paddingTop: 10,
+    paddingBottom: 20,
+    lineHeight: 23,
+  },
+  infoGradient: {
+    borderRadius: 28,
+    width: 10,
+    marginRight: 8,
+    height: 16,
+  },
+  flexRow: {
+    display: "flex",
+    flexDirection: "row",
+    width: Dimensions.get("screen").width,
+  },
+  scoreRangeBoldText: {
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+    fontSize: assets.fontSizes.h4,
+    color: COLORS.darkestgray,
+    textAlign: "center",
+    // lineHeight: 23,
+    position: "relative",
+    bottom: 2,
+    marginBottom: 10,
+  },
+  pointText: {
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    fontSize: assets.fontSizes.h4,
+    color: COLORS.darkestgray,
+    textAlign: "center",
+  },
+  scanResultPointText: {
+    fontFamily: assets.fontFamily.NotoSans.Regular,
+    fontSize: assets.fontSizes.h4,
+    color: COLORS.darkestgray,
+    marginTop: -4,
+  },
+  infoHyperlinkText: {
+    color: COLORS.blue2,
+    fontFamily: assets.fontFamily.NotoSans.Bold,
+    fontSize: assets.fontSizes.h4,
+    lineHeight: 24,
+    textAlign: "left",
+    marginVertical: 7.5,
+  },
+  heartRateGradient1: {
+    height: 10,
+    width: 113,
+    borderTopLeftRadius: 8,
+    borderBottomLeftRadius: 8,
+  },
+  heartRateGradient2: {
+    height: 10,
+    width: 113,
+  },
+  heartRateGradient3: {
+    height: 10,
+    width: 113,
+    borderTopRightRadius: 8,
+    borderBottomRightRadius: 8,
+  },
+  stressLevelGradient1: {
+    height: 10,
+    width: 67,
+    borderTopLeftRadius: 8,
+    borderBottomLeftRadius: 8,
+  },
+  stressLevelGradient2: {
+    height: 10,
+    width: 67,
+  },
+  stressLevelGradient3: {
+    height: 10,
+    width: 67,
+  },
+  stressLevelGradient4: {
+    height: 10,
+    width: 67,
+  },
+  stressLevelGradient5: {
+    height: 10,
+    width: 67,
+    borderTopRightRadius: 8,
+    borderBottomRightRadius: 8,
+  },
+});

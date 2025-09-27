@@ -1,0 +1,19 @@
+{
+  "name": "@metlife-apac/react-reducers",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@metlife-apac/react-context-actions": "./packages/commons/api/actions"
+  },
+  "scripts": {
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {},
+  "devDependencies": {
+    "@testing-library/react-native": "^11.5.0",
+    "react-redux": "^8.0.5"
+  }
+}

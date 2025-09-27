@@ -1,0 +1,23 @@
+{
+  "name": "@metlife-apac/react-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Metlife-PN",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "axios": "*",
+    "react-native": "*",
+    "lodash": "*",
+    "@react-native-async-storage/async-storage": "*"
+  },
+  "dependencies": {
+    "react-native-secure-key-store": "^2.0.10",
+    "@metlife-one/apiclient": "0.0.1",
+    "@metlife-one/login": "0.0.1"
+  }
+}

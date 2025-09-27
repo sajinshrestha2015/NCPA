@@ -1,0 +1,23 @@
+{
+  "name": "@metlife-one/nonetworkmodal",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "_test": "echo \"Error: no test specified\" && exit 0",
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "dependencies": {
+    "@metlife-one/colors": "0.0.1",
+    "@metlife-one/assets": "0.0.1"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

@@ -1,0 +1,51 @@
+parameters:
+  - name: environment
+    type: string
+    values:
+      - dev
+      - qa
+      - prod
+
+variables:
+  - name: environment
+    value: ${{ parameters.environment }}
+  - name: resourceName
+    value: nepal-consumer-mobile-app
+  - name: macImageName
+    value: macos-13
+  - name: buildGradlePath
+    value: "packages/NCPAMobile/android/app/build.gradle"
+  - name: CustomBuildId
+    value: "1" # Initial value
+  - name: BuildIdIncrement
+    value: 0
+  - name: isBuildToolInstalled
+    value: true
+  - ${{ if ne(parameters.environment, 'PROD') }}:
+      - group: NCPAv2_QA_IOS_BUILD_CONFIG
+      - name: agentPool
+        value: Linux
+      - name: azureSubscription
+        value: "MetLife_Mobile_Enterprise_KeyVault_Service_Connection"
+      - name: KeyVaultName
+        value: kyv12579e1np01
+      - name: signingIdentity
+        value: "iPhone Distribution: MetLife, Inc."
+      - name: profileName
+        value: "Profile-Nepal-Consumer-Internal-Distribution"
+      - name: buildType
+        value: "QA"
+  - ${{ if eq( parameters.environment , 'PROD') }}:
+      - group: NCPAv2_PROD_IOS_BUILD_CONFIG
+      - name: agentPool
+        value: Linux
+      - name: azureSubscription
+        value: "MetLife_Mobile_Appstore_keyVault_Service_Connection"
+      - name: KeyVaultName
+        value: kyv12579e1pr01
+      - name: signingIdentity
+        value: "Apple Distribution: MetLife (L6F2ZQ2MJV)"
+      - name: profileName
+        value: "Profile-Nepal-Consumer-AppStore-Distribution"
+      - name: buildType
+        value: "PROD"

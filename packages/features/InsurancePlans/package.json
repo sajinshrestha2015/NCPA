@@ -1,0 +1,27 @@
+{
+  "name": "@metlife-one/insuranceplans",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "test": "jest --verbose --coverage --config jest.config.js --passWithNoTests",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-tab-view": "*",
+    "react-native-pager-view": "*",
+    "@react-navigation/material-top-tabs": "*"
+  },
+  "dependencies": {
+    "@metlife-one/carouselcard": "*",
+    "@metlife-one/cards": "*",
+    "axios": "*"
+  }
+}

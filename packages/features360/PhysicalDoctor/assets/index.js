@@ -1,0 +1,11 @@
+export const Onboarding1 = require("./onboarding1/onboarding1.png");
+export const Onboarding2 = require("./onboarding2/onboarding2.png");
+export const Onboarding3 = require("./onboarding3/onboarding3.png");
+export const Visa = require("./visa/visa.png");
+export const Connectips = require("./connectips/connectips.png");
+export const Esewa = require("./esewa/esewa.png");
+export const Khalti = require("./khalti/khalti.png");
+export const Fonepay = require("./fonepay/fonepay.png");
+export const Moneyrs = require("./moneyrs/moneyrs.png");
+export const Search = require("./Search/Search.png");
+export const filter = require("./filter/filter.png");

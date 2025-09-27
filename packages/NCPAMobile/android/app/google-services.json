@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1012074325688",
+    "project_id": "ncpa-mobile",
+    "storage_bucket": "ncpa-mobile.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012074325688:android:b488a53f337ba96272f64d",
+        "android_client_info": {
+          "package_name": "com.metlife.apac.ncpamobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1012074325688-gsrj8dlaqj7v3799llji2bcf107hpso9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8h4w8IeHvaB6XS632aZ2DpVc9lWRSS_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1012074325688-gsrj8dlaqj7v3799llji2bcf107hpso9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012074325688:android:539b5c6b8afa792872f64d",
+        "android_client_info": {
+          "package_name": "com.metlife.nepal.business.consumer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1012074325688-gsrj8dlaqj7v3799llji2bcf107hpso9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8h4w8IeHvaB6XS632aZ2DpVc9lWRSS_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1012074325688-gsrj8dlaqj7v3799llji2bcf107hpso9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

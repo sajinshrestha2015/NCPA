@@ -1,0 +1,22 @@
+{
+  "name": "@metlife-one/headerwithgradient",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "Metlife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "jest --verbose --coverage --config jest.config.js",
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/fontedtext": "0.0.1",
+    "react-native-linear-gradient": "^2.6.2"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-toast-message": "*"
+  }
+}

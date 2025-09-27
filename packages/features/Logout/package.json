@@ -1,0 +1,16 @@
+{
+  "name": "@metlife-one/logout",
+  "version": "0.0.1",
+  "description": "log out user",
+  "main": "src",
+  "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "test": "jest --verbose --coverage --config jest.config.js --passWithNoTests",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "author": "MetLife",
+  "license": "ISC"
+}

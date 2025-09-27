@@ -1,0 +1,621 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BecomeAgent test case should be render without prop 1`] = `
+[
+  <LinearGradient
+    colors={
+      [
+        "#000000B3",
+        "#00000080",
+        "#0000001D",
+        "#00000000",
+      ]
+    }
+    style={
+      {
+        "height": 108,
+        "position": "absolute",
+        "width": 750,
+        "zIndex": 1,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "height": 90,
+          "justifyContent": "flex-end",
+          "paddingBottom": 14,
+          "paddingHorizontal": 16,
+          "width": 750,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+          }
+        }
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "left": 0,
+              "opacity": 1,
+              "paddingRight": 10,
+              "paddingVertical": 10,
+              "position": "absolute",
+            }
+          }
+        >
+          <Image
+            source=""
+            style={
+              [
+                {
+                  "height": 20,
+                  "resizeMode": "contain",
+                  "width": 20,
+                },
+                false,
+              ]
+            }
+          />
+        </View>
+        <Text
+          style={
+            [
+              {
+                "color": "#ffffff",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 14,
+                "textAlign": "center",
+              },
+              false,
+            ]
+          }
+        >
+          Become an Agent
+        </Text>
+      </View>
+    </View>
+  </LinearGradient>,
+  <View
+    onTouchStart={[Function]}
+    style={
+      {
+        "flex": 1,
+      }
+    }
+  >
+    <RCTScrollView
+      bounces={false}
+      data={
+        [
+          {
+            "id": 1,
+            "image": "",
+            "subtitle": "Get rewarded as you build your career and uncover your potential.",
+            "title": "Build a great career",
+          },
+          {
+            "id": 2,
+            "image": "",
+            "subtitle": "Explore exciting possibilities in this independent profession and define your own success.",
+            "title": "Leap towards your professional development",
+          },
+        ]
+      }
+      getItem={[Function]}
+      getItemCount={[Function]}
+      horizontal={true}
+      initialScrollIndex={0}
+      keyExtractor={[Function]}
+      onContentSizeChange={[Function]}
+      onLayout={[Function]}
+      onMomentumScrollBegin={[Function]}
+      onMomentumScrollEnd={[Function]}
+      onScroll={[Function]}
+      onScrollBeginDrag={[Function]}
+      onScrollEndDrag={[Function]}
+      pagingEnabled={true}
+      removeClippedSubviews={false}
+      renderItem={[Function]}
+      scrollEventThrottle={50}
+      showsHorizontalScrollIndicator={false}
+      stickyHeaderIndices={[]}
+      viewabilityConfigCallbackPairs={[]}
+    >
+      <View>
+        <View
+          onLayout={[Function]}
+          style={
+            [
+              {
+                "flexDirection": "row",
+              },
+              null,
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "height": 1334,
+                "width": 750,
+              }
+            }
+          >
+            <Image
+              source=""
+              style={
+                {
+                  "flex": 0.53,
+                  "resizeMode": "contain",
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "backgroundColor": "#0090da",
+                  "flex": 0.5,
+                  "width": 750,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginTop": 45,
+                    "paddingHorizontal": 16,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#ffffff",
+                      "fontFamily": "MetLifeCircular-Bold",
+                      "fontSize": 25,
+                      "lineHeight": 30,
+                      "textAlign": "center",
+                    }
+                  }
+                >
+                  Build a great career
+                </Text>
+                <Text
+                  style={
+                    {
+                      "color": "#ffffff",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 16,
+                      "letterSpacing": -0.16,
+                      "lineHeight": 23,
+                      "marginTop": 10,
+                      "textAlign": "center",
+                    }
+                  }
+                >
+                  Get rewarded as you build your career and uncover your potential.
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          onLayout={[Function]}
+          style={
+            [
+              {
+                "flexDirection": "row",
+              },
+              null,
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "height": 1334,
+                "width": 750,
+              }
+            }
+          >
+            <Image
+              source=""
+              style={
+                {
+                  "flex": 0.53,
+                  "resizeMode": "contain",
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "backgroundColor": "#0090da",
+                  "flex": 0.5,
+                  "width": 750,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flex": 1,
+                    "marginTop": 45,
+                    "paddingHorizontal": 16,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#ffffff",
+                      "fontFamily": "MetLifeCircular-Bold",
+                      "fontSize": 25,
+                      "lineHeight": 30,
+                      "textAlign": "center",
+                    }
+                  }
+                >
+                  Leap towards your professional development
+                </Text>
+                <Text
+                  style={
+                    {
+                      "color": "#ffffff",
+                      "fontFamily": "NotoSans",
+                      "fontSize": 16,
+                      "letterSpacing": -0.16,
+                      "lineHeight": 23,
+                      "marginTop": 10,
+                      "textAlign": "center",
+                    }
+                  }
+                >
+                  Explore exciting possibilities in this independent profession and define your own success.
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </RCTScrollView>
+    <View
+      style={
+        {
+          "bottom": 0,
+          "marginBottom": 35,
+          "paddingHorizontal": 16,
+          "position": "absolute",
+          "width": 750,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "marginBottom": 35,
+          }
+        }
+      >
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "left": 0,
+              "opacity": 1,
+              "position": "absolute",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#ffffff",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 16,
+                "letterSpacing": -0.16,
+                "lineHeight": 23,
+              }
+            }
+          />
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff70",
+                  "borderRadius": 20,
+                  "height": 10,
+                  "marginHorizontal": 2,
+                  "width": 10,
+                },
+                {
+                  "backgroundColor": "#ffffff",
+                },
+              ]
+            }
+          />
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#ffffff70",
+                  "borderRadius": 20,
+                  "height": 10,
+                  "marginHorizontal": 2,
+                  "width": 10,
+                },
+                false,
+              ]
+            }
+          />
+        </View>
+        <View
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "position": "absolute",
+              "right": 0,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#ffffff",
+                "fontFamily": "NotoSans-Bold",
+                "fontSize": 16,
+                "letterSpacing": -0.16,
+                "lineHeight": 23,
+              }
+            }
+          >
+            Next
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+          }
+        }
+      >
+        <View
+          accessibilityState={
+            {
+              "disabled": false,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "alignSelf": "flex-start",
+                "borderRadius": 8,
+                "height": 50,
+                "justifyContent": "center",
+                "minWidth": 114,
+                "paddingHorizontal": 20,
+                "paddingVertical": 10,
+              },
+              {
+                "width": "48%",
+              },
+              false,
+              false,
+              false,
+              false,
+              {
+                "backgroundColor": "transparent",
+                "borderColor": "#ffffff",
+                "borderWidth": 2,
+              },
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "justifyContent": "center",
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "lineHeight": 19,
+                  },
+                  false,
+                  false,
+                  false,
+                  {
+                    "color": "#ffffff",
+                  },
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                ]
+              }
+            >
+              FAQ
+            </Text>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "disabled": false,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "alignSelf": "flex-start",
+                "borderRadius": 8,
+                "height": 50,
+                "justifyContent": "center",
+                "minWidth": 114,
+                "paddingHorizontal": 20,
+                "paddingVertical": 10,
+              },
+              {
+                "width": "48%",
+              },
+              false,
+              false,
+              {
+                "backgroundColor": "#ffffff",
+              },
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+            ]
+          }
+          testID="join-us-button"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "justifyContent": "center",
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "lineHeight": 19,
+                  },
+                  false,
+                  {
+                    "color": "#007abc",
+                  },
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                ]
+              }
+            >
+              Join Us
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </View>,
+  <View>
+    <Modal
+      animationType="slide"
+      hardwareAccelerated={true}
+      onRequestClose={[Function]}
+      onShow={[Function]}
+      statusBarTranslucent={true}
+      transparent={true}
+      visible={false}
+    />
+  </View>,
+]
+`;

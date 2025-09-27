@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Link test cases Snapshot Testing 1`] = `
+<View
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onBlur={[Function]}
+  onClick={[Function]}
+  onFocus={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    [
+      {
+        "alignItems": "center",
+        "backgroundColor": "#3B71F3",
+        "borderRadius": 5,
+        "marginVertical": 5,
+        "padding": 15,
+      },
+      {
+        "backgroundColor": "transparent",
+      },
+      {},
+    ]
+  }
+>
+  <View
+    collapsable={false}
+    style={
+      {
+        "flexDirection": "row",
+        "opacity": 1,
+      }
+    }
+  >
+    <Text
+      n={true}
+      style={
+        [
+          {
+            "color": "#ffffff",
+            "fontWeight": "bold",
+          },
+          {
+            "color": "#333333",
+            "fontSize": 14,
+            "fontWeight": "normal",
+          },
+          {},
+          undefined,
+        ]
+      }
+    >
+      ForgotPassword
+    </Text>
+  </View>
+</View>
+`;

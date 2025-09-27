@@ -1,0 +1,23 @@
+{
+    "name": "@metlife-one/resourcecontainer",
+    "version":"0.0.1",
+    "main":"src",
+    "author":"Metlife",
+    "license":"MIT",
+    "scripts": {
+    "_test": "jest --verbose --coverage --config jest.config.js",
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test360 specified\" && exit 0",
+    "test:watch": "yarn test -- --watch",
+    "test:update": "yarn test -- --coverage --updateSnapshot",
+    "coverage": "yarn test -- --verbose --coverage && open ./coverage/lcov-report/index.html"
+  },
+  "dependencies": {
+    "@metlife-one/cards":"0.0.1",
+    "@metlife-one/carouselcard":"0.0.1"
+  },
+  "peerDependencies": {
+    "react":"*",
+    "react-native":"*"
+  }
+}

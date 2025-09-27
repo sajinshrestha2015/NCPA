@@ -1,0 +1,55 @@
+{
+  "name": "@metlife-one/homemedicinedelivery",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "react-native-gesture-handler": "*",
+    "react-native-reanimated": "*",
+    "react-native-safe-area-context": "*",
+    "react-native-responsive-screen": "*",
+    "react-native-toast-message": "*",
+    "react-native-keyboard-aware-scroll-view": "*",
+    "react-redux": "*",
+    "redux": "*"
+  },
+  "devDependencies": {
+    "react-hook-form": "^7.40.0"
+  },
+  "dependencies": {
+    "@metlife-one/button": "0.0.1",
+    "@metlife-one/customheader": "0.0.1",
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/onboardingcard": "0.0.1",
+    "@metlife-one/onboardingswipeview": "0.0.1",
+    "@metlife-one/validationmodal": "0.0.1",
+    "@metlife-one/textinputcontroller": "0.0.1",
+    "@metlife-one/fontedtext": "0.0.1",
+    "@metlife-one/checkbox": "0.0.1",
+    "@metlife-one/infocard": "0.0.1",
+    "@metlife-one/radiobutton": "0.0.1",
+    "@metlife-one/dropdowninputmodal": "0.0.1",
+    "@metlife-one-nepal/validators": "0.0.1",
+    "@metlife-one/login": "0.0.1",
+    "@metlife-one/accordianlist": "0.0.1",
+    "@metlife-one/accordiansublist": "0.0.1",
+    "@metlife-one/hospitalresultcard": "0.0.1",
+    "@metlife-one-nepal/geolocation": "0.0.1",
+    "@metlife-one/dateselector": "0.0.1",
+    "@metlife-one/informationcard": "0.0.1",
+    "@metlife-one/textwithvalue": "0.0.1",
+    "react-native-webview": "^11.26.0",
+    "@metlife-one/toastpopup": "0.0.1",
+    "react-native-base64": "^0.2.1"
+  }
+}

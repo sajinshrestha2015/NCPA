@@ -1,0 +1,176 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VirtualDoctorPaymentConfirmation test cases should render correctly and match snapshot 1`] = `
+<View
+  style={
+    {
+      "flex": 1,
+    }
+  }
+>
+  <View
+    accessibilityIgnoresInvertColors={true}
+    style={
+      {
+        "backgroundColor": "#007ABC",
+        "flex": 1,
+      }
+    }
+  >
+    <Image
+      source={{}}
+      style={
+        [
+          {
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {
+            "height": undefined,
+            "width": undefined,
+          },
+          undefined,
+        ]
+      }
+    />
+    <View
+      style={
+        {
+          "paddingHorizontal": 15,
+        }
+      }
+    >
+      <Image
+        source={{}}
+        style={
+          {
+            "alignSelf": "center",
+            "height": 322.5,
+            "marginTop": 30,
+            "width": 375,
+          }
+        }
+      />
+      <Text
+        style={
+          {
+            "color": "#FFFFFF",
+            "fontFamily": "MetLifeCircular-Bold",
+            "fontSize": 25,
+            "lineHeight": 30,
+            "marginTop": 15,
+            "textAlign": "center",
+          }
+        }
+      >
+        Your appointment is pending for doctor’s confirmation.
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#FFFFFF",
+            "fontFamily": "NotoSans",
+            "fontSize": 16,
+            "lineHeight": 23,
+            "marginTop": 7.5,
+            "paddingHorizontal": 15,
+            "textAlign": "center",
+          }
+        }
+      >
+        We are securing the doctor’s availability.The doctor’s office will call to confirm your appointment within 2 business days.
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "flex": 1,
+          "justifyContent": "flex-end",
+          "paddingBottom": 22.5,
+          "paddingHorizontal": 18.75,
+        }
+      }
+    >
+      <View>
+        <View
+          accessibilityLabel="virtualdoctorPaymentConfirmation-done-btn"
+          accessibilityState={
+            {
+              "disabled": false,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "backgroundColor": "#3B71F3",
+                "borderRadius": 8,
+                "justifyContent": "center",
+                "marginVertical": 5,
+                "paddingBottom": 15,
+                "paddingRight": 20,
+                "paddingStart": 20,
+                "paddingTop": 15,
+              },
+              {
+                "backgroundColor": "white",
+                "borderColor": "white",
+              },
+              {
+                "borderWidth": 2,
+              },
+              undefined,
+            ]
+          }
+          testID="virtualdoctorPaymentConfirmation-done-btn"
+        >
+          <View
+            collapsable={false}
+            style={
+              {
+                "opacity": 1,
+              }
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "color": "#ffffff",
+                    "fontFamily": "NotoSans-Bold",
+                    "fontSize": 14,
+                    "fontWeight": "bold",
+                    "letterSpacing": 0,
+                    "lineHeight": 19,
+                  },
+                  {
+                    "color": "#007ABC",
+                  },
+                  undefined,
+                ]
+              }
+            >
+              Done
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </View>
+</View>
+`;

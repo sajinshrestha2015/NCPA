@@ -1,0 +1,49 @@
+{
+  "name": "@metlife-one/physicaldoctor",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife-PN",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-keyboard-aware-scroll-view": "*",
+    "react-native-webview": "*"
+  },
+  "dependencies": {
+    "@metlife-apac/react-context-actions": "1.0.0",
+    "@metlife-one-nepal/geolocation": "0.0.1",
+    "@metlife-one-nepal/validators": "0.0.1",
+    "@metlife-one/assets": "0.0.1",
+    "@metlife-one/button": "0.0.1",
+    "@metlife-one/checkbox": "0.0.1",
+    "@metlife-one/customheader": "0.0.1",
+    "@metlife-one/custommodal": "0.0.1",
+    "@metlife-one/dateselector": "0.0.1",
+    "@metlife-one/editinformationmodal": "0.0.1",
+    "@metlife-one/editmedicalsymptomsmodal": "0.0.1",
+    "@metlife-one/helper": "0.0.1",
+    "@metlife-one/infocard": "0.0.1",
+    "@metlife-one/loader": "0.0.1",
+    "@metlife-one/medicalsymptomdetails": "0.0.1",
+    "@metlife-one/regionpopup": "0.0.1",
+    "@metlife-one/selectpaymentmethod": "0.0.1",
+    "@metlife-one/stickycard": "0.0.1",
+    "@metlife-one/termsandcondition": "0.0.1",
+    "@metlife-one/textwithvalue": "0.0.1",
+    "@metlife-one/toastpopup": "0.0.1",
+    "@metlife-one/validationmodal": "0.0.1",
+    "react-native-base64": "^0.2.1",
+    "react-native-webview": "^11.26.0"
+  },
+  "devDependencies": {
+    "moxios": "^0.4.0"
+  }
+}

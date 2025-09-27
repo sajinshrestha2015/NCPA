@@ -1,0 +1,23 @@
+{
+  "name": "@metlife-one/prelogin",
+  "version": "0.0.1",
+  "main": "src",
+  "author": "MetLife",
+  "license": "MIT",
+  "scripts": {
+    "test": "jest --verbose --coverage --config jest.config.js --passWithNoTests",
+    "test360": "echo \"Error: no test specified\" && exit 0"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-config": "*"
+  },
+  "dependencies": {
+    "@metlife-one/button": "0.0.1",
+    "@metlife-one/header": "0.0.1",
+    "@metlife-one/login": "0.0.1",
+    "@metlife-one/shortcut": "0.0.1",
+    "@metlife-one/statusbar": "0.0.1" 
+  }
+}

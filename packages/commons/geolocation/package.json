@@ -1,0 +1,19 @@
+{
+  "name": "@metlife-one-nepal/geolocation",
+  "version": "0.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "MetLife-PN",
+  "scripts": {
+    "_test": "echo \"Error: no test360 specified\" && exit 0",
+    "test360": "jest --verbose --coverage --config jest.config.js",
+    "test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react-native-geolocation-service": "*",
+    "@react-native-async-storage/async-storage": "*"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "^11.3.0"
+  }
+}

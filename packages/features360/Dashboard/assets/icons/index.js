@@ -1,0 +1,15 @@
+export const Ambulance = require("./ambulance/ambulance.png");
+export const Logo = require("./logo/360.png");
+export const HomeTesting = require("./homeTesting/homeTesting.png");
+export const Medic = require("./medic/medic.png");
+export const MemberCard = require("./MemberCard/MemberCard.png");
+export const Phone = require("./phone/phone.png");
+export const Pill = require("./pill/pill.png");
+export const Push = require("./push/push.png");
+export const Globe = require("./globe/globe.png");
+export const Heart8 = require("./heart8/heart8.png");
+export const Alert = require("./alert/alert.png");
+export const Back = require("./back/back.png");
+export const Next = require("./next/next.png");
+export const Lock = require("./lock/lock.png");
+export const Group37616 = require("./Group37616/Group37616.png");

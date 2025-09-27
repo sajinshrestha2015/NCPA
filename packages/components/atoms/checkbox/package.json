@@ -1,0 +1,22 @@
+{
+  "name": "@metlife-one/checkbox",
+  "description": "Checkbox component",
+  "version": "0.0.1",
+  "author": "MetLife",
+  "main": "src",
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "test360": "echo \"Error: no test specified\" && exit 0",
+    "_test": "jest --verbose --coverage --config jest.config.js"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-native": ">=0.72.4"
+  },
+  "dependencies": {
+    "@metlife-one/assets": "0.0.1"
+  }
+}

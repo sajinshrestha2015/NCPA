@@ -1,0 +1,1 @@
+{"version":3,"names":["requireNativeComponent","CameraPreviewView"],"sourceRoot":"../../../src","sources":["ui/CameraPreviewView.ts"],"mappings":"AACA,SAAQA,sBAAsB,QAAO,cAAc;AAMnD,MAAMC,iBAAiB,GAAGD,sBAAsB,CAAyB,oBAAoB,CAAC;AAC9F,eAAeC,iBAAiB"}

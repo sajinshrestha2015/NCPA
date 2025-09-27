@@ -1,0 +1,55 @@
+{
+  "name": "metlife-one",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "packages/tools/*",
+      "packages/features/*",
+      "packages/components/**",
+      "packages/features360/*",
+      "packages/apiClient",
+      "packages/NCPAMobile",
+      "packages/NCPAApp",
+      "packages/commons/**",
+      "packages/bioMetric"
+    ]
+  },
+  "description": "MetLife One Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "mergeCoverage": "node ./scripts/mergeCoverage.js",
+    "reset": "find . -type dir -name node_modules | xargs rm -rf",
+    "resetTmp": "find . -type dir -name tmp | xargs rm -rf",
+    "resetComponents": "cd packages/components/ && find . -type d -name 'tmp' | xargs rm -v -rf '{}'",
+    "android:metro": "yarn workspace @metlife-one-nepal/mobile start",
+    "android:start": "yarn workspace @metlife-one-nepal/mobile android:qa",
+    "android:studio": "yarn workspace @metlife-one-nepal/mobile studio",
+    "ios:metro": "yarn workspace @metlife-one-nepal/mobile start",
+    "ios:start": "yarn workspace @metlife-one-nepal/mobile ios:qa",
+    "ios:xcode": "yarn workspace @metlife-one-nepal/mobile xcode",
+    "ios:pods": "yarn workspace @metlife-one-nepal/mobile pods",
+    "lint": "ultra -r lint",
+    "lint:fix": "ultra -r lint:fix",
+    "_test": "ultra -r test",
+    "typecheck": "ultra -r typecheck"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://dev.azure.com/MetLife-APAC/NPCSP/_git/ncpa-ui-mobile"
+  },
+  "author": "MetLife",
+  "license": "ISC",
+  "devDependencies": {
+    "jest-junit": "^14.0.1",
+    "react": "18.2.0",
+    "react-native": "0.72.4"
+  },
+  "dependencies": {
+    "@react-native-community/push-notification-ios": "^1.10.1",
+    "@react-navigation/native": "^6.1.6",
+    "@react-navigation/native-stack": "^6.9.12",
+    "react-native-azurenotificationhub": "^0.9.5-Patched.1"
+  }
+}

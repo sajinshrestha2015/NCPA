@@ -1,0 +1,1 @@
+{"version":3,"names":["HealthMonitorException","Error","constructor","domain","code"],"sourceRoot":"../../../src","sources":["alerts/HealthMonitorException.ts"],"mappings":"AACA,OAAO,MAAMA,sBAAsB,SAASC,KAAK,CAAC;EAC9CC,WAAWA,CAAUC,MAAc,EAAWC,IAAY,EAAE;IACxD,KAAK,CAAC,EAAE,CAAC;IAAC,KADOD,MAAc,GAAdA,MAAc;IAAA,KAAWC,IAAY,GAAZA,IAAY;EAE1D;AACJ"}
